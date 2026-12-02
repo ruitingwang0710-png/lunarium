@@ -1,0 +1,82 @@
+---
+import { kindLabels, url } from '../lib/labels';
+import { requireSource, sourceLink } from '../lib/sources';
+
+interface Props {
+  item: {
+    kind: keyof typeof kindLabels;
+    heading?: string;
+    quote?: { text: string; lang: string; gloss?: string };
+    body: string;
+    sample?: string;
+    limits?: string;
+    sources: { id: { id: string }; loc?: string }[];
+  };
+  context: string;
+}
+
+const { item, context } = Astro.props;
+const label = kindLabels[item.kind];
+const cites = await Promise.all(
+  item.sources.map(async (ref) => {
+    const s = await requireSource(ref.id.id, context);
+    return { s, loc: ref.loc, href: sourceLink(s) };
+  }),
+);
+---
+
+<article class="claim">
+  <div class="claim-head">
+    <span class={`kind kind-${item.kind}`} title={label.hint}>{label.name}</span>
+    {item.heading && <strong>{item.heading}</strong>}
+  </div>
+  {
+    item.quote && (
+      <blockquote>
+        <p class="q" lang={item.quote.lang}>{item.quote.text}</p>
+        {item.quote.gloss && <p class="gloss">{item.quote.gloss}</p>}
+      </blockquote>
+    )
+  }
+  <p>{item.body}</p>
+  {
+    (item.sample || item.limits) && (
+      <dl>
+        {item.sample && (
+          <>
+            <dt>样本</dt>
+            <dd>{item.sample}</dd>
+          </>
+        )}
+        {item.limits && (
+          <>
+            <dt>局限</dt>
+            <dd>{item.limits}</dd>
+          </>
+        )}
+      </dl>
+    )
+  }
+  {
+    cites.length > 0 ? (
+      <p class="cites">
+        出处：
+        {cites.map(({ s, loc, href }, i) => (
+          <>
+            {i > 0 && '；'}
+            <a href={url(`sources/#${s.id}`)}>{s.data.short}</a>
+            {loc && <span>，{loc}</span>}
+            {href && (
+              <>
+                {' '}
+                （<a href={href} rel="noopener noreferrer">{s.data.doi ? `DOI ${s.data.doi}` : '原文链接'}</a>）
+              </>
+            )}
+          </>
+        ))}
+      </p>
+    ) : (
+      <p class="cites">本条无外部出处，由本站编者提出。</p>
+    )
+  }
+</article>

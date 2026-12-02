@@ -1,0 +1,983 @@
+# 意象词表：数据库的“索引层”。
+#
+# 访客写下的梦 → 先在这里认出意象 → 再找出数据库里标了这个意象的原文和研究。
+# 字段说明（完整规则见 db/README.md）：
+#   id        英文短横线 id，一经发布不要改
+#   en / zh   显示名
+#   cat       分类：nature body people action place object animal spirit death event feeling
+#   en_terms  英文输入匹配词。整词匹配，自动兼容 -s/-es/-ed/-ing；不规则变化要单独写
+#   zh_terms  中文输入匹配词（简体，子串匹配）
+#   en_not    先从英文输入里删掉这些短语再匹配，防止误判（如 fall asleep）
+#   zh_not    同上，用于中文输入（如 飞机 不算“飞翔”）
+#   lzh       给古籍条目自动打标签的字（繁体，只在条目的“梦象”部分里找）
+#   lzh_not   先从梦象部分删掉这些词再找（如 天子 不算“天空”）
+#   symbol    对应的意象详情页 src/content/symbols/<id>.md（如果有）
+#
+# 词表可以随时扩充；没有任何原文或研究对应的意象也照样保留，页面会写“暂无对应”。
+
+# ───────── 自然 ─────────
+- id: sky
+  en: Sky
+  zh: 天空
+  cat: nature
+  en_terms: [sky, heaven, heavens]
+  zh_terms: [天空, 天上]
+  lzh: [天]
+  lzh_not: [天子, 天公, 天火]
+- id: sun
+  en: Sun
+  zh: 太阳
+  cat: nature
+  en_terms: [sun, sunrise, sunset, sunlight, sunshine]
+  zh_terms: [太阳, 日出, 日落, 阳光]
+  lzh: [日]
+  lzh_not: [歷日]
+- id: moon
+  en: Moon
+  zh: 月亮
+  cat: nature
+  en_terms: [moon, moonlight, full moon, crescent]
+  zh_terms: [月亮, 月光, 满月]
+  lzh: [月]
+- id: stars
+  en: Stars & space
+  zh: 星星与太空
+  cat: nature
+  en_terms: [star, starry, galaxy, outer space, planet, comet, shooting star]
+  en_not: [staring, stared, stare, stares]
+  zh_terms: [星星, 星空, 流星, 太空, 星球]
+  lzh: [星]
+- id: clouds
+  en: Clouds & fog
+  zh: 云雾
+  cat: nature
+  en_terms: [cloud, cloudy, fog, foggy, mist, misty]
+  zh_terms: [云, 雾]
+  lzh: [雲, 霧, 霞]
+- id: rain
+  en: Rain
+  zh: 下雨
+  cat: nature
+  en_terms: [rain, raining, rained, rainy, downpour]
+  zh_terms: [下雨, 雨]
+  lzh: [雨]
+- id: storm
+  en: Storm, thunder & wind
+  zh: 风暴雷电
+  cat: nature
+  en_terms: [storm, thunder, lightning, hurricane, tornado, wind, windy, gale]
+  zh_terms: [暴风, 打雷, 雷, 闪电, 台风, 龙卷风, 大风]
+  lzh: [雷, 霹靂, 電光, 霆, 風]
+- id: snow
+  en: Snow & ice
+  zh: 雪与冰
+  cat: nature
+  en_terms: [snow, snowing, snowy, ice, icy, frost, blizzard]
+  en_not: [ice cream, ice-cream, iced coffee, iced tea]
+  zh_terms: [雪, 冰, 霜]
+  zh_not: [冰箱, 冰淇淋]
+  lzh: [雪, 霜]
+- id: rainbow
+  en: Rainbow
+  zh: 彩虹
+  cat: nature
+  en_terms: [rainbow]
+  zh_terms: [彩虹]
+  lzh: [虹]
+- id: mountain
+  en: Mountain & cliff
+  zh: 山与悬崖
+  cat: nature
+  en_terms: [mountain, hill, cliff, peak, summit, canyon]
+  zh_terms: [山, 悬崖, 山顶, 峡谷]
+  lzh: [山, 岩, 坡]
+  lzh_not: [山猴]
+- id: stone
+  en: Rocks & stones
+  zh: 石头
+  cat: nature
+  en_terms: [rock, stone, boulder, pebble]
+  zh_terms: [石头, 岩石]
+  lzh: [石]
+- id: earthquake
+  en: Earthquake
+  zh: 地震
+  cat: nature
+  en_terms: [earthquake, ground shaking, ground opened, sinkhole]
+  zh_terms: [地震, 地裂, 地陷]
+  lzh: [地動, 地裂, 地陷, 地中]
+- id: tree
+  en: Trees & forest
+  zh: 树与森林
+  cat: nature
+  en_terms: [tree, forest, woods, branch, jungle]
+  zh_terms: [树, 森林, 树林]
+  lzh: [樹, 林, 松, 柏, 竹, 楓, 木]
+  lzh_not: [木履, 牙木梳, 擔木]
+- id: flower
+  en: Flowers & garden
+  zh: 花与花园
+  cat: nature
+  en_terms: [flower, garden, rose, bloom, blossom, bouquet]
+  zh_terms: [花, 花园, 玫瑰, 开花]
+  zh_not: [花钱, 花了]
+  lzh: [花, 園, 蘭]
+  lzh_not: [花釵, 花壓, 田園]
+- id: grass
+  en: Grass & weeds
+  zh: 草
+  cat: nature
+  en_terms: [grass, weeds, meadow, lawn]
+  zh_terms: [草, 草地]
+  zh_not: [草莓]
+  lzh: [草]
+- id: harvest
+  en: Fields & harvest
+  zh: 田地与收成
+  cat: nature
+  en_terms: [farm, field, harvest, crops, wheat, rice, grain, corn]
+  zh_terms: [田, 庄稼, 麦, 稻, 大米, 收割, 农田]
+  zh_not: [麦克风]
+  lzh: [田, 禾, 麥, 稻, 米, 穀, 榖, 粟, 種]
+- id: fruit
+  en: Fruit
+  zh: 水果
+  cat: nature
+  en_terms: [fruit, apple, peach, orange, grape, berry, berries, strawberry, strawberries, melon, pear, cherry, cherries]
+  zh_terms: [水果, 苹果, 桃, 西瓜, 葡萄, 草莓, 梨]
+  lzh: [果, 瓜, 棗, 桃, 梨, 柿, 柑, 桑椹]
+- id: water
+  en: Water, sea & flood
+  zh: 水、海与洪水
+  cat: nature
+  en_terms: [water, ocean, sea, lake, river, swim, swimming, swam, flood, wave, tsunami, drown, drowning, drowned, pool, underwater]
+  zh_terms: [水, 海, 河, 湖, 游泳, 洪水, 淹, 溺水, 海啸, 浪]
+  zh_not: [水果, 薪水, 口水, 水平]
+  lzh: [水, 江, 河, 海, 渡, 漲]
+  lzh_not: [水牛, 水蛭]
+  symbol: water
+- id: fire
+  en: Fire & smoke
+  zh: 火与烟
+  cat: nature
+  en_terms: [fire, burning, burned, burnt, flame, smoke, on fire, blaze]
+  en_not: [got fired, was fired, fired me, getting fired, fired from]
+  zh_terms: [火, 着火, 烧, 火灾, 烟]
+  zh_not: [火车, 火锅]
+  lzh: [火, 燒, 焰, 煙, 烟]
+- id: light
+  en: Light, lamps & candles
+  zh: 灯与烛光
+  cat: object
+  en_terms: [lamp, candle, lantern, glowing, light]
+  zh_terms: [灯, 蜡烛, 灯笼]
+  lzh: [燈, 燭]
+
+# ───────── 身体 ─────────
+- id: teeth
+  en: Teeth
+  zh: 牙齿
+  cat: body
+  en_terms: [teeth, tooth, molar, dentist]
+  zh_terms: [牙, 掉牙, 牙齿]
+  lzh: [齒, 牙]
+  lzh_not: [牙木梳]
+  symbol: teeth
+- id: hair
+  en: Hair
+  zh: 头发
+  cat: body
+  en_terms: [hair, bald, haircut, comb, combing]
+  zh_terms: [头发, 掉头发, 剪头发, 秃, 梳头]
+  lzh: [髮, 鬚, 頭禿, 梳頭, 剃頭, 梳, 篦]
+- id: naked
+  en: Being naked
+  zh: 赤身裸体
+  cat: body
+  en_terms: [naked, nude, no clothes, undressed, topless, without clothes]
+  zh_terms: [裸, 没穿衣服, 光着身子, 赤身]
+  lzh: [裸, 赤身, 露體, 無衣]
+  symbol: naked
+- id: blood
+  en: Blood & injury
+  zh: 血与受伤
+  cat: body
+  en_terms: [blood, bleeding, bled, wound, wounded, injured, injury, hurt]
+  zh_terms: [血, 流血, 受伤, 伤口]
+  lzh: [血, 傷]
+- id: illness
+  en: Illness & hospital
+  zh: 生病与医院
+  cat: body
+  en_terms: [sick, ill, illness, hospital, doctor, nurse, disease, cancer, vomit, vomiting, threw up]
+  zh_terms: [生病, 病, 医院, 医生, 护士, 呕吐]
+  lzh: [病, 疾, 嘔吐]
+- id: washing
+  en: Bathing & washing
+  zh: 洗澡与洗漱
+  cat: body
+  en_terms: [shower, bath, bathing, bathtub, wash, washing]
+  zh_terms: [洗澡, 洗头, 洗手, 淋浴, 洗脸]
+  lzh: [沐浴, 洗]
+- id: toilet
+  en: Toilets & bathrooms
+  zh: 厕所
+  cat: place
+  en_terms: [toilet, bathroom, restroom, poop, pee, peeing, urine, feces]
+  zh_terms: [厕所, 马桶, 屎, 尿, 大便, 小便]
+  lzh: [廁, 屎, 尿, 糞, 大便, 小便]
+- id: pregnancy
+  en: Pregnancy & birth
+  zh: 怀孕与生产
+  cat: body
+  en_terms: [pregnant, pregnancy, giving birth, gave birth, labor, baby bump]
+  zh_terms: [怀孕, 生孩子, 分娩, 生产]
+  lzh: [孕, 產]
+
+# ───────── 人物 ─────────
+- id: partner
+  en: Partner or spouse
+  zh: 伴侣
+  cat: people
+  en_terms: [boyfriend, girlfriend, husband, wife, partner, fiance, fiancee, spouse]
+  zh_terms: [老公, 老婆, 男朋友, 女朋友, 丈夫, 妻子, 伴侣, 对象]
+  lzh: [夫妻, 妻, 夫, 妾, 婦人]
+  lzh_not: [夫人]
+- id: ex
+  en: An ex
+  zh: 前任
+  cat: people
+  en_terms: [ex, ex-boyfriend, ex-girlfriend, ex-husband, ex-wife, former partner]
+  zh_terms: [前任, 前男友, 前女友, 前夫, 前妻]
+- id: cheating
+  en: Cheating & betrayal
+  zh: 出轨与背叛
+  cat: event
+  en_terms: [cheating, cheated, cheat, affair, unfaithful, betrayed, betrayal]
+  zh_terms: [出轨, 劈腿, 背叛, 偷情]
+- id: wedding
+  en: Wedding & marriage
+  zh: 婚礼与结婚
+  cat: event
+  en_terms: [wedding, marry, married, marrying, bride, groom, engagement, engaged, proposal, proposed]
+  zh_terms: [婚礼, 结婚, 新娘, 新郎, 求婚, 订婚]
+  lzh: [嫁, 娶, 婚]
+- id: intimacy
+  en: Kissing & intimacy
+  zh: 亲吻与亲密
+  cat: action
+  en_terms: [kiss, kissing, kissed, sex, making love, made love, slept with, hooking up, intimate]
+  zh_terms: [亲吻, 接吻, 做爱, 上床, 亲热]
+  lzh: [交接, 婦人交, 尼姑交, 神女通, 交懽]
+- id: baby
+  en: Baby or child
+  zh: 婴儿与孩子
+  cat: people
+  en_terms: [baby, babies, infant, newborn, toddler, kid, child, children, son, daughter]
+  zh_terms: [婴儿, 宝宝, 小孩, 孩子, 儿子, 女儿]
+  lzh: [小兒, 兒女, 嬰]
+- id: parents
+  en: Mother or father
+  zh: 父母
+  cat: people
+  en_terms: [mom, mum, mother, dad, father, parents, mommy, daddy]
+  zh_terms: [妈妈, 母亲, 爸爸, 父亲, 父母]
+  lzh: [父, 母]
+- id: family
+  en: Siblings & relatives
+  zh: 兄弟姐妹与亲戚
+  cat: people
+  en_terms: [sister, brother, sibling, cousin, aunt, uncle, relatives, family]
+  zh_terms: [姐姐, 妹妹, 哥哥, 弟弟, 兄弟, 姐妹, 亲戚, 家人]
+  lzh: [兄弟]
+- id: ancestors
+  en: Grandparents & ancestors
+  zh: 祖辈与先人
+  cat: people
+  en_terms: [grandma, grandmother, grandpa, grandfather, granny, ancestor, ancestors]
+  zh_terms: [奶奶, 爷爷, 外婆, 外公, 姥姥, 姥爷, 祖先]
+  lzh: [先祖, 先亡, 尊長]
+- id: deceased
+  en: Someone who has died
+  zh: 已故的人
+  cat: death
+  en_terms: [passed away, deceased, who died, dead grandma, dead grandmother, dead grandpa, dead grandfather, dead mom, dead mother, dead dad, dead father, dead friend]
+  zh_terms: [去世的, 过世的, 已故, 死去的]
+  lzh: [死人, 先亡]
+  symbol: death
+- id: stranger
+  en: A stranger
+  zh: 陌生人
+  cat: people
+  en_terms: [stranger, faceless, dark figure, shadow person, shadow figure, shadowy figure, man I didn't know, woman I didn't know, someone I didn't know]
+  zh_terms: [陌生人, 不认识的人, 黑影]
+- id: celebrity
+  en: Someone famous
+  zh: 名人
+  cat: people
+  en_terms: [celebrity, famous, singer, actor, actress, popstar]
+  zh_terms: [明星, 名人, 偶像, 歌手, 演员]
+- id: authority
+  en: Royalty & people in power
+  zh: 帝王与权贵
+  cat: people
+  en_terms: [king, queen, emperor, empress, president, prince, princess, royal, royalty]
+  zh_terms: [皇帝, 国王, 女王, 王子, 公主, 总统, 领导]
+  lzh: [帝王, 君王, 天子, 王侯, 后妃, 太子, 貴人, 朝廷, 官府, 尊長, 聖賢]
+- id: work
+  en: Work & the office
+  zh: 工作与公司
+  cat: place
+  en_terms: [work, office, job, boss, coworker, colleague, meeting, fired, my manager]
+  zh_terms: [上班, 公司, 同事, 老板, 开会, 被炒, 工作]
+- id: school
+  en: School
+  zh: 学校
+  cat: place
+  en_terms: [school, classroom, teacher, high school, college, university, class, homework]
+  zh_terms: [学校, 教室, 老师, 上课, 大学, 作业]
+- id: exam
+  en: Exams & tests
+  zh: 考试
+  cat: event
+  en_terms: [exam, test, quiz, finals, unprepared, didn't study, forgot to study]
+  zh_terms: [考试, 考场, 没复习, 答不出]
+  symbol: exam
+
+# ───────── 动作与情节 ─────────
+- id: flying
+  en: Flying
+  zh: 飞翔
+  cat: action
+  en_terms: [flying, flew, i could fly, can fly, soar, soaring, levitate, levitating, floating, floated]
+  zh_terms: [飞, 飘, 浮在空中]
+  zh_not: [飞机]
+  lzh: [飛, 羽翼, 上天]
+  lzh_not: [蚤飛, 魚飛, 群飛, 對飛, 燕飛]
+  symbol: flying
+- id: falling
+  en: Falling
+  zh: 坠落
+  cat: action
+  en_terms: [fall, fell, falling, fallen, plummet, plummeting, dropped off, tumbling]
+  en_not: [fall asleep, fell asleep, falling asleep, fall in love, fell in love, falling in love, fall love, fell love, falling love, fall apart, fell apart, falling apart]
+  zh_terms: [掉下, 坠落, 摔, 跌, 往下掉, 掉进]
+  lzh: [墜, 跌, 墮, 落地, 落井, 落水, 落廁]
+  symbol: falling
+- id: chased
+  en: Being chased
+  zh: 被追赶
+  cat: action
+  en_terms: [chased, chasing me, chasing us, chase, pursued, following me, hunting me, after me, running away from, ran away from]
+  zh_terms: [追, 逃, 跑不掉, 甩不掉, 逃跑]
+  lzh: [追, 逃, 趕]
+  symbol: chased
+- id: climbing
+  en: Climbing
+  zh: 攀爬
+  cat: action
+  en_terms: [climb, climbing, climbed, ladder]
+  zh_terms: [爬, 攀登, 梯子, 往上爬]
+  lzh: [登, 上山, 上樹, 上屋, 上城, 上樓, 昇山, 上坡]
+- id: trapped
+  en: Trapped or unable to move
+  zh: 被困、动不了
+  cat: action
+  en_terms: [trapped, stuck, can't move, couldn't move, paralyzed, paralysed, can't scream, couldn't scream, can't run, couldn't run, kidnapped, abducted, tied up, captured]
+  zh_terms: [被困, 动不了, 鬼压床, 喊不出, 跑不动, 绑架, 被绑]
+  lzh: [羅網, 綁, 縛]
+- id: hiding
+  en: Hiding
+  zh: 躲藏
+  cat: action
+  en_terms: [hide, hiding, hid, hidden from]
+  zh_terms: [躲, 藏起来, 躲起来]
+  lzh: [伏藏]
+- id: lost
+  en: Lost, or losing something
+  zh: 迷路或丢东西
+  cat: action
+  en_terms: [lost, can't find, couldn't find, missing, maze, lose, losing]
+  zh_terms: [迷路, 找不到, 丢了, 不见了, 弄丢]
+  lzh: [失去, 失落, 失卻, 失履, 失]
+- id: late
+  en: Running late
+  zh: 迟到、赶不上
+  cat: event
+  en_terms: [late, running late, missed the train, missed the bus, missed my flight, missed the flight, missed the plane]
+  zh_terms: [迟到, 赶不上, 错过, 来不及]
+- id: gift
+  en: Giving & receiving
+  zh: 赠送与收到
+  cat: action
+  en_terms: [gift, present, gave me, gave him, gave her, handed me, received]
+  zh_terms: [礼物, 送我, 送给, 收到]
+  lzh: [贈, 賜, 送, 人與, 與人, 與之]
+- id: found
+  en: Finding something
+  zh: 捡到、找到
+  cat: action
+  en_terms: [found, find, picked up, discovered]
+  en_not: [found myself, find myself, finding myself]
+  zh_terms: [捡到, 找到, 发现]
+  lzh: [拾得]
+- id: eating
+  en: Eating & feasts
+  zh: 吃东西与宴席
+  cat: action
+  en_terms: [eat, eating, ate, food, meal, dinner, feast, restaurant, hungry, banquet]
+  zh_terms: [吃, 饭, 食物, 宴会, 餐厅, 饿]
+  lzh: [食, 吃, 筵, 宴, 饅頭, 餅, 飯, 肉]
+- id: drinking
+  en: Drinking & alcohol
+  zh: 喝酒
+  cat: action
+  en_terms: [drink, drinking, drunk, wine, beer, alcohol, cocktail]
+  zh_terms: [喝酒, 醉, 酒, 喝醉]
+  zh_not: [酒店]
+  lzh: [酒, 醉, 飲]
+- id: crying
+  en: Crying
+  zh: 哭泣
+  cat: action
+  en_terms: [cry, crying, cried, tears, sobbing, weeping, wept]
+  zh_terms: [哭, 流泪, 大哭]
+  lzh: [哭, 泣]
+- id: music
+  en: Music, dancing & parties
+  zh: 音乐、跳舞与聚会
+  cat: action
+  en_terms: [sing, singing, sang, dance, dancing, danced, music, concert, party, parties, celebration, birthday]
+  zh_terms: [唱歌, 跳舞, 音乐, 派对, 演唱会, 聚会, 生日]
+  lzh: [歌, 舞, 笛, 鼓, 笙, 琵琶, 拍板, 樂]
+- id: hug
+  en: Hugging & holding
+  zh: 拥抱
+  cat: action
+  en_terms: [hug, hugging, hugged, embrace, embraced, cuddle, cuddling]
+  zh_terms: [拥抱, 抱着, 抱住]
+  zh_not: [抱歉]
+  lzh: [抱, 懷]
+- id: argument
+  en: Arguing & shouting
+  zh: 争吵
+  cat: action
+  en_terms: [argue, arguing, argued, argument, yelling, yelled, shouting, shouted, scolded]
+  zh_terms: [吵架, 骂, 争吵, 吼]
+  lzh: [罵, 爭]
+- id: fight
+  en: Fighting & being hit
+  zh: 打架与挨打
+  cat: action
+  en_terms: [fight, fighting, fought, punch, punched, hit me, beat me, beaten, kicked, slapped]
+  zh_terms: [打架, 被打, 打我, 踢, 打人]
+  lzh: [打, 鬥, 踢]
+  lzh_not: [打鼓, 打球]
+- id: killing
+  en: Killing & attacks
+  zh: 杀戮与袭击
+  cat: event
+  en_terms: [kill, killed, killing, murder, murdered, stab, stabbed, shot, shooting, attacked, attack]
+  zh_terms: [杀, 被杀, 谋杀, 刺, 枪击, 袭击]
+  zh_not: [刺激]
+  lzh: [殺, 斫, 砍, 刺, 斷頭]
+  lzh_not: [刺史]
+- id: dream-in-dream
+  en: A dream within a dream
+  zh: 梦中梦
+  cat: action
+  en_terms: [dream within a dream, false awakening, still dreaming, thought i was awake, thought i woke up, woke up in the dream, lucid, realized i was dreaming]
+  zh_terms: [梦中梦, 以为醒了, 清醒梦, 知道自己在做梦]
+  symbol: dream-within-dream
+
+# ───────── 地点 ─────────
+- id: house
+  en: House & rooms
+  zh: 房子与房间
+  cat: place
+  en_terms: [house, home, apartment, room, building, mansion, attic, basement]
+  zh_terms: [房子, 家里, 屋, 房间, 楼, 阁楼, 地下室]
+  lzh: [屋, 宅, 房, 堂, 舍, 樓, 閣, 宮, 倉, 庫]
+- id: childhood-home
+  en: Childhood home
+  zh: 小时候的家
+  cat: place
+  en_terms: [childhood home, house i grew up in, my old house, old house, grandparents' house, grandma's house]
+  zh_terms: [小时候住, 老家, 以前的家, 老房子, 小时候的家]
+- id: hidden-room
+  en: A hidden or new room
+  zh: 密室或没见过的房间
+  cat: place
+  en_terms: [secret room, hidden room, new room, extra room, room i'd never seen, room i never knew]
+  zh_terms: [密室, 暗门, 没见过的房间, 多出来的房间]
+- id: door
+  en: Doors, gates & keys
+  zh: 门与钥匙
+  cat: place
+  en_terms: [door, gate, locked, key, keys, doorway]
+  zh_terms: [门, 钥匙, 锁, 大门]
+  zh_not: [部门]
+  lzh: [門, 戶]
+- id: stairs
+  en: Stairs & elevators
+  zh: 楼梯与电梯
+  cat: place
+  en_terms: [stairs, staircase, elevator, lift, escalator]
+  zh_terms: [楼梯, 电梯, 扶梯]
+- id: well
+  en: A well
+  zh: 井
+  cat: place
+  en_terms: [a well, the well, water well, wishing well]
+  zh_terms: [井]
+  lzh: [井]
+- id: kitchen
+  en: Kitchen & cooking
+  zh: 厨房与做饭
+  cat: place
+  en_terms: [kitchen, cooking, cooked, stove, oven]
+  zh_terms: [厨房, 做饭, 灶, 锅]
+  lzh: [灶, 廚, 釜, 鍋, 鼎, 臼, 盆, 甕, 鐺, 盞, 碗, 碟]
+- id: bed
+  en: Bed & bedroom
+  zh: 床与卧室
+  cat: place
+  en_terms: [bed, bedroom, pillow, blanket, sheets, mattress]
+  zh_terms: [床, 卧室, 枕头, 被子]
+  zh_not: [起床]
+  lzh: [床, 帳, 席, 蓆, 枕, 褥, 毯, 簾, 幔]
+- id: temple
+  en: Temples & churches
+  zh: 寺庙与教堂
+  cat: place
+  en_terms: [church, temple, chapel, mosque, shrine, monastery, cathedral]
+  zh_terms: [教堂, 寺庙, 庙, 寺]
+  lzh: [寺, 廟, 道宮]
+- id: city
+  en: City, market & shops
+  zh: 城市、集市与商店
+  cat: place
+  en_terms: [city, cities, town, market, mall, shop, store, shopping, crowd, crowded]
+  zh_terms: [城市, 商场, 市场, 逛街, 购物, 人群]
+  lzh: [城, 市]
+- id: road
+  en: Roads & journeys
+  zh: 道路与远行
+  cat: place
+  en_terms: [road, street, path, highway, journey, trip, travel, traveling, travelling]
+  zh_terms: [路, 街, 旅行, 出远门, 走路]
+  lzh: [路, 道中, 道路, 遠行, 行路]
+- id: bridge
+  en: Bridges
+  zh: 桥
+  cat: place
+  en_terms: [bridge]
+  zh_terms: [桥]
+  lzh: [橋]
+- id: prison
+  en: Police, arrest & prison
+  zh: 警察、被抓与监狱
+  cat: place
+  en_terms: [police, cop, arrested, jail, prison, handcuffs, trial, court, judge]
+  zh_terms: [警察, 被抓, 监狱, 坐牢, 手铐, 法院, 法官]
+  lzh: [獄, 牢, 枷, 鎖, 罪人, 刑, 決罰, 拷, 杖, 詞訟, 赦]
+- id: grave
+  en: Graves, coffins & funerals
+  zh: 坟墓、棺材与葬礼
+  cat: death
+  en_terms: [coffin, grave, cemetery, funeral, tomb, buried, burial, casket]
+  zh_terms: [棺材, 坟, 墓, 葬礼, 出殡, 埋]
+  zh_not: [埋怨]
+  lzh: [棺, 槨, 墓, 塚, 喪車, 孝服, 弔]
+  symbol: death
+
+# ───────── 物件 ─────────
+- id: mirror
+  en: Mirrors
+  zh: 镜子
+  cat: object
+  en_terms: [mirror, reflection]
+  zh_terms: [镜子, 镜]
+  zh_not: [眼镜]
+  lzh: [鏡]
+- id: clothes
+  en: Clothes
+  zh: 衣服
+  cat: object
+  en_terms: [clothes, dress, outfit, shirt, coat, gown, wearing]
+  zh_terms: [衣服, 裙子, 穿着, 外套]
+  lzh: [衣, 服, 袍, 錦, 衫, 蓑, 帕, 布, 帛, 絹, 針線, 腰帶, 官帶, 冠帶]
+- id: shoes
+  en: Shoes
+  zh: 鞋
+  cat: object
+  en_terms: [shoe, shoes, boots, sandals, heels, sneakers, barefoot]
+  zh_terms: [鞋, 靴子, 光脚]
+  lzh: [鞋, 履, 靴]
+- id: hat
+  en: Hats & crowns
+  zh: 帽子与冠
+  cat: object
+  en_terms: [hat, crown, cap, tiara, veil]
+  zh_terms: [帽子, 王冠, 头纱]
+  lzh: [冠, 帽, 巾, 簪]
+  lzh_not: [女冠]
+- id: jewelry
+  en: Gold, jewels & treasure
+  zh: 金银珠宝
+  cat: object
+  en_terms: [gold, golden, silver, jewelry, jewellery, jewel, diamond, pearl, necklace, treasure, jade, bracelet, earrings, ring on my finger]
+  zh_terms: [金子, 黄金, 银, 珠宝, 钻石, 珍珠, 项链, 戒指, 宝藏, 玉, 手镯, 耳环]
+  zh_not: [玉米]
+  lzh: [金, 銀, 珠, 玉, 寶, 釵, 釧, 環, 鈿]
+- id: money
+  en: Money
+  zh: 钱
+  cat: object
+  en_terms: [money, cash, wallet, coin, coins, rich, lottery, debt, paying]
+  zh_terms: [钱, 钱包, 中奖, 彩票, 硬币, 欠债]
+  lzh: [錢, 財]
+- id: weapon
+  en: Knives & weapons
+  zh: 刀与武器
+  cat: object
+  en_terms: [knife, knives, sword, gun, weapon, axe, scissors, arrow, bow, armor, armour]
+  zh_terms: [刀, 剑, 枪, 武器, 斧, 剪刀, 弓箭]
+  lzh: [刀, 劍, 斧, 鎗, 槊, 弓, 弩, 矢, 戈, 鉞, 甲]
+- id: writing
+  en: Books, letters & writing
+  zh: 书、信与写字
+  cat: object
+  en_terms: [book, letter, writing, wrote, pen, paper, reading, library, notebook]
+  zh_terms: [书, 信, 写字, 笔, 读书, 图书馆, 本子]
+  zh_not: [相信, 信息, 微信, 自信, 信用]
+  lzh: [書, 筆, 紙, 硯, 墨, 經, 印]
+- id: phone
+  en: Phones
+  zh: 手机与电话
+  cat: object
+  en_terms: [phone, phone call, text message, texting, can't dial, couldn't dial]
+  zh_terms: [手机, 电话, 打不通, 发消息]
+- id: car
+  en: Cars & driving
+  zh: 开车与汽车
+  cat: object
+  en_terms: [car, driving, drove, drive, bus, truck, taxi, brakes, car crash, crashed]
+  zh_terms: [车, 开车, 汽车, 公交, 刹车, 车祸]
+  zh_not: [火车]
+  lzh: [車]
+- id: boat
+  en: Boats & ships
+  zh: 船
+  cat: object
+  en_terms: [boat, ship, sailing, ferry, canoe, yacht]
+  zh_terms: [船, 轮船, 坐船]
+  lzh: [船, 舟]
+- id: plane
+  en: Planes & airports
+  zh: 飞机与机场
+  cat: object
+  en_terms: [plane, airplane, aeroplane, airport, flight, plane crash]
+  zh_terms: [飞机, 机场, 航班, 坠机]
+- id: train
+  en: Trains & stations
+  zh: 火车与车站
+  cat: object
+  en_terms: [train, subway, metro, station, railway]
+  zh_terms: [火车, 地铁, 车站, 高铁]
+
+# ───────── 动物 ─────────
+- id: snake
+  en: Snakes
+  zh: 蛇
+  cat: animal
+  en_terms: [snake, serpent, viper, cobra, python, rattlesnake]
+  zh_terms: [蛇, 蟒]
+  lzh: [蛇, 蟒]
+- id: dragon
+  en: Dragons
+  zh: 龙
+  cat: animal
+  en_terms: [dragon]
+  zh_terms: [龙]
+  lzh: [龍]
+- id: big-cat
+  en: Tigers, lions & big cats
+  zh: 虎、狮与豹
+  cat: animal
+  en_terms: [tiger, lion, leopard, panther, jaguar, cheetah]
+  zh_terms: [老虎, 狮子, 豹]
+  lzh: [虎, 獅, 豹]
+- id: wolf
+  en: Wolves
+  zh: 狼
+  cat: animal
+  en_terms: [wolf, wolves]
+  zh_terms: [狼]
+  lzh: [狼]
+- id: dog
+  en: Dogs
+  zh: 狗
+  cat: animal
+  en_terms: [dog, puppy, puppies]
+  zh_terms: [狗, 小狗]
+  lzh: [犬, 狗]
+- id: cat
+  en: Cats
+  zh: 猫
+  cat: animal
+  en_terms: [cat, kitten, kitty]
+  zh_terms: [猫, 小猫]
+  lzh: [貓]
+- id: rat
+  en: Rats & mice
+  zh: 老鼠
+  cat: animal
+  en_terms: [rat, mouse, mice]
+  zh_terms: [老鼠]
+  lzh: [鼠]
+- id: horse
+  en: Horses & donkeys
+  zh: 马与驴
+  cat: animal
+  en_terms: [horse, pony, donkey, mule, camel]
+  zh_terms: [马, 驴, 骆驼]
+  zh_not: [马上, 马桶, 马路]
+  lzh: [馬, 驢, 騾, 駱駝]
+- id: cow
+  en: Cows & bulls
+  zh: 牛
+  cat: animal
+  en_terms: [cow, bull, ox, cattle, calf]
+  zh_terms: [牛]
+  zh_not: [牛奶]
+  lzh: [牛]
+- id: pig
+  en: Pigs
+  zh: 猪
+  cat: animal
+  en_terms: [pig, piglet, boar]
+  zh_terms: [猪]
+  lzh: [豬, 豚]
+- id: sheep
+  en: Sheep & goats
+  zh: 羊
+  cat: animal
+  en_terms: [sheep, lamb, goat]
+  zh_terms: [羊]
+  lzh: [羊]
+- id: bird
+  en: Birds
+  zh: 鸟
+  cat: animal
+  en_terms: [bird, crow, raven, owl, eagle, swan, peacock, parrot, dove, pigeon, chicken, duck, goose, hen, rooster, crane, swallow]
+  zh_terms: [鸟, 乌鸦, 鸡, 鸭, 鹅, 孔雀, 鹦鹉, 鸽子, 凤凰, 鹤, 燕子, 猫头鹰, 老鹰]
+  lzh: [鳥, 雀, 燕, 鶴, 鴉, 鳳, 凰, 雞, 鵝, 鴨, 鸚鵡, 鳩, 鴛鴦, 鳧, 鷂]
+- id: fish
+  en: Fish
+  zh: 鱼
+  cat: animal
+  en_terms: [fish, fishing, koi, goldfish, shark, whale]
+  zh_terms: [鱼, 钓鱼, 鲨鱼, 鲸]
+  lzh: [魚, 鯉]
+- id: sea-creature
+  en: Crabs, shrimp & shells
+  zh: 螃蟹、虾与贝壳
+  cat: animal
+  en_terms: [crab, shrimp, lobster, clam, oyster, octopus, seashell, jellyfish]
+  zh_terms: [螃蟹, 虾, 章鱼, 贝壳, 水母]
+  lzh: [螃蟹, 蝦, 蛤, 螺]
+- id: turtle
+  en: Turtles
+  zh: 龟
+  cat: animal
+  en_terms: [turtle, tortoise]
+  zh_terms: [乌龟, 龟]
+  lzh: [龜, 鱉]
+- id: insects
+  en: Insects & bugs
+  zh: 虫子
+  cat: animal
+  en_terms: [bug, insect, bee, wasp, ant, worm, cockroach, moth, mosquito, maggot, beetle, centipede, cricket, dragonfly]
+  zh_terms: [虫, 蜜蜂, 蚂蚁, 蟑螂, 蚊子, 蛆, 蜈蚣, 蜻蜓, 蛾]
+  lzh: [蟲, 蜂, 蛾, 蚤, 蜻蜓, 蜈蚣, 蚯蚓, 蚊, 蠅, 蟻, 促織, 螻蟈, 蜣蜋, 蛭, 蜓蚰]
+- id: butterfly
+  en: Butterflies
+  zh: 蝴蝶
+  cat: animal
+  en_terms: [butterfly, butterflies]
+  zh_terms: [蝴蝶, 蝶]
+  lzh: [蝶]
+  symbol: butterfly
+- id: spider
+  en: Spiders
+  zh: 蜘蛛
+  cat: animal
+  en_terms: [spider, cobweb, spiderweb]
+  zh_terms: [蜘蛛, 蜘蛛网]
+- id: rabbit
+  en: Rabbits
+  zh: 兔子
+  cat: animal
+  en_terms: [rabbit, bunny, bunnies, hare]
+  zh_terms: [兔子, 兔]
+  lzh: [兔]
+- id: deer
+  en: Deer
+  zh: 鹿
+  cat: animal
+  en_terms: [deer, stag, fawn]
+  zh_terms: [鹿]
+  lzh: [鹿, 獐]
+- id: monkey
+  en: Monkeys & apes
+  zh: 猴子
+  cat: animal
+  en_terms: [monkey, ape, gorilla, chimpanzee]
+  zh_terms: [猴子, 猩猩]
+  lzh: [猴]
+- id: bear
+  en: Bears
+  zh: 熊
+  cat: animal
+  en_terms: [bear]
+  zh_terms: [熊]
+  lzh: [熊, 羆]
+- id: elephant
+  en: Elephants
+  zh: 大象
+  cat: animal
+  en_terms: [elephant]
+  zh_terms: [大象, 象]
+  zh_not: [现象, 印象, 想象, 对象, 形象, 象征]
+  lzh: [象]
+- id: bat
+  en: Bats
+  zh: 蝙蝠
+  cat: animal
+  en_terms: [vampire bat, bats flying, a bat flew]
+  zh_terms: [蝙蝠]
+  lzh: [蝙蝠]
+- id: mythical
+  en: Mythical creatures
+  zh: 神兽
+  cat: animal
+  en_terms: [unicorn, phoenix, mermaid, fairy, fairies]
+  zh_terms: [麒麟, 凤凰, 独角兽, 美人鱼, 仙女]
+  lzh: [麒麟, 鳳凰]
+
+# ───────── 神灵与超自然 ─────────
+- id: ghost
+  en: Ghosts & demons
+  zh: 鬼与恶魔
+  cat: spirit
+  en_terms: [ghost, spirit, demon, haunted, possessed, poltergeist, evil presence]
+  zh_terms: [鬼, 恶魔, 闹鬼, 附身, 幽灵]
+  lzh: [鬼]
+- id: divine
+  en: Gods, angels & holy figures
+  zh: 神佛与天使
+  cat: spirit
+  en_terms: [god, angel, jesus, buddha, goddess, divine, saint, priest, nun, monk, religious, bible, catholic, heaven's gate]
+  en_not: [oh my god, oh god, thank god, my god, god knows, omg]
+  zh_terms: [神, 佛, 菩萨, 天使, 上帝, 神仙, 和尚, 尼姑, 道士]
+  zh_not: [精神, 神经]
+  lzh: [神, 佛, 仙, 菩薩, 老君, 聖, 僧, 尼, 道士, 法師, 和尚, 女冠]
+- id: praying
+  en: Praying & rituals
+  zh: 祈祷与祭拜
+  cat: spirit
+  en_terms: [pray, praying, prayed, prayer, ritual, incense, worship]
+  zh_terms: [祈祷, 烧香, 拜佛, 祭拜, 许愿]
+  lzh: [燒香, 禮拜, 祭祀, 拜, 卜]
+- id: monster
+  en: Monsters, zombies & aliens
+  zh: 怪物、丧尸与外星人
+  cat: spirit
+  en_terms: [monster, zombie, creature, alien, ufo]
+  zh_terms: [怪物, 丧尸, 外星人, 飞碟]
+
+# ───────── 死亡与大事件 ─────────
+- id: death
+  en: Death & dying
+  zh: 死亡
+  cat: death
+  en_terms: [death, die, died, dying, dead]
+  zh_terms: [死, 去世, 死亡, 死了]
+  zh_not: [笑死, 累死, 死机, 吓死]
+  lzh: [死, 亡]
+  symbol: death
+- id: thief
+  en: Thieves & intruders
+  zh: 小偷与闯入者
+  cat: event
+  en_terms: [thief, thieves, robber, burglar, intruder, break-in, broke in, robbed, stolen, stole]
+  zh_terms: [小偷, 强盗, 闯进, 被偷, 被抢, 入室]
+  lzh: [賊, 盜]
+- id: war
+  en: War & soldiers
+  zh: 战争与军队
+  cat: event
+  en_terms: [war, army, soldier, battle, military, bomb, nuclear, missile]
+  zh_terms: [战争, 军队, 士兵, 打仗, 炸弹, 核]
+  zh_not: [核对, 考核, 核心]
+  lzh: [軍, 兵, 陣, 征人, 甲胄]
+- id: apocalypse
+  en: End of the world
+  zh: 世界末日
+  cat: event
+  en_terms: [end of the world, apocalypse, apocalyptic, asteroid, world ending, world end]
+  zh_terms: [世界末日, 末日]
+
+# ───────── 感受与视角（参照 Das 等 2025 的 Feelings、Sights、Sounds 等主题补充） ─────────
+- id: fear
+  en: Fear & panic
+  zh: 害怕与惊慌
+  cat: feeling
+  en_terms: [scared, terrified, afraid, frightened, frightening, scary, panic, panicked, panicking, anxious, anxiety, horrified, creepy]
+  zh_terms: [害怕, 恐惧, 吓, 惊慌, 恐慌, 慌, 焦虑, 毛骨悚然]
+  zh_not: [吓死]
+- id: peace
+  en: Joy & peace
+  zh: 快乐与平静
+  cat: feeling
+  en_terms: [happy, happiest, peaceful, calm, relieved, relief, joy, joyful, bliss, blissful, felt safe, at peace]
+  zh_terms: [开心, 快乐, 平静, 幸福, 安心, 放松, 安宁]
+- id: cant-breathe
+  en: Can't breathe
+  zh: 喘不过气
+  cat: body
+  en_terms: [can't breathe, couldn't breathe, could not breathe, suffocating, suffocated, choking, choked, gasping]
+  zh_terms: [喘不过气, 窒息, 呼吸不了, 憋气, 透不过气]
+- id: voices
+  en: Voices & sounds
+  zh: 声音与人声
+  cat: action
+  en_terms: [voice, voices, whisper, whispering, whispers, heard someone, footsteps, screaming in my head]
+  zh_terms: [声音, 有人说话, 耳语, 脚步声, 听到]
+- id: running
+  en: Running
+  zh: 奔跑
+  cat: action
+  en_terms: [run, running, sprinting, sprinted, ran fast]
+  en_not: [ran into, run into, running into, ran out of, run out of, running out of, running late]
+  zh_terms: [跑, 奔跑, 狂奔]
+  zh_not: [跑不掉, 跑不动]
+- id: size
+  en: Growing or shrinking
+  zh: 变大或变小
+  cat: action
+  en_terms: [giant, gigantic, huge, tiny, shrinking, shrank, shrunk, grew taller, enormous]
+  zh_terms: [巨大, 变大, 变小, 缩小, 巨人]
+- id: observer
+  en: Seeing yourself from outside
+  zh: 从外面看到自己
+  cat: action
+  en_terms: [third person, watching myself, saw myself, out of body, out-of-body, from above myself]
+  zh_terms: [看到自己, 第三人称, 灵魂出窍, 看着自己]
+- id: screen
+  en: Screens, films & games
+  zh: 影视与游戏
+  cat: object
+  en_terms: [movie, film, tv, television, anime, video game, videogame, minecraft, vr, cartoon]
+  zh_terms: [电影, 电视, 动漫, 游戏, 打游戏, 动画]

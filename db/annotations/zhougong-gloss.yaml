@@ -1,0 +1,4497 @@
+# 《周公解梦》释义初稿（英文 + 白话），以及释义时顺带做的吉凶、意象修正和校勘备注。
+# 由本站编者分四批起草，并由另一位编者独立复核（2026-12-01），通过的标为 checked；
+# 读法存疑、需要网站作者定夺的仍为 draft，note 里写“待定”。
+# 规则见 db/README.md；与 zhougong.yaml 写同一条目时，字段会合并。
+- id: zg-01-001
+  gloss_en: "The gate of heaven swinging open: an influential patron will recommend you and help you rise."
+  gloss_zh: 梦见天门打开：会有贵人举荐提携。
+  tone: good
+  review: checked
+- id: zg-01-002
+  gloss_en: "Light from the sky shining down on you: illness will leave you."
+  gloss_zh: 梦见天光照耀：疾病将会消除。
+  motifs_add:
+    - light
+  review: checked
+- id: zg-01-003
+  gloss_en: "The sky clearing and the rain passing off: a hundred worries will lift."
+  gloss_zh: 梦见天放晴、雨散去：种种忧愁都会消散。
+  review: checked
+- id: zg-01-004
+  gloss_en: "The sky growing light at daybreak: a woman of the house will give birth to a son who will do well."
+  gloss_zh: 梦见天亮：妇人将生贵子。
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-01-005
+  gloss_en: "The gate of heaven glowing red: a great rise in your fortunes."
+  gloss_zh: 梦见天门呈红色：将有大的发达。
+  tone: good
+  review: checked
+- id: zg-01-006
+  gloss_en: "Turning your face up toward the sky: great wealth and honour."
+  gloss_zh: 梦见仰面朝天：大富大贵。
+  review: checked
+- id: zg-01-007
+  gloss_en: "Riding a dragon up into the sky: great honour and high standing."
+  gloss_zh: 梦见骑龙上天：主大贵。
+  review: checked
+- id: zg-01-008
+  gloss_en: "Going up into the sky to seek a wife: your sons and daughters will rise to standing."
+  gloss_zh: 梦见上天求娶妻子：儿女将会显贵。
+  review: checked
+- id: zg-01-009
+  gloss_en: "Taking something down from the sky: a rank among kings and marquises."
+  gloss_zh: 梦见从天上取东西：将位至王侯。
+  review: checked
+- id: zg-01-011
+  gloss_en: "Climbing up to the sky, or up onto a roof: you will gain high office."
+  gloss_zh: 梦见登天或爬上屋顶：将得高官。
+  review: checked
+- id: zg-01-012
+  gloss_en: "The sky cracking open: fear that the country will be torn apart."
+  gloss_zh: 梦见天裂开：有国家分裂之忧。
+  review: checked
+- id: zg-01-013
+  gloss_en: "Bright stars in the sky: lords and high ministers will come your way."
+  gloss_zh: 梦见天上星星明亮：将有公卿到来。
+  tone: good
+  review: checked
+- id: zg-01-014
+  gloss_en: "The sky about to brighten into dawn: added years of life, a good sign."
+  gloss_zh: 梦见天将破晓：增益寿命，吉。
+  note: 「天愈鐃」语义不通，「鐃」疑为「曉」之误（形近），或当作「天欲曉」，姑按天将破晓解。
+  review: checked
+- id: zg-01-015
+  gloss_en: "Crossing the River of Heaven, the Milky Way: something lucky lies ahead."
+  gloss_zh: 梦见渡过天河：将有吉事。
+  motifs_add:
+    - stars
+  review: checked
+- id: zg-01-016
+  gloss_en: "Heaven and earth rich and abundant: whatever you seek, you will get."
+  gloss_zh: 梦见天地丰饶：所求之事都能得到。
+  note: 「天地富」语义不明，疑有讹字，姑按天地丰饶解。
+  review: checked
+- id: zg-01-017
+  gloss_en: "A messenger from the Lord of Heaven: great good fortune."
+  gloss_zh: 梦见天公的使者：有大吉祥。
+  motifs_add:
+    - divine
+  review: checked
+- id: zg-01-018
+  gloss_en: "The sun and moon just rising: the household will thrive."
+  gloss_zh: 梦见日月初升：家道昌盛。
+  review: checked
+- id: zg-01-019
+  gloss_en: "The sun and moon shining on you: you will gain an important post."
+  gloss_zh: 梦见日月照在身上：将得到重要职位。
+  review: checked
+- id: zg-01-020
+  gloss_en: "The sun and moon going down: fear of losing your father and mother."
+  gloss_zh: 梦见日月落下：忧虑父母亡故。
+  tone: bad
+  review: checked
+- id: zg-01-021
+  gloss_en: "The sun and moon dim and dark: a good sign for a pregnant woman."
+  gloss_zh: 梦见日月昏暗：对孕妇是吉兆。
+  review: checked
+- id: zg-01-022
+  gloss_en: "The sun and moon about to rise: you will receive an official post."
+  gloss_zh: 梦见日月将要升起：将得官职。
+  review: checked
+- id: zg-01-023
+  gloss_en: "The sun and moon coming together: your wife will have a child."
+  gloss_zh: 梦见日月相会：妻子将有孩子。
+  tone: good
+  review: checked
+- id: zg-01-024
+  gloss_en: "The sun and moon sinking behind the mountains: servants will cheat their master."
+  gloss_zh: 梦见日月衔山（落到山边）：奴仆欺主。
+  tone: bad
+  review: checked
+- id: zg-01-025
+  gloss_en: "Carrying the sun and moon on your back or in your arms: honour like that of a prince or marquis."
+  gloss_zh: 梦见背负或怀抱日月：将贵为侯王。
+  review: checked
+- id: zg-01-026
+  gloss_en: "Swallowing the sun and moon: you will surely have a son who does well."
+  gloss_zh: 梦见吞下日月：当生贵子。
+  review: checked
+- id: zg-01-027
+  gloss_en: "Bowing in worship to the sun and moon: great good fortune and prosperity."
+  gloss_zh: 梦见礼拜日月：大吉大昌。
+  review: checked
+- id: zg-01-028
+  gloss_en: "Sunlight streaming into the house: rank and office will come."
+  gloss_zh: 梦见阳光照进屋里：官位将至。
+  review: checked
+- id: zg-01-029
+  gloss_en: "The sun just rising in a cloudless sky: very lucky."
+  gloss_zh: 梦见太阳初升、天上无云：大吉。
+  review: checked
+- id: zg-01-030
+  gloss_en: "The sun rising and shining brightly: something good will happen."
+  gloss_zh: 梦见日出放光：有好事。
+  tone: good
+  review: checked
+- id: zg-01-031
+  gloss_en: "Clouds parting and the sun coming out: troubles will scatter."
+  gloss_zh: 梦见云开日出：凶事消散。
+  review: checked
+- id: zg-01-032
+  gloss_en: "The sun coming into your bosom: a son who will do well; if it is the moon, a daughter."
+  gloss_zh: 梦见太阳入怀：生贵子；月亮入怀：生女儿。
+  tone: good
+  motifs_add:
+    - moon
+  review: checked
+- id: zg-01-033
+  gloss_en: "Bowing to the stars and moon and burning incense: very lucky."
+  gloss_zh: 梦见拜星月、烧香：大吉。
+  review: checked
+- id: zg-01-034
+  gloss_en: "Clouds suddenly covering the sun: something shady is being kept hidden."
+  gloss_zh: 梦见云忽然遮住太阳：有见不得人的隐私之事。
+  tone: bad
+  review: checked
+- id: zg-01-035
+  gloss_en: "A star coming into your bosom: a son who will do well will be born."
+  gloss_zh: 梦见星星入怀：将生贵子。
+  review: checked
+- id: zg-01-036
+  gloss_en: "A star falling: illness and legal trouble."
+  gloss_zh: 梦见星星坠落：将有疾病和官司。
+  motifs_remove:
+    - illness
+  review: checked
+- id: zg-01-037
+  gloss_en: "Stars standing in rows: more servants will join your household."
+  gloss_zh: 梦见群星排列成行：将添奴婢。
+  tone: good
+  review: checked
+- id: zg-01-038
+  gloss_en: "Holding the stars in your hands: great wealth and honour."
+  gloss_zh: 梦见手里拿着星宿：大富大贵。
+  review: checked
+- id: zg-01-039
+  gloss_en: "A shooting star that never comes down: you will move house."
+  gloss_zh: 梦见流星没有坠落：将迁居。
+  review: checked
+- id: zg-01-040
+  gloss_en: "Roaming the sky and touching the stars: you will rise to the rank of a high minister."
+  gloss_zh: 梦见巡游天上、手摸星辰：将位至公卿。
+  tone: good
+  motifs_add:
+    - flying
+  review: checked
+- id: zg-01-041
+  gloss_en: "Clouds rising on every side: a good time for trade."
+  gloss_zh: 梦见四方云起：做买卖吉利。
+  review: checked
+- id: zg-01-042
+  gloss_en: "Clouds of five colours: great good fortune and prosperity."
+  gloss_zh: 梦见五色彩云：大吉大昌。
+  review: checked
+- id: zg-01-043
+  gloss_en: "Coloured clouds: red or white ones are lucky, blue-green or black ones unlucky."
+  gloss_zh: 梦见云彩：红云、白云吉，青云、黑云凶。
+  tone: mixed
+  review: checked
+- id: zg-01-044
+  gloss_en: "Seeing drifting clouds: what you set out to do will not succeed."
+  gloss_zh: 梦见浮云：做事不成。
+  review: checked
+- id: zg-01-045
+  gloss_en: "Clouds and mist veiling everything: very lucky and favourable."
+  gloss_zh: 梦见云雾遮蔽：大吉大利。
+  note: 「遮事」语义不顺，或为「遮身」之误，姑按云雾遮蔽解。
+  review: checked
+- id: zg-01-046
+  gloss_en: "Black clouds coming down to the ground: a seasonal epidemic illness."
+  gloss_zh: 梦见黑云压到地面：将染时疫。
+  review: checked
+- id: zg-01-047
+  gloss_en: "Frost and snow coming down: your plans will not come off."
+  gloss_zh: 梦见降霜下雪：事情办不成。
+  review: checked
+- id: zg-01-048
+  gloss_en: "Snow falling in its proper season: very lucky."
+  gloss_zh: 梦见雪下得合时令：大吉大利。
+  review: checked
+- id: zg-01-049
+  gloss_en: "Snow falling on you: everything will succeed."
+  gloss_zh: 梦见雪落在身上：万事皆成。
+  review: checked
+- id: zg-01-050
+  gloss_en: "Snow that does not settle on you: mourning."
+  gloss_zh: 梦见雪不沾身：将要穿孝服（家中有丧）。
+  review: checked
+- id: zg-01-051
+  gloss_en: "Snow falling in the courtyard of your home: a funeral in the family."
+  gloss_zh: 梦见雪落在自家院中：将有丧事。
+  review: checked
+- id: zg-01-052
+  gloss_en: "Gloomy rain and dark skies: misfortune."
+  gloss_zh: 梦见阴雨昏暗：有凶事。
+  review: checked
+- id: zg-01-053
+  gloss_en: "Being caught in the rain on the road: food and drink are coming, a feast."
+  gloss_zh: 梦见走路遇雨：有酒食。
+  review: checked
+- id: zg-01-054
+  gloss_en: "Thunder crashing: rank and office will come."
+  gloss_zh: 梦见雷霆大作：官位将至。
+  review: checked
+- id: zg-01-055
+  gloss_en: "Being frightened by thunder: a move of house will go well."
+  gloss_zh: 梦见雷声令人害怕：迁居吉利。
+  review: checked
+  motifs_add:
+    - fear
+- id: zg-01-056
+  gloss_en: "Thunder rumbling up from the ground and shaking the earth: your ambitions will be fulfilled."
+  gloss_zh: 梦见雷从地下震响：心愿得遂。
+  motifs_add:
+    - earthquake
+  review: checked
+- id: zg-01-057
+  gloss_en: "Being struck by a thunderbolt: wealth and honour."
+  gloss_zh: 梦见自己被霹雳击中：主富贵。
+  review: checked
+- id: zg-01-058
+  gloss_en: "A flash of lightning lighting you up: happy events to celebrate."
+  gloss_zh: 梦见电光照身：有吉庆之事。
+  review: checked
+- id: zg-01-059
+  gloss_en: "A rainbow: a red one is lucky, a black one unlucky."
+  gloss_zh: 梦见彩虹：红虹吉，黑虹凶。
+  tone: mixed
+  review: checked
+- id: zg-01-060
+  gloss_en: "Rosy clouds filling the sky: joy in everything."
+  gloss_zh: 梦见彩霞满天：百事欢悦。
+  review: checked
+- id: zg-01-061
+  gloss_en: "Raging wind and heavy rain: someone will die."
+  gloss_zh: 梦见狂风大雨：有人死亡。
+  review: checked
+- id: zg-01-062
+  gloss_en: "The wind blowing at your clothes: illness."
+  gloss_zh: 梦见风吹人的衣服：主疾病。
+  review: checked
+- id: zg-01-063
+  gloss_en: "A sudden great wind: the state will issue a decree."
+  gloss_zh: 梦见忽起大风：国家将颁布号令。
+  review: checked
+- id: zg-01-064
+  gloss_en: "The wind howling: news will come from afar."
+  gloss_zh: 梦见风声如吼：远方有信来。
+  review: checked
+- id: zg-02-001
+  gloss_en: "The ground shaking: a move up in rank, a good sign."
+  gloss_zh: 梦见地动：主升迁官位，吉。
+  review: checked
+- id: zg-02-002
+  gloss_en: "The ground splitting open: illness, a very bad sign."
+  gloss_zh: 梦见地裂：主疾病，大凶。
+  review: checked
+- id: zg-02-003
+  gloss_en: "Levelling and tending fields: great good fortune."
+  gloss_zh: 梦见修整平整田地：大吉大昌。
+  review: checked
+- id: zg-02-004
+  gloss_en: "Uneven ground, high in places and low in others: illness."
+  gloss_zh: 梦见地面高低不平：主生病。
+  review: checked
+- id: zg-02-005
+  gloss_en: "Lying on a rock: very lucky."
+  gloss_zh: 梦见躺在石头上：主大吉。
+  review: checked
+- id: zg-02-006
+  gloss_en: "Black vapour rising out of the ground: a bad sign."
+  gloss_zh: 梦见地里冒出黑气：主凶。
+  motifs_remove:
+    - earthquake
+  review: checked
+- id: zg-02-007
+  gloss_en: "Carrying stones into your home: wealth and honour."
+  gloss_zh: 梦见把石头运进家里：主富贵。
+  review: checked
+- id: zg-02-008
+  gloss_en: "Being up on a rock: you will gain profit and an official's pay; very lucky."
+  gloss_zh: 梦见在石头上：得利禄，大吉。
+  review: checked
+- id: zg-02-009
+  gloss_en: "A broad flat rock, solid and steady: no worries, no doubts."
+  gloss_zh: 梦见磐石安稳：无忧无疑。
+  review: checked
+- id: zg-02-010
+  gloss_en: "Climbing a crag and hugging a rock: a promotion in office."
+  gloss_zh: 梦见登上山岩、抱住石头：官职升迁。
+  review: checked
+- id: zg-02-011
+  gloss_en: "Playing with pebbles in your hand: a son who will do well will be born."
+  gloss_zh: 梦见手里玩弄小石子：生贵子。
+  review: checked
+- id: zg-02-012
+  gloss_en: "Your body sinking into the earth: everything will go well."
+  gloss_zh: 梦见身体进入土中：百事皆吉。
+  review: checked
+- id: zg-02-013
+  gloss_en: "Digging up earth yourself: you will suffer shame and insult."
+  gloss_zh: 梦见自己取土：会受耻辱。
+  review: checked
+- id: zg-02-014
+  gloss_en: "Climbing a mountain and falling to the ground: you will lose your position."
+  gloss_zh: 梦见登山时跌落地上：主失去官位。
+  review: checked
+- id: zg-02-015
+  gloss_en: "Climbing a mountain and feeling afraid: rank and pay will come."
+  gloss_zh: 梦见上山时感到害怕：禄位将至。
+  review: checked
+  motifs_add:
+    - fear
+- id: zg-02-016
+  gloss_en: "Going up a mountain that crumbles and breaks apart: misfortune and harm."
+  gloss_zh: 梦见上山而山体毁坏：主凶恶。
+  review: checked
+- id: zg-02-017
+  gloss_en: "Wandering among high mountains and taking in the view: lucky in spring and summer."
+  gloss_zh: 梦见游览观看高山：春夏吉利。
+  review: checked
+- id: zg-02-018
+  gloss_en: "Walking uphill: illness and worry will be cleared away."
+  gloss_zh: 梦见走路上坡：病痛忧思消除。
+  review: checked
+- id: zg-02-019
+  gloss_en: "Living high up on a mountain: happy events."
+  gloss_zh: 梦见住在高山上：有喜事。
+  review: checked
+- id: zg-02-020
+  gloss_en: "Walking in the mountains and coming by money: you are blessed with good fortune."
+  gloss_zh: 梦见在山中行走时得到钱财：有福缘。
+  review: checked
+- id: zg-02-021
+  gloss_en: "Climbing a mountain with something in your arms: you will conceive a son who will do well."
+  gloss_zh: 梦见抱着东西上山：将怀贵子。
+  review: checked
+- id: zg-02-022
+  gloss_en: "Farming in the mountains: plenty of food and clothing."
+  gloss_zh: 梦见在山中耕种：衣食丰足。
+  tone: good
+  motifs_add:
+    - harvest
+  review: checked
+- id: zg-02-023
+  gloss_en: "A dead tree sprouting again: your descendants will flourish."
+  gloss_zh: 梦见枯树重新发芽：子孙兴旺。
+  review: checked
+- id: zg-02-024
+  gloss_en: "The floor of the main hall caving in: sorrow concerning your mother (the phrase can also mean mourning for her)."
+  gloss_zh: 梦见厅堂地面塌陷：母亲有忧（“母忧”也可解作母丧）。
+  review: reviewed
+  note: “母忧”照字面释作母亲有忧；也可解作母丧（如“丁母忧”），释义括注两说。
+- id: zg-02-025
+  gloss_en: "A garden or grove growing lush: very lucky."
+  gloss_zh: 梦见园林茂盛：大吉大利。
+  review: checked
+- id: zg-02-026
+  gloss_en: "Trees withering and dying: the household will not be at peace."
+  gloss_zh: 梦见树木枯死：家宅不安。
+  motifs_remove:
+    - death
+  review: checked
+- id: zg-02-027
+  gloss_en: "Sitting or lying in a wood: illness is about to heal."
+  gloss_zh: 梦见在林中坐卧：病将痊愈。
+  review: checked
+- id: zg-02-028
+  gloss_en: "Trees losing their leaves and wasting away: someone will meet with misfortune."
+  gloss_zh: 梦见树木凋零：有人将遭凶事。
+  review: checked
+- id: zg-02-029
+  gloss_en: "New trees springing up in a wood: a son who will do well will join the family."
+  gloss_zh: 梦见林中长出新树：添贵子。
+  review: checked
+- id: zg-02-030
+  gloss_en: "Planting trees: great good fortune."
+  gloss_zh: 梦见种植树木：大吉大昌。
+  review: checked
+- id: zg-02-031
+  gloss_en: "Climbing a big tree: your name and fortune will become widely known."
+  gloss_zh: 梦见爬上大树：名利显扬。
+  review: checked
+- id: zg-02-032
+  gloss_en: "Climbing a tree and it suddenly snaps: death or injury."
+  gloss_zh: 梦见上树时树忽然折断：有死伤。
+  review: checked
+- id: zg-02-033
+  gloss_en: "Sharing out flowers with someone: separation."
+  gloss_zh: 梦见与人分花：主离散。
+  review: checked
+- id: zg-02-034
+  gloss_en: "A dead tree bursting into flower: your descendants will flourish."
+  gloss_zh: 梦见枯树开花：子孙兴旺。
+  review: checked
+- id: zg-02-035
+  gloss_en: "A big tree falling onto someone's house: lucky."
+  gloss_zh: 梦见大树倒在人家屋顶上：吉。
+  motifs_add:
+    - house
+  review: checked
+- id: zg-02-036
+  gloss_en: "Standing under a tree: an influential patron will shelter and protect you."
+  gloss_zh: 梦见站在树下：有贵人庇护。
+  tone: good
+  review: checked
+- id: zg-02-037
+  gloss_en: "A tree growing up in the main hall: trouble for your parents (the phrase can also mean mourning for them)."
+  gloss_zh: 梦见树长在厅堂上：父母有忧（“父母忧”也可解作父母之丧）。
+  review: reviewed
+  note: “父母忧”照字面释作父母有忧；也可解作父母之丧，释义括注两说。
+- id: zg-02-038
+  gloss_en: "A big tree suddenly snapping: misfortune and harm."
+  gloss_zh: 梦见大树忽然折断：主凶恶。
+  review: checked
+- id: zg-02-039
+  gloss_en: "Carrying timber home on a shoulder pole: money and happiness."
+  gloss_zh: 梦见挑着木头回家：得财有喜。
+  motifs_add:
+    - tree
+  review: checked
+- id: zg-02-040
+  gloss_en: "Cutting down a big tree: plenty of money."
+  gloss_zh: 梦见砍伐大树：多得钱财。
+  motifs_remove:
+    - killing
+  review: checked
+- id: zg-02-041
+  gloss_en: "Grass and trees growing lush: the family will prosper."
+  gloss_zh: 梦见草木茂盛：家道兴旺。
+  review: checked
+- id: zg-02-042
+  gloss_en: "A fruit tree growing in your gateway: you will have a child."
+  gloss_zh: 梦见门中长出果树：将得子。
+  tone: good
+  motifs_add:
+    - tree
+  review: checked
+- id: zg-02-043
+  gloss_en: "A pine tree growing out of your belly: you will rise to one of the highest offices of state."
+  gloss_zh: 梦见肚子上长出松树：位至三公。
+  tone: good
+  review: checked
+- id: zg-02-044
+  gloss_en: "A pine tree growing in your home: things will turn toward plenty."
+  gloss_zh: 梦见家中长出松树：事情转向丰足。
+  tone: good
+  review: checked
+- id: zg-02-045
+  gloss_en: "A cypress growing in your home: much good fortune."
+  gloss_zh: 梦见家中长出柏树：多吉利。
+  review: checked
+- id: zg-02-046
+  gloss_en: "Bamboo and trees in front of your courtyard: joy upon joy."
+  gloss_zh: 梦见庭院前有竹木：喜事重重。
+  review: checked
+- id: zg-02-047
+  gloss_en: "A maple growing on your roof: everything will go as you wish."
+  gloss_zh: 梦见屋顶上长出枫树：百事顺遂。
+  review: checked
+- id: zg-02-048
+  gloss_en: "Orchids growing in front of your courtyard: a grandchild will be born."
+  gloss_zh: 梦见庭前长出兰花：主添孙。
+  review: checked
+- id: zg-02-049
+  gloss_en: "Walking in an orchard: you will gain money."
+  gloss_zh: 梦见在果林中行走：主得财。
+  review: checked
+- id: zg-02-050
+  gloss_en: "Going into a vegetable garden: you will make a lot of money."
+  gloss_zh: 梦见走进菜园：大发其财。
+  review: checked
+- id: zg-02-051
+  gloss_en: "A mulberry tree growing over a well: there will be worry."
+  gloss_zh: 梦见井上长出桑树：主有忧愁。
+  motifs_add:
+    - tree
+  review: checked
+- id: zg-02-052
+  gloss_en: "Fruit trees laden with ripe fruit: your children and grandchildren will be safe and well."
+  gloss_zh: 梦见果树结满成熟果实：子孙平安。
+  review: checked
+- id: zg-02-053
+  gloss_en: "Snapping off bamboo shoots and bringing them home: a woman of the house will have a child."
+  gloss_zh: 梦见折了竹笋带回家：家中女子将有孩子。
+  tone: good
+  review: checked
+- id: zg-02-054
+  gloss_en: "Seeing bamboo shoots: more children and grandchildren."
+  gloss_zh: 梦见竹笋：主添子孙。
+  review: checked
+- id: zg-02-055
+  gloss_en: "Sweeping the floor and clearing away dung: the household is heading for ruin."
+  gloss_zh: 梦见扫地除粪：家将破败。
+  review: checked
+- id: zg-02-056
+  gloss_en: "A heap of dung and dirt: money will pile up."
+  gloss_zh: 梦见粪土成堆：钱财聚集。
+  review: checked
+- id: zg-03-001
+  gloss_en: "Yourself dressed in white: someone is scheming against you."
+  gloss_zh: 梦见自己穿白衣：会被人算计。
+  review: checked
+- id: zg-03-002
+  gloss_en: "Combing your hair and washing your face: a hundred worries will go."
+  gloss_zh: 梦见梳头洗脸：百忧尽去。
+  review: checked
+- id: zg-03-003
+  gloss_en: "Bowing to your elders: great good fortune and prosperity."
+  gloss_zh: 梦见自己拜见尊长：大吉大昌。
+  review: checked
+- id: zg-03-004
+  gloss_en: "Sweat breaking out all over your body: misfortune and harm."
+  gloss_zh: 梦见身上出汗：主凶恶。
+  review: checked
+- id: zg-03-005
+  gloss_en: "Being ill, with worms breeding in your body: you will gain a military post."
+  gloss_zh: 梦见身体生病、生出虫子：将得军职。
+  review: checked
+- id: zg-03-006
+  gloss_en: "Insects crawling over your body: illness will be cured."
+  gloss_zh: 梦见身上有虫爬：疾病将愈。
+  review: checked
+- id: zg-03-007
+  gloss_en: "Being tied up with ropes: a long life, a good sign."
+  gloss_zh: 梦见绳索绑在身上：长寿，吉。
+  motifs_add:
+    - trapped
+  review: checked
+- id: zg-03-008
+  gloss_en: "A cangue and chains being put on you: illness is on its way."
+  gloss_zh: 梦见枷锁加身：疾病将来。
+  review: checked
+- id: zg-03-009
+  gloss_en: "Your body growing fat or growing thin: either way, a bad sign."
+  gloss_zh: 梦见身体变胖或变瘦：都是凶兆。
+  review: checked
+- id: zg-03-010
+  gloss_en: "Coming face to face with an official: very lucky."
+  gloss_zh: 梦见与官员面对面：主大吉。
+  motifs_add:
+    - authority
+  review: checked
+- id: zg-03-012
+  gloss_en: "A woman with her hair let down loose: an illicit love affair."
+  gloss_zh: 梦见妇人披头散发：有私情。
+  review: checked
+  motifs_add:
+    - hair
+  motifs_remove:
+    - partner
+- id: zg-03-013
+  gloss_en: "Your hair turning white: a long life, very lucky."
+  gloss_zh: 梦见头发变白：主长寿，大吉。
+  motifs_add:
+    - hair
+  review: checked
+- id: zg-03-014
+  gloss_en: "Two horns growing out of your head: disputes and rivalry."
+  gloss_zh: 梦见头上长出两只角：有争斗竞逐。
+  review: checked
+- id: zg-03-015
+  gloss_en: "Going bald, or your hair falling out: a bad sign either way."
+  gloss_zh: 梦见头秃或掉头发：都是凶事。
+  review: checked
+- id: zg-03-016
+  gloss_en: "Sores breaking out on your face and turning dark: misfortune for your children."
+  gloss_zh: 梦见脸上生疮发黑：子女有凶。
+  review: checked
+- id: zg-03-017
+  gloss_en: "Your hair and beard turning white and falling out: worry over your children and grandchildren."
+  gloss_zh: 梦见头发胡须变白脱落：为子孙忧心。
+  review: checked
+- id: zg-03-018
+  gloss_en: "Your hair and beard growing back: a long life."
+  gloss_zh: 梦见头发胡须重新长出：主长寿。
+  review: checked
+- id: zg-03-019
+  gloss_en: "Bathing: a promotion, and illness will leave you."
+  gloss_zh: 梦见沐浴：升官，疾病消除。
+  review: checked
+- id: zg-03-020
+  gloss_en: "Washing your hands and feet: an old illness will be cured."
+  gloss_zh: 梦见洗手洗脚：旧病消除。
+  review: checked
+- id: zg-03-021
+  gloss_en: "Looking in a mirror: a bright reflection is lucky, a dim one unlucky."
+  gloss_zh: 梦见照镜子：镜中明亮吉，昏暗凶。
+  tone: mixed
+  review: checked
+- id: zg-03-022
+  gloss_en: "A broken mirror reflecting someone: separation."
+  gloss_zh: 梦见用破镜照人：主离散。
+  review: checked
+- id: zg-03-023
+  gloss_en: "Pus and blood coming out of your hands and feet: very lucky."
+  gloss_zh: 梦见手脚流出脓血：大吉。
+  review: checked
+- id: zg-03-024
+  gloss_en: "Being soiled with excrement and urine: very lucky, and things will go smoothly."
+  gloss_zh: 梦见被屎尿弄脏：大吉亨通。
+  review: checked
+- id: zg-03-025
+  gloss_en: "Bareheaded, with your hair hanging loose: someone is scheming against you."
+  gloss_zh: 梦见光着头、披散头发：有人算计。
+  tone: bad
+  review: checked
+- id: zg-03-026
+  gloss_en: "Loose hair falling over your face: a lawsuit is coming."
+  gloss_zh: 梦见披发遮面：官司将至。
+  review: checked
+- id: zg-03-027
+  gloss_en: "Shaving your head or cutting your hair: misfortune in the household."
+  gloss_zh: 梦见剃头剪发：家中有凶。
+  review: checked
+- id: zg-03-028
+  gloss_en: "Your eyebrows growing up to meet your hairline: rank and pay will come."
+  gloss_zh: 梦见眉毛长到与头发相齐：禄位将至。
+  review: checked
+- id: zg-03-030
+  gloss_en: "A tooth falling out and growing back again: your descendants will flourish."
+  gloss_zh: 梦见牙齿脱落又重新长出：子孙兴旺。
+  review: checked
+- id: zg-04-001
+  gloss_en: "Wearing an official's cap and stepping into a carriage: you are about to be promoted."
+  gloss_zh: 梦见戴冠登车：官职将要升迁。
+  motifs_add:
+    - hat
+  motifs_remove:
+    - climbing
+  note: 「戴官」当作「戴冠」（音同致误）。
+  review: checked
+- id: zg-04-002
+  gloss_en: "Putting on an official's soft cap (futou) or a cloth cap yourself: lucky."
+  gloss_zh: 梦见自己戴上幞头或巾帽：吉。
+  motifs_add:
+    - hat
+  review: checked
+- id: zg-04-003
+  gloss_en: "Pinning on your cap and stepping up onto a platform: a promotion."
+  gloss_zh: 梦见插簪戴冠登上高台：职位升迁。
+  tone: good
+  review: checked
+- id: zg-04-004
+  gloss_en: "A person of standing giving you clothes and a cap: lucky."
+  gloss_zh: 梦见贵人送给自己衣冠：吉。
+  motifs_add:
+    - clothes
+    - hat
+  review: checked
+- id: zg-04-005
+  gloss_en: "Changing into new clothes and a new cap: rank and pay will come."
+  gloss_zh: 梦见换上新衣冠：禄位将至。
+  review: checked
+- id: zg-04-006
+  gloss_en: "Your cap burning up: you are about to change posts."
+  gloss_zh: 梦见冠帽被烧毁：将要调换官职。
+  review: checked
+- id: zg-04-007
+  gloss_en: "Losing your cap: you will leave or lose your post."
+  gloss_zh: 梦见丢失冠帽：将离职退位。
+  tone: bad
+  review: checked
+- id: zg-04-008
+  gloss_en: "Picking up an official's belt: rank and pay will come."
+  gloss_zh: 梦见拾到官带：禄位将至。
+  review: checked
+- id: zg-04-009
+  gloss_en: "Giving someone an official robe: you will get a post."
+  gloss_zh: 梦见把官服送给别人：主得职位。
+  review: checked
+- id: zg-04-010
+  gloss_en: "Someone giving you an official robe: a promotion."
+  gloss_zh: 梦见别人送给自己官服：加官进职。
+  review: checked
+- id: zg-04-011
+  gloss_en: "A woman wearing an official's cap and belt: a son will be born."
+  gloss_zh: 梦见女子穿戴冠带：主生子。
+  review: checked
+- id: zg-04-012
+  gloss_en: "Washing a court tablet and dyeing your robes: a new post is coming."
+  gloss_zh: 梦见洗笏板、染官服：新官职将到。
+  review: checked
+- id: zg-04-013
+  gloss_en: "Holding a court tablet and meeting a person of standing: very lucky."
+  gloss_zh: 梦见手执笏板拜见贵人：大吉。
+  motifs_add:
+    - authority
+  review: checked
+- id: zg-04-014
+  gloss_en: "A court tablet broken: worry and misfortune, ill-omened three times over."
+  gloss_zh: 梦见笏板破损：有忧有凶，多重不祥。
+  note: 「笏硫」不通，「硫」疑为「破」或「碎」之误，姑按笏板破损解；「三不祥」意谓多重不祥。
+  review: checked
+- id: zg-04-015
+  gloss_en: "Giving someone a court tablet and a seal ribbon: a promotion."
+  gloss_zh: 梦见把笏板、印绶送给别人：主官职升迁。
+  review: checked
+- id: zg-04-016
+  gloss_en: "A belt at your waist: office is coming, a good sign."
+  gloss_zh: 梦见腰带：主官职将至，吉。
+  review: checked
+- id: zg-04-017
+  gloss_en: "Stamping a seal on documents: you will make a name for yourself."
+  gloss_zh: 梦见在文书上盖印：将有名声。
+  tone: good
+  review: checked
+- id: zg-04-018
+  gloss_en: "Wearing an official seal: your wife will bear a son who will do well."
+  gloss_zh: 梦见佩带官印：主妻子生贵子。
+  review: checked
+- id: zg-04-019
+  gloss_en: "Putting on a new robe: you will take another wife or concubine."
+  gloss_zh: 梦见穿新袍：主添妻妾。
+  tone: good
+  review: checked
+- id: zg-04-020
+  gloss_en: "Wearing embroidered brocade: your descendants will be honoured."
+  gloss_zh: 梦见穿锦绣衣服：子孙荣耀。
+  review: checked
+- id: zg-04-021
+  gloss_en: "Washing or dyeing clothes: both very lucky."
+  gloss_zh: 梦见洗衣或染衣：都大吉。
+  review: checked
+- id: zg-04-022
+  gloss_en: "Wearing a straw rain cape: a great kindness will come your way."
+  gloss_zh: 梦见披着蓑衣：主有大恩惠到来。
+  review: checked
+- id: zg-04-023
+  gloss_en: "Getting oil stains on your clothes: great favour and blessings."
+  gloss_zh: 梦见衣服被油弄脏：有大恩泽。
+  review: checked
+- id: zg-04-024
+  gloss_en: "Your clothes suddenly tearing: your wife's heart is straying."
+  gloss_zh: 梦见衣服忽然破了：妻子有外心。
+  review: checked
+- id: zg-04-025
+  gloss_en: "New clothes, and rice gathered up: everything will go badly."
+  gloss_zh: 梦见新衣、攒聚米粒：百事皆凶。
+  note: 「新衣攢米」含义不明，或指新衣上聚积米粒、或用新衣兜米，姑按字面解。
+  review: checked
+- id: zg-04-026
+  gloss_en: "Giving someone clothes: trouble is coming."
+  gloss_zh: 梦见把衣服送人：主祸患将至。
+  tone: bad
+  review: checked
+- id: zg-04-027
+  gloss_en: "Cutting out clothes, or wearing mourning clothes: both lucky."
+  gloss_zh: 梦见裁衣或穿孝衣：都吉。
+  note: 「孛衣」不通，疑为「孝衣」之误（形近），即丧服。
+  review: checked
+- id: zg-04-028
+  gloss_en: "Your sash coming undone by itself: all will go well."
+  gloss_zh: 梦见衣带自行解开：百事皆吉。
+  review: checked
+- id: zg-04-029
+  gloss_en: "Wearing yellow or black clothes: both lucky."
+  gloss_zh: 梦见穿黄衣或黑衣：都吉。
+  review: checked
+- id: zg-04-030
+  gloss_en: "Wearing white: someone will invite you."
+  gloss_zh: 梦见穿白衣：主有人邀请。
+  review: checked
+- id: zg-04-031
+  gloss_en: "Wearing blue-green: a divine being will lend you a hand."
+  gloss_zh: 梦见穿青衣：有神人相助。
+  motifs_remove:
+    - divine
+  review: checked
+- id: zg-04-032
+  gloss_en: "Wearing blue embroidered clothes: great benefit for your wife."
+  gloss_zh: 梦见穿蓝色绣衣：对妻子大有好处。
+  review: checked
+- id: zg-04-033
+  gloss_en: "A crowd of people dressed in purple: something underhand is going on."
+  gloss_zh: 梦见众人穿紫衣：主有隐情舞弊。
+  motifs_add:
+    - clothes
+  review: checked
+- id: zg-04-034
+  gloss_en: "Dressing someone in blue-green: your family will scatter."
+  gloss_zh: 梦见给人穿青衣：家人离散。
+  tone: bad
+  motifs_add:
+    - clothes
+  review: checked
+- id: zg-04-035
+  gloss_en: "A crowd of people dressed in white: legal trouble."
+  gloss_zh: 梦见众人穿白衣：主有官司。
+  motifs_add:
+    - clothes
+  review: checked
+- id: zg-04-036
+  gloss_en: "A crowd of people dressed in crimson: very lucky."
+  gloss_zh: 梦见众人穿绯红衣：大吉大利。
+  motifs_add:
+    - clothes
+  review: checked
+- id: zg-04-037
+  gloss_en: "A wife wearing her husband's clothes: she will bear a son who will do well."
+  gloss_zh: 梦见妻子穿丈夫的衣服：生贵子。
+  review: checked
+- id: zg-04-038
+  gloss_en: "A woman getting dressed: calm, nothing amiss."
+  gloss_zh: 梦见女子穿衣：平安无事。
+  review: checked
+- id: zg-04-039
+  gloss_en: "Sharing clothes with someone: your wife is having an affair."
+  gloss_zh: 梦见与人同穿一件衣服：妻子有私情。
+  motifs_remove:
+    - gift
+  review: checked
+- id: zg-04-040
+  gloss_en: "Losing your clothes: your wife will have a difficult birth."
+  gloss_zh: 梦见丢失衣服：妻子难产。
+  tone: bad
+  review: checked
+- id: zg-04-041
+  gloss_en: "Covering yourself with a fine quilt: wealth and honour."
+  gloss_zh: 梦见自己盖着好被子：得富贵。
+  motifs_add:
+    - bed
+  review: checked
+- id: zg-04-042
+  gloss_en: "Someone else wearing your shoes: your wife is having an affair."
+  gloss_zh: 梦见别人穿自己的鞋：妻子有私情。
+  tone: bad
+  review: checked
+- id: zg-04-043
+  gloss_en: "Getting boots and shoes: good luck with servants."
+  gloss_zh: 梦见得到靴鞋：主奴婢方面吉利。
+  review: checked
+- id: zg-04-044
+  gloss_en: "Losing your shoes: servants will run away."
+  gloss_zh: 梦见丢鞋：主奴婢逃走。
+  tone: bad
+  review: checked
+- id: zg-04-045
+  gloss_en: "Taking off your boots and tying on a belt: misfortune."
+  gloss_zh: 梦见脱靴束带：主有凶事。
+  review: checked
+- id: zg-04-046
+  gloss_en: "Shoes wearing through: illness for your children, grandchildren and wife."
+  gloss_zh: 梦见鞋子破了：子孙和妻妾生病。
+  review: checked
+- id: zg-04-047
+  gloss_en: "Wearing hemp sandals: everything will be harmonious."
+  gloss_zh: 梦见穿麻鞋：百事和合。
+  review: checked
+- id: zg-04-048
+  gloss_en: "Being newly granted office and title: a son who will do well."
+  gloss_zh: 梦见新被授予官爵：主生贵子。
+  review: checked
+- id: zg-04-049
+  gloss_en: "Begging for shoes and getting them: people will help you."
+  gloss_zh: 梦见讨得鞋子：有人相助。
+  review: checked
+- id: zg-04-050
+  gloss_en: "Taking off wooden clogs: you are already out of trouble."
+  gloss_zh: 梦见脱下木屐：已脱离困厄。
+  tone: good
+  note: 「己出厄」当作「已出厄」。
+  review: checked
+- id: zg-05-001
+  gloss_en: "A ruler before his ranks of ceremonial guards: an unusual stroke of good luck."
+  gloss_zh: 梦见君王面对仪仗：有特别的吉事。
+  review: checked
+- id: zg-05-002
+  gloss_en: "Banners bearing dragons: very lucky."
+  gloss_zh: 梦见旗帜上有龙：大吉大利。
+  review: checked
+- id: zg-05-003
+  gloss_en: "Holding the banner and staff of an imperial envoy in your arms: an influential patron will support you."
+  gloss_zh: 梦见怀抱旌节：主有贵人扶助。
+  review: checked
+- id: zg-05-004
+  gloss_en: "Banners and swords leading you into the mountains: a bad sign."
+  gloss_zh: 梦见旌旗刀剑引人入山：主凶。
+  review: checked
+- id: zg-05-005
+  gloss_en: "Making banners and canopies: very lucky."
+  gloss_zh: 梦见制作旌旗伞盖：主大吉大利。
+  review: checked
+- id: zg-05-006
+  gloss_en: "A feathered canopy held over you: wealth and honour."
+  gloss_zh: 梦见羽毛装饰的伞盖遮在身上：主富贵。
+  review: checked
+- id: zg-05-007
+  gloss_en: "Being welcomed with flags and streamers: great wealth and honour."
+  gloss_zh: 梦见有人举旗幡迎接：大富大贵。
+  review: checked
+- id: zg-05-008
+  gloss_en: "Flags and streamers rushing out one after another: illness."
+  gloss_zh: 梦见旗幡竞相出现：主疾病。
+  note: 「竟出」或当作「競出」。
+  review: checked
+- id: zg-05-009
+  gloss_en: "Holding the banner and staff of an imperial envoy: you will be favoured with a reward."
+  gloss_zh: 梦见手持旌节：有恩赏。
+  review: checked
+- id: zg-05-010
+  gloss_en: "A white canopy held over you: very lucky."
+  gloss_zh: 梦见白色伞盖覆盖在身上：大吉大利。
+  review: checked
+- id: zg-05-011
+  gloss_en: "Seeing new banners being made: very lucky."
+  gloss_zh: 梦见看人制作新旗：大吉大利。
+  review: checked
+- id: zg-05-012
+  gloss_en: "Splitting an umbrella with someone: separation."
+  gloss_zh: 梦见与人分伞：主离散。
+  review: checked
+- id: zg-05-013
+  gloss_en: "Drawing a blade and setting out on a journey: very lucky."
+  gloss_zh: 梦见拔刀出行：主大吉。
+  review: checked
+- id: zg-05-014
+  gloss_en: "Receiving a knife from someone: someone who is away will arrive."
+  gloss_zh: 梦见得到别人给的刀：出门在外的人将要到来。
+  motifs_add:
+    - gift
+  review: checked
+- id: zg-05-015
+  gloss_en: "Someone giving you three knives: you will become a regional governor."
+  gloss_zh: 梦见别人给自己三把刀：将做刺史。
+  tone: good
+  review: checked
+- id: zg-05-016
+  gloss_en: "Fighting someone with blades, each slashing at the other: great good fortune to celebrate."
+  gloss_zh: 梦见与人相互砍斫：大吉庆。
+  note: 「與人與斫」不通，后一「與」疑为「相」之误，姑按与人相互砍斫解。
+  review: checked
+  motifs_add:
+    - fight
+    - weapon
+  motifs_remove:
+    - gift
+- id: zg-05-017
+  gloss_en: "Being cut by a blade and bleeding: you will get food and drink."
+  gloss_zh: 梦见被刀砍伤出血：得酒食。
+  review: checked
+- id: zg-05-018
+  gloss_en: "Stabbing someone with a broken knife: loss and setbacks."
+  gloss_zh: 梦见用断刀刺人：主失利。
+  tone: bad
+  review: checked
+- id: zg-05-020
+  gloss_en: "Receiving a knife or an axe from someone: rank and pay will come."
+  gloss_zh: 梦见得到别人给的刀斧：禄位将至。
+  motifs_add:
+    - gift
+  review: checked
+- id: zg-05-021
+  gloss_en: "A knife dropping into water: your wife will die."
+  gloss_zh: 梦见刀掉进水里：妻妾死亡。
+  motifs_remove:
+    - falling
+  review: checked
+- id: zg-05-022
+  gloss_en: "Losing a knife or sword: loss of money."
+  gloss_zh: 梦见遗失刀剑：主破财。
+  tone: bad
+  review: checked
+- id: zg-05-023
+  gloss_en: "Walking with a knife or sword at your side: profit."
+  gloss_zh: 梦见佩带刀剑行走：有财利。
+  review: checked
+- id: zg-05-024
+  gloss_en: "Sharpening a knife or sword to a keen edge: very lucky."
+  gloss_zh: 梦见磨刀剑，锋刃锋利：大吉。
+  review: checked
+- id: zg-05-025
+  gloss_en: "Giving someone a knife or sword: a bad sign either way."
+  gloss_zh: 梦见把刀剑送人：都主凶。
+  review: checked
+- id: zg-05-026
+  gloss_en: "A sword at the head of your bed: very lucky."
+  gloss_zh: 梦见剑放在床头：大吉大利。
+  review: checked
+- id: zg-05-027
+  gloss_en: "A woman wearing a knife at her side: great good fortune."
+  gloss_zh: 梦见女人佩刀：大吉庆。
+  review: checked
+- id: zg-05-028
+  gloss_en: "A woman drawing a blade: she will have a son."
+  gloss_zh: 梦见女人拔刀：主有子。
+  tone: good
+  review: checked
+- id: zg-05-029
+  gloss_en: "Scissors: property will be divided up."
+  gloss_zh: 梦见剪刀：主有分财之事。
+  tone: neutral
+  review: checked
+- id: zg-05-030
+  gloss_en: "Cutting things with scissors: you will gain money."
+  gloss_zh: 梦见用剪刀剪东西：主得财。
+  review: checked
+- id: zg-05-031
+  gloss_en: "One blade of the scissors snapping off: your wife will die."
+  gloss_zh: 梦见剪刀断了一股：妻妾死亡。
+  review: checked
+- id: zg-05-032
+  gloss_en: "Armour protecting your body: good fortune."
+  gloss_zh: 梦见铠甲护身：主吉利。
+  review: checked
+- id: zg-05-033
+  gloss_en: "Spears and lances: rank and office, good fortune."
+  gloss_zh: 梦见枪槊：主官位吉利。
+  review: checked
+- id: zg-05-034
+  gloss_en: "Seeing an army's soldiers scatter: misfortune."
+  gloss_zh: 梦见军兵溃散：主有凶事。
+  review: checked
+- id: zg-05-035
+  gloss_en: "A bell and a stone chime ringing out: someone from far away will come."
+  gloss_zh: 梦见钟磬作响：远方有人来。
+  motifs_add:
+    - music
+  note: 「鐘磐」当作「鐘磬」。
+  review: checked
+- id: zg-05-036
+  gloss_en: "Bells and drums booming loudly: blessings and rank will come."
+  gloss_zh: 梦见钟鼓大鸣：福禄将至。
+  motifs_add:
+    - music
+  note: 「鐘豉」当作「鐘鼓」。
+  review: checked
+- id: zg-05-037
+  gloss_en: "Beating a drum and hearing it sound: someone from far away will come."
+  gloss_zh: 梦见击鼓有声：远方有人来。
+  review: checked
+- id: zg-05-038
+  gloss_en: "Seeing a drum and hearing a fine sound: joy and good luck."
+  gloss_zh: 梦见鼓声美好：欢乐吉利。
+  review: checked
+- id: zg-05-039
+  gloss_en: "Seeing a drum that will not sound: misfortune is sure to come."
+  gloss_zh: 梦见鼓敲不响：必有凶事到来。
+  note: 「不嗚」当作「不鳴」。
+  review: checked
+- id: zg-05-040
+  gloss_en: "Watching fireworks being set off: a hundred worries will scatter."
+  gloss_zh: 梦见看放烟火：百忧消散。
+  review: checked
+- id: zg-06-001
+  gloss_en: "Being summoned by the emperor: a pleasant surprise."
+  gloss_zh: 梦见帝王宣召：有惊喜。
+  review: checked
+- id: zg-06-002
+  gloss_en: "An empress or royal consort calling you to drink: illness."
+  gloss_zh: 梦见后妃召唤饮酒：将有疾病。
+  motifs_add:
+    - drinking
+  review: checked
+- id: zg-06-003
+  gloss_en: "Being summoned by the crown prince: great joy and good fortune."
+  gloss_zh: 梦见太子召见：大喜吉利。
+  review: checked
+- id: zg-06-004
+  gloss_en: "The Son of Heaven inviting you to sit: money and good fortune."
+  gloss_zh: 梦见天子赐座：有财，吉。
+  review: checked
+- id: zg-06-005
+  gloss_en: "Hearing Laojun, the deified Laozi, speak: you have a share in an immortal's destiny."
+  gloss_zh: 梦见老君说话：有成仙的缘分。
+  tone: good
+  review: checked
+- id: zg-06-006
+  gloss_en: "Bowing to a Buddha that seems about to move: great wealth."
+  gloss_zh: 梦见拜佛时佛像似要动起来：大有钱财。
+  review: checked
+- id: zg-06-007
+  gloss_en: "Watching a fire and presenting matters to a superior: very lucky."
+  gloss_zh: 梦见看火、向上陈述事情：大吉。
+  note: 此条在帝王类中，「看火上陳事」语义不明，疑有讹字（或为向君上陈事之类），姑按字面解。
+  review: checked
+- id: zg-06-008
+  gloss_en: "Gods or Buddhas angry with you: unlucky in every case."
+  gloss_zh: 梦见神佛发怒：都不吉利。
+  review: checked
+- id: zg-06-009
+  gloss_en: "Sitting side by side with kings and lords: very lucky."
+  gloss_zh: 梦见与王侯并坐：大吉大利。
+  review: checked
+- id: zg-06-010
+  gloss_en: "Coming to see an influential patron but failing to be received: a bad sign."
+  gloss_zh: 梦见前来求见贵人却见不到：凶。
+  note: 「來」疑为「求」之误，全句可读作「求见贵人不得，凶」；亦有人读作「贵人来见，不得凶」，义正相反。
+  review: checked
+- id: zg-06-011
+  gloss_en: "Talking with sages and worthies: very lucky."
+  gloss_zh: 梦见与圣贤交谈：大吉。
+  review: checked
+- id: zg-06-012
+  gloss_en: "An envoy bearing official orders coming in at your gate: very lucky."
+  gloss_zh: 梦见奉命的使者进门：大吉利。
+  motifs_add:
+    - authority
+  review: checked
+- id: zg-06-013
+  gloss_en: "Someone dressed in white summoning you to service: death will follow."
+  gloss_zh: 梦见穿白衣的人召唤自己去做事：随即有死亡。
+  review: checked
+- id: zg-06-014
+  gloss_en: "Bowing to your elders: joy and good fortune."
+  gloss_zh: 梦见拜见尊长：有吉庆之事。
+  review: checked
+- id: zg-06-015
+  gloss_en: "Your departed ancestors or late father speaking to ask for food: a good sign."
+  gloss_zh: 梦见已故的祖先、先父开口要吃的：吉。
+  review: checked
+  motifs_add:
+    - parents
+    - deceased
+- id: zg-06-016
+  gloss_en: "Someone telling you everything is going very well: a bad sign."
+  gloss_zh: 梦见有人说一切大好：即是凶兆。
+  review: checked
+- id: zg-06-017
+  gloss_en: "Someone telling you that you are dead: you will live a long life."
+  gloss_zh: 梦见有人说自己死了：能得长寿。
+  review: checked
+- id: zg-06-018
+  gloss_en: "Someone calling to you from outside: it invites misfortune."
+  gloss_zh: 梦见有人在外面呼唤自己：招来凶事。
+  review: checked
+  motifs_add:
+    - voices
+- id: zg-06-019
+  gloss_en: "Someone saying 'I want to go away with you': a very bad sign."
+  gloss_zh: 梦见有人说「我要和你一起走」：大凶。
+  review: checked
+- id: zg-06-020
+  gloss_en: "Someone saying 'we have no need of you': very lucky."
+  gloss_zh: 梦见有人说「用不着你」：大吉。
+  review: checked
+- id: zg-06-021
+  gloss_en: "Talking with a wicked person: quarrels and gossip."
+  gloss_zh: 梦见和恶人说话：主有口舌是非。
+  review: checked
+- id: zg-06-022
+  gloss_en: "Being killed, or lying in hiding: being killed is lucky, hiding is a bad sign."
+  gloss_zh: 梦见被人杀害、或伏身躲藏：被杀为吉，躲藏为凶。
+  tone: mixed
+  motifs_add:
+    - hiding
+  review: checked
+- id: zg-06-023
+  gloss_en: "Sprouting wings and flying: very lucky."
+  gloss_zh: 梦见身上长出翅膀飞起来：大吉。
+  review: checked
+- id: zg-06-024
+  gloss_en: "Running away and getting free: illness will leave you."
+  gloss_zh: 梦见自己逃走并得以脱身：疾病离去。
+  review: checked
+- id: zg-06-025
+  gloss_en: "Doing business with someone: illness."
+  gloss_zh: 梦见与人做买卖：主有疾病。
+  review: checked
+- id: zg-06-026
+  gloss_en: "Being poor and living like a soldier in barracks: very lucky."
+  gloss_zh: 梦见贫穷、与兵同住：大吉。
+  note: 「兵居」义不甚明，或有讹误，暂按「贫穷而居于兵营」解。
+  review: checked
+- id: zg-06-027
+  gloss_en: "Travelling along with companions: misfortune arrives."
+  gloss_zh: 梦见与同伴结伴同行：有凶事到来。
+  motifs_add:
+    - road
+  review: checked
+- id: zg-06-028
+  gloss_en: "Any person of standing whatsoever: always auspicious."
+  gloss_zh: 梦见任何贵人：都是吉祥之兆。
+  review: checked
+- id: zg-07-001
+  gloss_en: "Entering an emperor's palace and walking about: very lucky."
+  gloss_zh: 梦见进入帝王宫殿行走：大吉。
+  review: checked
+- id: zg-07-002
+  gloss_en: "Paying homage at the imperial court: wealth and honour."
+  gloss_zh: 梦见朝拜朝廷：主富贵。
+  review: checked
+- id: zg-07-003
+  gloss_en: "Entering the treasury of a king or noble lord: very lucky."
+  gloss_zh: 梦见进入王侯的府库：大吉。
+  review: checked
+- id: zg-07-004
+  gloss_en: "Walking in a Daoist temple and meeting an immortal: good fortune."
+  gloss_zh: 梦见在道观中行走并见到神仙：吉。
+  motifs_remove:
+    - house
+  review: checked
+- id: zg-07-005
+  gloss_en: "Sitting in a government office: very lucky."
+  gloss_zh: 梦见坐在官府之中：大吉。
+  review: checked
+- id: zg-07-006
+  gloss_en: "A vast, spacious shrine: everything will go well."
+  gloss_zh: 梦见神庙宽广高大：事事吉利。
+  review: checked
+- id: zg-07-007
+  gloss_en: "Climbing up a tower, pavilion or altar: very lucky."
+  gloss_zh: 梦见登上楼阁、祭坛：大吉。
+  review: checked
+- id: zg-07-008
+  gloss_en: "Going up into a lofty hall: great wealth and honour arrive."
+  gloss_zh: 梦见登上高堂：大富贵将至。
+  review: checked
+- id: zg-07-009
+  gloss_en: "Drinking wine in a tall tower: wealth and honour arrive."
+  gloss_zh: 梦见在高楼上饮酒：富贵将至。
+  review: checked
+- id: zg-07-010
+  gloss_en: "A tall building rising at your home: peace and stability."
+  gloss_zh: 梦见家里盖起高楼：主安稳之事。
+  review: checked
+- id: zg-07-011
+  gloss_en: "Climbing a city wall and being hauled up by someone: a good sign."
+  gloss_zh: 梦见登城时被人拉拽：吉。
+  review: checked
+- id: zg-07-012
+  gloss_en: "Climbing a city wall and being seized: a prominent official post."
+  gloss_zh: 梦见登城时被人捉住：官职显达。
+  review: checked
+- id: zg-07-013
+  gloss_en: "A city with broad, sweeping walls: plenty of wealth and joy."
+  gloss_zh: 梦见城郭广阔高大：财喜多。
+  review: checked
+- id: zg-07-014
+  gloss_en: "Walking in a city, or going out through its gate: walking inside is bad, going out is good."
+  gloss_zh: 梦见在城中行走、走出城门：城中行走为凶，出门为吉。
+  tone: mixed
+  motifs_add:
+    - door
+  note: 「行凶」亦可连读为「行凶作恶」，此处按「城中行，凶；出门，吉」两分解读。
+  review: checked
+- id: zg-07-015
+  gloss_en: "A long line of city walls, all blue-green: joy and good luck."
+  gloss_zh: 梦见城池相连、呈青色：有喜事，吉。
+  review: checked
+- id: zg-07-016
+  gloss_en: "Climbing red city walls: very lucky."
+  gloss_zh: 梦见登上红色的城郭：大吉。
+  review: checked
+- id: zg-07-017
+  gloss_en: "Building a city wall, or climbing up onto a roof: very lucky."
+  gloss_zh: 梦见修筑城池、登上屋顶：大吉利。
+  review: checked
+- id: zg-07-018
+  gloss_en: "Climbing onto a roof, or going out into a garden: the roof means wealth, the garden is a good sign."
+  gloss_zh: 梦见登上屋顶、走出园子：上屋主富，出园为吉。
+  motifs_add:
+    - flower
+  review: checked
+- id: zg-07-019
+  gloss_en: "Climbing onto a roof that breaks: the family's fortunes decline, a bad sign."
+  gloss_zh: 梦见上屋顶而屋顶破坏：家道衰落，凶。
+  review: checked
+- id: zg-07-020
+  gloss_en: "A coffin in the main hall: you will be safe and content."
+  gloss_zh: 梦见堂屋里停着棺材：自身安乐。
+  review: checked
+- id: zg-07-021
+  gloss_en: "The main hall caving in: bad for the head of the household."
+  gloss_zh: 梦见正堂倒塌陷落：对一家之主不利。
+  review: checked
+- id: zg-07-022
+  gloss_en: "Roofing a house: long life, a good sign."
+  gloss_zh: 梦见给房屋盖顶：长寿，吉。
+  review: checked
+- id: zg-07-023
+  gloss_en: "Your house made new again: very lucky."
+  gloss_zh: 梦见房宅翻新：大吉。
+  review: checked
+- id: zg-07-024
+  gloss_en: "Wind shaking the house: you will move home."
+  gloss_zh: 梦见风吹得房屋晃动：主搬迁。
+  review: checked
+- id: zg-07-025
+  gloss_en: "Moving into someone else's new house: a good sign."
+  gloss_zh: 梦见搬进别人的新宅：吉。
+  motifs_add:
+    - house
+  review: checked
+- id: zg-07-026
+  gloss_en: "Moving out of the house you live in: a happy event for your wife."
+  gloss_zh: 梦见从居住的宅子里搬出：妻子有喜事。
+  note: 「居出宅」语意不甚通，或有讹字，暂按「搬出住宅」解。
+  review: checked
+- id: zg-07-027
+  gloss_en: "Moving into or out of a run-down house: you will gain a beautiful wife."
+  gloss_zh: 梦见搬迁破旧的房屋：主得美妻。
+  review: checked
+- id: zg-07-028
+  gloss_en: "Someone pawning a house (or taking one in pledge): a rank in office."
+  gloss_zh: 梦见有人典当房屋：主得官位。
+  review: checked
+- id: zg-07-029
+  gloss_en: "Your household sinking into poverty: very lucky."
+  gloss_zh: 梦见家道贫穷：大吉利。
+  review: checked
+- id: zg-07-030
+  gloss_en: "Sprinkling and sweeping the house: someone comes from afar."
+  gloss_zh: 梦见洒扫房舍：远方有人来。
+  review: checked
+- id: zg-07-031
+  gloss_en: "Pawning or selling your house: loss of your position."
+  gloss_zh: 梦见典卖房舍：主失去职位。
+  note: 第二个「典」疑为「屋」「房」等字之误。
+  review: checked
+- id: zg-07-032
+  gloss_en: "A house with nobody in it: death."
+  gloss_zh: 梦见房宅里空无一人：主死亡。
+  review: checked
+- id: zg-07-033
+  gloss_en: "A boat passing through over the roof of a house: something shady and hidden."
+  gloss_zh: 梦见船从屋顶上穿过：有暗昧不明之事。
+  tone: bad
+  note: 「穿舟」义不明，或有讹误；「暗昧」指隐秘不光明之事。
+  review: checked
+- id: zg-07-034
+  gloss_en: "Climbing over a wall into a house: all your affairs slip away."
+  gloss_zh: 梦见翻墙越入宅院：百事离去。
+  motifs_add:
+    - climbing
+  motifs_remove:
+    - water
+  note: 「渡」此处为越过之意，与水无关；「百事去」可解为烦扰尽去，也可解为诸事落空，吉凶难定。
+  review: checked
+- id: zg-07-035
+  gloss_en: "Quarrelling with someone over a house: very bad."
+  gloss_zh: 梦见与人争夺房屋：大凶。
+  motifs_remove:
+    - gift
+  review: checked
+- id: zg-07-036
+  gloss_en: "Quarrelling with a woman over a house: a good sign."
+  gloss_zh: 梦见与妇人争房屋：吉。
+  review: checked
+  motifs_remove:
+    - partner
+- id: zg-07-037
+  gloss_en: "The roof beam suddenly snapping: very bad."
+  gloss_zh: 梦见房梁忽然折断：大凶。
+  review: checked
+- id: zg-07-038
+  gloss_en: "The courtyard of your house sinking into a pit: death."
+  gloss_zh: 梦见宅院塌陷成坑：主死亡。
+  review: checked
+- id: zg-07-039
+  gloss_en: "Your wife and son beneath a wall: rank and office arrive."
+  gloss_zh: 梦见妻儿在墙下：官位将至。
+  note: 「妻男」或指妻与子，语意不甚明。
+  review: checked
+  motifs_add:
+    - baby
+- id: zg-07-040
+  gloss_en: "Digging earth out of a wall: a change in your official post."
+  gloss_zh: 梦见在墙上挖土：主职位变动。
+  review: checked
+- id: zg-07-041
+  gloss_en: "Soldiers entering your house: very lucky."
+  gloss_zh: 梦见军人进入宅中：大吉。
+  review: checked
+- id: zg-07-042
+  gloss_en: "Roof tiles falling: the women of the house will quarrel and fight."
+  gloss_zh: 梦见屋瓦掉落：妇人争斗。
+  motifs_add:
+    - house
+  motifs_remove:
+    - death
+  note: 「死央」二字不通，疑有讹误（或为「屋上」之类），暂只按「瓦落」解。
+  review: checked
+- id: zg-07-043
+  gloss_en: "A horse born inside the house: news concerning a son arrives."
+  gloss_zh: 梦见屋里生出马来：有关于男子（儿子）的音信到来。
+  review: checked
+- id: zg-07-044
+  gloss_en: "Grass growing inside the house: the household is about to stand empty."
+  gloss_zh: 梦见屋里长草：家将败落成空。
+  review: checked
+- id: zg-07-045
+  gloss_en: "Pines and cypresses growing on the roof: added years of life."
+  gloss_zh: 梦见屋顶上长出松柏：增寿。
+  review: checked
+- id: zg-07-046
+  gloss_en: "Repairing a farmhouse: great joy."
+  gloss_zh: 梦见修理田间房舍：有大喜事。
+  review: checked
+- id: zg-07-047
+  gloss_en: "Entering a Buddhist temple: a son will be born."
+  gloss_zh: 梦见进入寺院：主生男孩。
+  tone: good
+  review: checked
+- id: zg-07-048
+  gloss_en: "Sutras in a temple: the sick will recover."
+  gloss_zh: 梦见寺舍中有佛经：病人痊愈。
+  motifs_remove:
+    - house
+  review: checked
+- id: zg-07-049
+  gloss_en: "Moving into a nunnery: illness comes."
+  gloss_zh: 梦见搬进尼姑庵：主疾病到来。
+  motifs_remove:
+    - divine
+  review: checked
+- id: zg-07-050
+  gloss_en: "Building a granary or storehouse: blessings and rank arrive."
+  gloss_zh: 梦见建造仓库：福禄到来。
+  review: checked
+- id: zg-07-051
+  gloss_en: "Going into a storehouse: very lucky and prosperous."
+  gloss_zh: 梦见进入仓库之中：大吉大昌。
+  note: 「昂」疑为「昌」之误。
+  review: checked
+- id: zg-07-052
+  gloss_en: "A storehouse collapsing: everything goes badly."
+  gloss_zh: 梦见仓库崩塌：百事皆凶。
+  review: checked
+- id: zg-08-001
+  gloss_en: "Tall, imposing gates and doors: wealth and honour."
+  gloss_zh: 梦见门户高大：主富贵。
+  review: checked
+- id: zg-08-002
+  gloss_en: "Opening a new doorway: great wealth and honour."
+  gloss_zh: 梦见新开门户：大富贵。
+  review: checked
+- id: zg-08-003
+  gloss_en: "A door suddenly swinging open: very lucky."
+  gloss_zh: 梦见门忽然打开：大吉。
+  review: checked
+- id: zg-08-004
+  gloss_en: "Doors standing wide open: very lucky."
+  gloss_zh: 梦见门户大开：大吉利。
+  review: checked
+- id: zg-08-005
+  gloss_en: "Your gate being renewed: a son who will do well will be born."
+  gloss_zh: 梦见大门换新：主生贵子。
+  review: checked
+- id: zg-08-006
+  gloss_en: "A door opening by itself: your wife has a secret lover."
+  gloss_zh: 梦见门自己打开：妻子有私情。
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-08-007
+  gloss_en: "A door splitting open: very lucky."
+  gloss_zh: 梦见门户裂开：大吉。
+  review: checked
+- id: zg-08-008
+  gloss_en: "Doors broken and ruined: something bad will happen."
+  gloss_zh: 梦见门户破坏：有凶事。
+  review: checked
+- id: zg-08-009
+  gloss_en: "City gates flung wide open: quarrels and gossip."
+  gloss_zh: 梦见城门大开：主口舌是非。
+  review: checked
+- id: zg-08-010
+  gloss_en: "A palace or city being blocked up: quarrels and gossip arrive."
+  gloss_zh: 梦见宫城被堵塞：口舌是非将至。
+  review: checked
+- id: zg-08-011
+  gloss_en: "Doors shut and blocked: nothing will go through."
+  gloss_zh: 梦见门户闭塞：诸事不通。
+  review: checked
+- id: zg-08-012
+  gloss_en: "Doors broken and ruined: very bad."
+  gloss_zh: 梦见门户破坏：大凶。
+  review: checked
+- id: zg-08-013
+  gloss_en: "A door leaf breaking off by itself: your servants will run away."
+  gloss_zh: 梦见门扇自己折断：奴仆逃走。
+  tone: bad
+  review: checked
+- id: zg-08-014
+  gloss_en: "No one inside the doors: very bad."
+  gloss_zh: 梦见门户里面没有人：大凶。
+  review: checked
+- id: zg-08-015
+  gloss_en: "Repairing or moving a door: very lucky."
+  gloss_zh: 梦见修理、移动门户：大吉利。
+  review: checked
+- id: zg-08-016
+  gloss_en: "A doorway made of stone: long life."
+  gloss_zh: 梦见用石头做门户：主长寿。
+  review: checked
+- id: zg-08-017
+  gloss_en: "Grass growing in front of your gate: you will become a prefect."
+  gloss_zh: 梦见门前长草：将做刺史。
+  tone: good
+  review: checked
+- id: zg-08-018
+  gloss_en: "A pit or ditch in front of your gate: things will not come off."
+  gloss_zh: 梦见门前有坑沟：事情办不成。
+  review: checked
+- id: zg-08-019
+  gloss_en: "Fire from heaven burning your gate: something bad will happen."
+  gloss_zh: 梦见天火烧门：主凶事。
+  review: checked
+- id: zg-08-020
+  gloss_en: "A small extra door opened in the house: a secret love affair."
+  gloss_zh: 梦见房屋开了小门：主有私情。
+  review: checked
+- id: zg-08-021
+  gloss_en: "Digging a well and striking water: news from afar."
+  gloss_zh: 梦见挖井见到水：远方音信到来。
+  review: checked
+- id: zg-08-022
+  gloss_en: "A well caving in by itself: the household will be ruined."
+  gloss_zh: 梦见井自己损坏：家道大败。
+  review: checked
+- id: zg-08-023
+  gloss_en: "A well bubbling up and overflowing: you will come into money."
+  gloss_zh: 梦见井水沸腾外溢：主得财。
+  review: checked
+- id: zg-08-024
+  gloss_en: "A well running dry: the family's wealth will scatter."
+  gloss_zh: 梦见井水枯竭：家财散失。
+  tone: bad
+  review: checked
+- id: zg-08-025
+  gloss_en: "Seeing yourself reflected in a well: a salaried rank arrives."
+  gloss_zh: 梦见在井中照见自身：禄位将至。
+  review: checked
+- id: zg-08-026
+  gloss_en: "Falling into a well: illness, a bad sign."
+  gloss_zh: 梦见自己掉进井里：疾病，凶。
+  review: checked
+- id: zg-08-027
+  gloss_en: "A room down inside a well: illness appears."
+  gloss_zh: 梦见房屋在井中：主生病。
+  review: checked
+- id: zg-08-028
+  gloss_en: "Drawing water from a well: clear water is good, muddy water bad."
+  gloss_zh: 梦见从井里打水：水清为吉，水浑为凶。
+  review: checked
+- id: zg-08-029
+  gloss_en: "Well water bringing up mud: money will come out of it."
+  gloss_zh: 梦见井水带泥：主出财。
+  note: 句读不明：「出财」可解为得财，也可解为破财；或读作「出财主」（出富人），吉凶难定。
+  review: checked
+  motifs_remove:
+    - money
+- id: zg-08-030
+  gloss_en: "A well about to run dry: the household is about to break up."
+  gloss_zh: 梦见井水将干：家将破败。
+  review: checked
+- id: zg-08-031
+  gloss_en: "Fish in a well: you will rise to a position of standing."
+  gloss_zh: 梦见井中有鱼：自身将显贵。
+  review: checked
+- id: zg-08-032
+  gloss_en: "Peering into a well and hearing a sound: quarrels and gossip arise."
+  gloss_zh: 梦见往井里窥看听到声响：口舌是非生起。
+  review: checked
+  motifs_add:
+    - voices
+- id: zg-08-033
+  gloss_en: "Hiding down in a well: punishment and prison."
+  gloss_zh: 梦见躲藏在井中：有刑狱之事。
+  review: checked
+- id: zg-08-034
+  gloss_en: "Falling into a well while drunk: legal trouble arrives."
+  gloss_zh: 梦见喝醉掉进井里：官司将至。
+  review: checked
+- id: zg-08-035
+  gloss_en: "Your family living down in a well: bad for your eldest son."
+  gloss_zh: 梦见全家住在井中：对长子不利。
+  review: checked
+- id: zg-08-036
+  gloss_en: "Someone telling you to come out of the well: joyful times arrive."
+  gloss_zh: 梦见有人叫你从井里出来：喜气将至。
+  review: checked
+- id: zg-08-037
+  gloss_en: "Dredging or digging a well: great standing and honour."
+  gloss_zh: 梦见淘井、挖井：主大贵。
+  review: checked
+- id: zg-08-038
+  gloss_en: "Dishes or vessels falling into a well: something good will happen."
+  gloss_zh: 梦见器皿掉进井里：有吉事。
+  motifs_remove:
+    - falling
+  review: checked
+- id: zg-08-039
+  gloss_en: "Water running under the stove: an unexpected windfall."
+  gloss_zh: 梦见灶下有水流：得横财。
+  review: checked
+- id: zg-08-040
+  gloss_en: "Lighting a fire under the stove: you will make a name for yourself."
+  gloss_zh: 梦见在灶下生火：有声名。
+  tone: good
+  review: checked
+- id: zg-08-041
+  gloss_en: "The stove and cooking pot broken: a death."
+  gloss_zh: 梦见灶台和锅破败：有人死亡。
+  review: checked
+- id: zg-08-042
+  gloss_en: "Blowing on the fire under the stove: the household will be ruined."
+  gloss_zh: 梦见在灶下吹火：家道破败。
+  review: checked
+- id: zg-08-043
+  gloss_en: "Vessels clattering under the stove: quarrels and gossip."
+  gloss_zh: 梦见灶下器物鸣响：主口舌是非。
+  review: checked
+  motifs_add:
+    - voices
+- id: zg-08-044
+  gloss_en: "A house with two stoves: things will not come off."
+  gloss_zh: 梦见一屋有两个灶：事情不成。
+  review: checked
+- id: zg-08-045
+  gloss_en: "Building or repairing a kitchen stove: very lucky."
+  gloss_zh: 梦见修造厨灶：大吉利。
+  review: checked
+- id: zg-08-046
+  gloss_en: "Being in an official kitchen: wealth and a salaried post."
+  gloss_zh: 梦见身在官府厨房中：得财禄。
+  review: checked
+- id: zg-08-047
+  gloss_en: "Blowing into a mortar yourself: your wife will die."
+  gloss_zh: 梦见自己往臼里吹气：妻子将亡。
+  review: checked
+- id: zg-08-048
+  gloss_en: "Cleaning out a latrine: an unexpected windfall."
+  gloss_zh: 梦见淘挖厕所：得横财。
+  review: checked
+- id: zg-08-049
+  gloss_en: "Going to the latrine and ending up in excrement and urine: a good sign."
+  gloss_zh: 梦见上厕所身在屎尿之中：吉。
+  review: checked
+- id: zg-08-050
+  gloss_en: "A latrine overflowing with excrement: very lucky."
+  gloss_zh: 梦见厕所里粪便满溢：大吉利。
+  review: checked
+- id: zg-08-051
+  gloss_en: "Sitting in dung: very bad."
+  gloss_zh: 梦见坐在粪里：大凶。
+  review: checked
+- id: zg-08-052
+  gloss_en: "Heaps of dung and muck piled up: you will come into money."
+  gloss_zh: 梦见粪土堆积：主得财。
+  review: checked
+- id: zg-09-001
+  gloss_en: "Gold, silver and treasure: wealth and honour."
+  gloss_zh: 梦见金银财宝：主富贵。
+  review: checked
+- id: zg-09-002
+  gloss_en: "Gold, silver, pearls and jade: very lucky."
+  gloss_zh: 梦见金银珠玉：大吉利。
+  review: checked
+- id: zg-09-003
+  gloss_en: "Gold and silver cups and dishes: a pregnancy that brings a child of promise."
+  gloss_zh: 梦见金银杯盘器皿：有怀上贵子之喜。
+  review: checked
+- id: zg-09-004
+  gloss_en: "Pots and vessels made of gold and silver: very lucky."
+  gloss_zh: 梦见用金银做的锅铛器物：大吉。
+  review: checked
+- id: zg-09-005
+  gloss_en: "Jade piled up like a mountain: great wealth and honour."
+  gloss_zh: 梦见玉石堆积如山：大富贵。
+  motifs_remove:
+    - mountain
+  review: checked
+- id: zg-09-006
+  gloss_en: "Receiving a ring of gold or jade: a son who will do well will be born."
+  gloss_zh: 梦见得到金环、玉环：主生贵子。
+  review: checked
+- id: zg-09-007
+  gloss_en: "A copper pan: quarrels and gossip arrive."
+  gloss_zh: 梦见铜铛：主口舌将至。
+  review: checked
+- id: zg-09-008
+  gloss_en: "Your arms full of pearls and jade: very bad."
+  gloss_zh: 梦见珠玉满怀：大凶。
+  review: checked
+- id: zg-09-009
+  gloss_en: "Getting jade bowls and vessels: all good."
+  gloss_zh: 梦见得到玉碗等器物：都吉。
+  review: checked
+- id: zg-09-010
+  gloss_en: "Seeing iron tools and objects: you will come into money."
+  gloss_zh: 梦见铁器：主得财。
+  review: checked
+- id: zg-09-011
+  gloss_en: "Lead and tin: you will come into money."
+  gloss_zh: 梦见铅和锡：主得财。
+  note: 「鍚」当为「錫」（锡）之误。
+  review: checked
+- id: zg-09-012
+  gloss_en: "Getting things made of copper: great wealth and honour."
+  gloss_zh: 梦见得到铜器：大富贵。
+  review: checked
+- id: zg-09-013
+  gloss_en: "Inlaid objects: illness goes away."
+  gloss_zh: 梦见镶嵌的器物：疾病消除。
+  review: checked
+- id: zg-09-014
+  gloss_en: "Paying back money or goods to someone: illness goes away."
+  gloss_zh: 梦见把钱物还给别人：疾病消除。
+  review: checked
+- id: zg-09-015
+  gloss_en: "Picking up money or goods: all very lucky."
+  gloss_zh: 梦见捡到钱物：都大吉。
+  review: checked
+- id: zg-09-016
+  gloss_en: "Money: lucky in spring and summer, unlucky in autumn and winter."
+  gloss_zh: 梦见钱：春夏为吉，秋冬为凶。
+  tone: mixed
+  review: checked
+- id: zg-09-017
+  gloss_en: "Dividing up wealth within the family: separation and ruin."
+  gloss_zh: 梦见家中分财产：主离散败落。
+  review: checked
+- id: zg-09-018
+  gloss_en: "Gifts of coloured silk: you will hold power."
+  gloss_zh: 梦见赠送彩色丝帛：主有权势。
+  tone: good
+  review: checked
+- id: zg-09-019
+  gloss_en: "A person of standing bestowing patterned silk and brocade: office arrives."
+  gloss_zh: 梦见贵人赏赐绫罗锦缎：官职将至。
+  motifs_add:
+    - clothes
+  review: checked
+- id: zg-09-020
+  gloss_en: "Someone presenting you with silk: very lucky and prosperous."
+  gloss_zh: 梦见有人赐给你绢帛：大吉大昌。
+  review: checked
+- id: zg-09-021
+  gloss_en: "Giving silk to someone: very bad."
+  gloss_zh: 梦见把丝帛给别人：大凶。
+  review: checked
+- id: zg-09-022
+  gloss_en: "Getting someone else's hemp-cloth clothing: a bad sign."
+  gloss_zh: 梦见得到别人的麻布衣：凶。
+  motifs_add:
+    - clothes
+  review: checked
+- id: zg-09-023
+  gloss_en: "Getting cloth: relatives from far away come to visit."
+  gloss_zh: 梦见得到布帛：远方亲戚到来。
+  review: checked
+- id: zg-09-024
+  gloss_en: "Giving clothes to someone: legal trouble arrives."
+  gloss_zh: 梦见把衣服给别人：官司将至。
+  review: checked
+- id: zg-09-025
+  gloss_en: "Looking for silk: the household gains new members."
+  gloss_zh: 梦见寻找丝绢：家中添人进口。
+  review: checked
+- id: zg-09-026
+  gloss_en: "Spinning and weaving: a long life."
+  gloss_zh: 梦见纺纱织布：寿命长。
+  review: checked
+- id: zg-09-027
+  gloss_en: "Setting up warp threads and winding yarn: being insulted by others."
+  gloss_zh: 梦见理经线、绕丝线：被人侮辱。
+  motifs_remove:
+    - writing
+  note: 「經絡」此处应指纺织的经线与络丝，非经书，也非医学经络。
+  review: checked
+- id: zg-09-028
+  gloss_en: "Boxes and chests: quarrels and gossip."
+  gloss_zh: 梦见箱笼器物：主口舌之事。
+  review: checked
+- id: zg-10-001
+  gloss_en: "A mirror: bright means good, dark means bad."
+  gloss_zh: 梦见镜子：明亮为吉，昏暗为凶。
+  review: checked
+- id: zg-10-002
+  gloss_en: "Picking up a mirror: you will win a good wife."
+  gloss_zh: 梦见捡到镜子：能娶到好妻子。
+  review: checked
+- id: zg-10-003
+  gloss_en: "Looking at yourself in a mirror: news from afar."
+  gloss_zh: 梦见拿镜子照自己：远方音信到来。
+  review: checked
+- id: zg-10-004
+  gloss_en: "Turning a mirror on other people: bad for your wife."
+  gloss_zh: 梦见用镜子照别人：对妻子不利。
+  review: checked
+- id: zg-10-005
+  gloss_en: "Getting someone else's mirror: a son who will do well."
+  gloss_zh: 梦见得到别人的镜子：将有贵子。
+  review: checked
+- id: zg-10-006
+  gloss_en: "Someone else fiddling with your mirror: bad for your wife."
+  gloss_zh: 梦见别人摆弄自己的镜子：对妻子不利。
+  motifs_add:
+    - mirror
+  review: checked
+- id: zg-10-007
+  gloss_en: "A mirror breaking: husband and wife will part."
+  gloss_zh: 梦见镜子破了：夫妻离别。
+  review: checked
+- id: zg-10-008
+  gloss_en: "A gold hairpin moving: a long journey ahead."
+  gloss_zh: 梦见金钗晃动：有远行之事。
+  review: checked
+- id: zg-10-009
+  gloss_en: "A pair of gold hair ornaments: you will take a beloved concubine."
+  gloss_zh: 梦见金钿成双：添一位宠爱的妾。
+  review: checked
+  tone: good
+- id: zg-10-010
+  gloss_en: "Hairpins and bracelets knocking together: parting from your wife, a bad sign."
+  gloss_zh: 梦见钗钏相碰：与妻子分别，凶。
+  review: checked
+- id: zg-10-011
+  gloss_en: "A gold hairpin gleaming: a son who will do well will be born."
+  gloss_zh: 梦见金钗闪耀：主生贵子。
+  review: checked
+- id: zg-10-012
+  gloss_en: "A flowered hairpin: your wife will be false or unfaithful."
+  gloss_zh: 梦见花钗：妻妾有奸邪不忠之事。
+  tone: bad
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-10-013
+  gloss_en: "A silver bracelet: husband and wife will come to blows."
+  gloss_zh: 梦见银钏：夫妻将互相殴打。
+  tone: bad
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-10-014
+  gloss_en: "A flower ornament worn on the face: your wife's heart will stray to someone else."
+  gloss_zh: 梦见花靥（妇女脸上的花饰）：妻妾生出外心。
+  motifs_add:
+    - flower
+  motifs_remove:
+    - partner
+  note: 「花壓」不通，「壓」疑为「靨」之误（花靥，妇女面饰），暂按此解。
+  review: checked
+- id: zg-10-015
+  gloss_en: "Someone giving you a comb: you will gain a beautiful concubine."
+  gloss_zh: 梦见有人送你梳篦：得美妾。
+  review: checked
+- id: zg-10-016
+  gloss_en: "An ivory or wooden comb: old matters will all be put behind you."
+  gloss_zh: 梦见象牙梳、木梳：旧事全部过去。
+  review: checked
+- id: zg-10-017
+  gloss_en: "Seeing a fine-toothed comb: an influential patron will help you along."
+  gloss_zh: 梦见篦子：有贵人提携。
+  tone: good
+  review: checked
+- id: zg-10-018
+  gloss_en: "Getting a fine-toothed comb: a beautiful woman will come."
+  gloss_zh: 梦见得到篦子：有美女到来。
+  tone: good
+  review: checked
+- id: zg-10-019
+  gloss_en: "Brushing your teeth: no illness will arise."
+  gloss_zh: 梦见刷牙：不会生病。
+  tone: good
+  review: checked
+- id: zg-10-020
+  gloss_en: "Getting rouge and face powder: a daughter will be born."
+  gloss_zh: 梦见得到胭脂水粉：主生女儿。
+  review: checked
+- id: zg-10-021
+  gloss_en: "Seeing rouge and powder: great profit."
+  gloss_zh: 梦见胭脂水粉：主大有财利。
+  review: checked
+- id: zg-10-022
+  gloss_en: "Getting a powder puff: your wife will bear a lovely daughter."
+  gloss_zh: 梦见得到粉扑：妻子生下娇美的女儿。
+  tone: good
+  motifs_remove:
+    - partner
+  note: 「僕」当为「撲」之误（粉扑）。
+  review: checked
+- id: zg-10-023
+  gloss_en: "A handkerchief: quarrels and gossip."
+  gloss_zh: 梦见手帕：主口舌之事。
+  review: checked
+- id: zg-10-024
+  gloss_en: "Getting needle and thread: everything will be accomplished."
+  gloss_zh: 梦见得到针线：百事可成。
+  review: checked
+- id: zg-11-001
+  gloss_en: "Changing the bed curtains: a transfer in office."
+  gloss_zh: 梦见更换床帐：官职迁调。
+  review: checked
+- id: zg-11-002
+  gloss_en: "Spreading out the bed curtains: great wealth and honour."
+  gloss_zh: 梦见舒展床帐：大富贵。
+  review: checked
+- id: zg-11-003
+  gloss_en: "Putting up new bed curtains: someone comes from afar."
+  gloss_zh: 梦见新挂床帐：远方有人来。
+  review: checked
+- id: zg-11-004
+  gloss_en: "Bed curtains going out through the door: your wife will die."
+  gloss_zh: 梦见床帐被拿出门：妻子将亡。
+  review: checked
+- id: zg-11-005
+  gloss_en: "Taking down and changing the bed curtains: moving house will go well."
+  gloss_zh: 梦见收换床帐：搬家吉利。
+  review: checked
+- id: zg-11-006
+  gloss_en: "Ants on the bed: very inauspicious."
+  gloss_zh: 梦见床上有蚂蚁：极为不祥。
+  review: checked
+- id: zg-11-007
+  gloss_en: "Torn bed curtains: your wife is in danger of dying."
+  gloss_zh: 梦见床帐破损：妻子恐将亡故。
+  review: checked
+- id: zg-11-008
+  gloss_en: "Opening the curtains: there will be food and drink."
+  gloss_zh: 梦见拉开帐幔：主有酒食。
+  review: checked
+- id: zg-11-009
+  gloss_en: "Damaged curtains: your wife and children will fall ill."
+  gloss_zh: 梦见帐幔损坏：妻儿生病。
+  review: checked
+- id: zg-11-010
+  gloss_en: "New legs fitted to the bed: bad for your servants."
+  gloss_zh: 梦见换新床脚：对奴仆不利。
+  review: checked
+- id: zg-11-011
+  gloss_en: "Getting into bed to lie down: very bad."
+  gloss_zh: 梦见上床躺卧：大凶。
+  review: checked
+- id: zg-11-012
+  gloss_en: "Blood on the bed: your wife is having an affair."
+  gloss_zh: 梦见床上有血：妻妾有奸情。
+  tone: bad
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-11-013
+  gloss_en: "Washing the bed curtains: very lucky."
+  gloss_zh: 梦见洗床帐：大吉。
+  review: checked
+- id: zg-11-014
+  gloss_en: "A straw sleeping mat: brought in is good, carried out is bad."
+  gloss_zh: 梦见草席：拿进来为吉，拿出去为凶。
+  tone: mixed
+  review: checked
+- id: zg-11-015
+  gloss_en: "A torn mat: loss of office."
+  gloss_zh: 梦见破席子：主丢官。
+  tone: bad
+  review: checked
+- id: zg-11-016
+  gloss_en: "Changing the mats: bringing them in is good, carrying them out is bad."
+  gloss_zh: 梦见换席子：往里拿为吉，往外拿为凶。
+  tone: mixed
+  review: checked
+- id: zg-11-017
+  gloss_en: "A bamboo sleeping mat: strong help will come to you."
+  gloss_zh: 梦见竹席：有得力的帮助。
+  review: checked
+- id: zg-11-018
+  gloss_en: "Rugs and mattresses laid out: everything stays steady."
+  gloss_zh: 梦见铺陈毯褥：万事安稳。
+  tone: good
+  review: checked
+- id: zg-11-019
+  gloss_en: "Tearing up mats and curtains: your wife is having an affair."
+  gloss_zh: 梦见毁坏席子帐幔：妻子有奸情。
+  tone: bad
+  review: checked
+- id: zg-11-020
+  gloss_en: "A new hanging blind: you will gain a good wife."
+  gloss_zh: 梦见新帘子：能娶到好妻子。
+  motifs_add:
+    - house
+  motifs_remove:
+    - bed
+  review: checked
+- id: zg-11-021
+  gloss_en: "Spreading a mat and sitting on it together: you will gain office."
+  gloss_zh: 梦见铺席同坐：得官位。
+  review: checked
+- id: zg-11-022
+  gloss_en: "Covering yourself with a fine quilt: very lucky."
+  gloss_zh: 梦见自己盖着好被子：大吉。
+  motifs_add:
+    - bed
+  review: checked
+- id: zg-11-023
+  gloss_en: "Seeing a fine pillow: an influential patron will support you."
+  gloss_zh: 梦见好枕头：有贵人扶持。
+  review: checked
+- id: zg-11-024
+  gloss_en: "Seeing a handkerchief: quarrels and gossip."
+  gloss_zh: 梦见手帕：主有口舌。
+  review: checked
+- id: zg-11-025
+  gloss_en: "Cloth bound around your hand: illness is coming."
+  gloss_zh: 梦见手上缠着布：病患将至。
+  review: checked
+  motifs_remove:
+    - trapped
+- id: zg-11-026
+  gloss_en: "Suddenly holding a woollen shoulder-wrap: legal trouble arrives."
+  gloss_zh: 梦见忽然拿着毛织披肩：官司将至。
+  note: 「毛肩」义不明，或为「毛毡」「毛巾」之误，也可能指肩头被人抓住，暂按毛织披肩解。
+  review: checked
+- id: zg-11-027
+  gloss_en: "Great cauldrons: great wealth."
+  gloss_zh: 梦见鼎鼐：主得大财。
+  review: checked
+- id: zg-11-028
+  gloss_en: "A cooking pot boiling over: great wealth."
+  gloss_zh: 梦见锅里的东西溢出：主得大财。
+  review: checked
+- id: zg-11-029
+  gloss_en: "Vessels of jade or stone: someone will help you."
+  gloss_zh: 梦见玉石器物：主有人相助。
+  review: checked
+- id: zg-11-030
+  gloss_en: "A copper pan: quarrels and gossip arrive."
+  gloss_zh: 梦见铜铛：主口舌将至。
+  review: checked
+- id: zg-11-031
+  gloss_en: "An iron pot breaking: a funeral will come."
+  gloss_zh: 梦见铁锅破了：丧事将来。
+  review: checked
+- id: zg-11-032
+  gloss_en: "Pans and cups breaking: something bad will happen."
+  gloss_zh: 梦见铛盏破了：主有恶事。
+  review: checked
+- id: zg-11-033
+  gloss_en: "Porcelain bowls: food and drink will come."
+  gloss_zh: 梦见瓷碗：主酒食将至。
+  review: checked
+- id: zg-11-034
+  gloss_en: "Porcelain dishes: quarrels and gossip arrive."
+  gloss_zh: 梦见瓷碟：主口舌将至。
+  review: checked
+- id: zg-11-035
+  gloss_en: "A spoon: good for your wife and your descendants."
+  gloss_zh: 梦见汤匙：有益于妻妾子孙。
+  tone: good
+  motifs_add:
+    - kitchen
+  review: checked
+- id: zg-11-036
+  gloss_en: "Chopsticks: good for your lands, house and servants."
+  gloss_zh: 梦见筷子：有益于田宅奴仆。
+  tone: good
+  motifs_add:
+    - kitchen
+  review: checked
+- id: zg-11-037
+  gloss_en: "A basin: good for your storehouses, very lucky."
+  gloss_zh: 梦见盆：有益仓库，大吉。
+  review: checked
+- id: zg-11-038
+  gloss_en: "A basin with its bottom falling out: your wealth will scatter."
+  gloss_zh: 梦见盆底脱落：主财物散失。
+  tone: bad
+  note: 「棳」字不通，疑有讹误，暂只按「盆脱底」解。
+  review: checked
+- id: zg-11-039
+  gloss_en: "Getting into a basin or a jar: great wealth and honour."
+  gloss_zh: 梦见进入盆瓮之中：大富贵。
+  review: checked
+- id: zg-11-040
+  gloss_en: "A washbasin: a beautiful concubine will come."
+  gloss_zh: 梦见洗脸盆：美妾到来。
+  review: checked
+  motifs_remove:
+    - kitchen
+- id: zg-11-041
+  gloss_en: "Basins large and small: the family will be reunited."
+  gloss_zh: 梦见大大小小的盆：主团圆。
+  tone: good
+  review: checked
+- id: zg-11-042
+  gloss_en: "Getting a basin: you will get what you ask for."
+  gloss_zh: 梦见得到盆子：所求能得。
+  review: checked
+- id: zg-11-043
+  gloss_en: "A bucket full of water: very lucky."
+  gloss_zh: 梦见桶里盛满水：大吉。
+  review: checked
+- id: zg-11-044
+  gloss_en: "A bucket with no water in it: very bad."
+  gloss_zh: 梦见桶里没水：大凶。
+  review: checked
+- id: zg-11-045
+  gloss_en: "Someone giving you a big bucket: profit."
+  gloss_zh: 梦见有人送你大桶：主得利。
+  review: checked
+- id: zg-11-046
+  gloss_en: "A table set up in the house: things will not come off."
+  gloss_zh: 梦见宅中架起桌子：事情不成。
+  review: checked
+- id: zg-11-047
+  gloss_en: "A saw: a matter will be settled once and for all."
+  gloss_zh: 梦见锯子：主有决断之事。
+  review: checked
+- id: zg-11-048
+  gloss_en: "A grain roller-mill: food and clothing, and a move of house that goes very well."
+  gloss_zh: 梦见碾子：主衣食，迁居大吉。
+  motifs_remove:
+    - eating
+    - clothes
+  note: 句读不定，暂读作「碾：衣食，移居大吉」。
+  review: checked
+- id: zg-11-049
+  gloss_en: "Hammers and drills: someone will do you harm."
+  gloss_zh: 梦见锤子、钻子：主有侵害之事。
+  tone: bad
+  review: checked
+- id: zg-11-050
+  gloss_en: "A hammer about to be raised: someone will back you."
+  gloss_zh: 梦见锤子将要举起：有人扶持。
+  note: 「有人持」可解为有人扶持，也可解为有人把持，义不甚明。
+  review: checked
+- id: zg-11-051
+  gloss_en: "A chisel: being put to work by others, a good sign."
+  gloss_zh: 梦见凿子：被人差遣，吉。
+  review: checked
+- id: zg-11-052
+  gloss_en: "A flatiron filled with burning coals: good things come about."
+  gloss_zh: 梦见熨斗里盛着炭火：好事能成。
+  review: checked
+- id: zg-11-053
+  gloss_en: "A brazier cage for warming and scenting clothes: more farmland and property."
+  gloss_zh: 梦见熏笼：增添田产。
+  tone: good
+  review: checked
+- id: zg-11-054
+  gloss_en: "Someone giving you a steelyard scale: power and position."
+  gloss_zh: 梦见有人给你秤：主得权位。
+  tone: good
+  review: checked
+- id: zg-11-055
+  gloss_en: "Rope: long life, very lucky."
+  gloss_zh: 梦见绳索：长寿，大吉。
+  review: checked
+- id: zg-11-056
+  gloss_en: "A rope breaking: misfortune."
+  gloss_zh: 梦见绳索断了：主凶恶之事。
+  review: checked
+- id: zg-11-057
+  gloss_en: "Someone giving you a chisel: you will get back gold you had lost."
+  gloss_zh: 梦见有人给你凿子：失去的钱财能找回。
+  tone: good
+  note: 「得失金」暂读作「得回失去的金」；亦可解为「有得有失」，则吉凶参半。
+  review: checked
+- id: zg-11-058
+  gloss_en: "Someone giving you a belt: you will gain a position."
+  gloss_zh: 梦见有人送你腰带：主得职位。
+  motifs_add:
+    - clothes
+  review: checked
+- id: zg-12-001
+  gloss_en: "A boat flying through the air: great wealth and honour."
+  gloss_zh: 梦见船在空中飞行：大富贵。
+  review: checked
+- id: zg-12-002
+  gloss_en: "A boat run aground in the shallows by the bank: trouble from disputes."
+  gloss_zh: 梦见船搁浅在岸边：有是非灾厄。
+  review: checked
+- id: zg-12-003
+  gloss_en: "Crossing a river by boat: you will gain office."
+  gloss_zh: 梦见乘船渡过江河：得官。
+  review: checked
+- id: zg-12-004
+  gloss_en: "Water in the boat: you will come into money."
+  gloss_zh: 梦见船里有水：主得财。
+  review: checked
+- id: zg-12-005
+  gloss_en: "Watching the sun and moon from a boat: you will gain a post."
+  gloss_zh: 梦见乘船观看日月：得职位。
+  motifs_add:
+    - moon
+  review: checked
+- id: zg-12-006
+  gloss_en: "Sailing past the sun and moon: wealth."
+  gloss_zh: 梦见乘船经过日月：主富。
+  tone: good
+  review: checked
+- id: zg-12-007
+  gloss_en: "Drinking wine on a boat: a guest arrives from afar."
+  gloss_zh: 梦见在船上饮酒：远方客人到来。
+  review: checked
+- id: zg-12-008
+  gloss_en: "Sharing a boat with someone: you will move house."
+  gloss_zh: 梦见与人同乘一船：主搬家。
+  motifs_remove:
+    - gift
+  review: checked
+- id: zg-12-009
+  gloss_en: "Sailing with the wind in your sails: very lucky."
+  gloss_zh: 梦见乘船扬帆：大吉利。
+  review: checked
+- id: zg-12-010
+  gloss_en: "Seeing the rudder while on a boat: peace and safety."
+  gloss_zh: 梦见乘船看见船舵：主平安稳当。
+  review: checked
+- id: zg-12-011
+  gloss_en: "Passing under a bridge in a boat: very lucky."
+  gloss_zh: 梦见乘船从桥下经过：大吉。
+  review: checked
+- id: zg-12-012
+  gloss_en: "A sick person boarding a boat: it surely means death."
+  gloss_zh: 梦见病人乘船：必主死亡。
+  review: checked
+- id: zg-12-013
+  gloss_en: "Helping your father board a boat: a rise in rank is on its way."
+  gloss_zh: 梦见扶父亲上船：官位将至。
+  review: checked
+- id: zg-12-014
+  gloss_en: "Lying down inside a boat: a sign of misfortune."
+  gloss_zh: 梦见自己躺在船里：有凶事。
+  review: checked
+- id: zg-12-015
+  gloss_en: "Carrying fire into a boat: a very good sign."
+  gloss_zh: 梦见拿着火进船：大吉。
+  review: checked
+- id: zg-12-016
+  gloss_en: "Riding in a boat inside your own home: loss of money."
+  gloss_zh: 梦见在家中乘船：主失去钱财。
+  tone: bad
+  motifs_add:
+    - house
+  review: checked
+- id: zg-12-017
+  gloss_en: "Looking at flowers from a boat: food and drink, a feast, is coming."
+  gloss_zh: 梦见乘船赏花：将有酒食。
+  review: checked
+- id: zg-12-018
+  gloss_en: "A boat or cart smashed to pieces: an ill omen."
+  gloss_zh: 梦见船或车破碎：不吉祥。
+  review: checked
+- id: zg-12-019
+  gloss_en: "A cart wheel breaking: husband and wife will part."
+  gloss_zh: 梦见车轮破损：夫妻将分离。
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-12-020
+  gloss_en: "A cart wheel snapping and the cart toppling over: ruin and failure."
+  gloss_zh: 梦见车轮折断翻倒：主破败。
+  review: checked
+- id: zg-12-021
+  gloss_en: "A cart too heavily loaded to move: your troubles will go away."
+  gloss_zh: 梦见车子载重拉不动：灾厄之事将离去。
+  review: checked
+- id: zg-12-022
+  gloss_en: "Driving a carriage out on a pleasure trip: a promotion is coming."
+  gloss_zh: 梦见驾车出游：禄位将至。
+  review: checked
+- id: zg-12-023
+  gloss_en: "A cart rolling along: everything will go smoothly and peacefully."
+  gloss_zh: 梦见车子行进：百事顺利和美。
+  tone: good
+  review: checked
+- id: zg-12-024
+  gloss_en: "A cart that will not move: what you seek will not come about."
+  gloss_zh: 梦见车走不动：所求之事不能如愿。
+  review: checked
+- id: zg-12-025
+  gloss_en: "A cart coming in through your gate: something bad will happen."
+  gloss_zh: 梦见车进入家门：将有凶事。
+  review: checked
+- id: zg-12-026
+  gloss_en: "A sick person getting into a cart: a very bad sign."
+  gloss_zh: 梦见病人上车：大凶。
+  review: checked
+- id: zg-12-027
+  gloss_en: "Meeting a funeral cart on the way: your troubles will scatter."
+  gloss_zh: 梦见遇到丧车：灾祸消散。
+  review: checked
+- id: zg-12-028
+  gloss_en: "Driving a cart drawn by a white horse: a very good sign."
+  gloss_zh: 梦见驾着白马拉的车行走：大吉。
+  review: checked
+- id: zg-12-029
+  gloss_en: "A carriage drawn by four horses: good fortune turns into bad."
+  gloss_zh: 梦见四匹马拉车：吉反为凶。
+  review: checked
+  tone: bad
+- id: zg-12-030
+  gloss_en: "A sheep or goat hitched to a cart: things will be unsettled and out of the ordinary."
+  gloss_zh: 梦见用羊拉车：事情反常不安定。
+  note: “事不常”义稍晦，或指事情反常，或指好景不长。
+  review: checked
+- id: zg-12-031
+  gloss_en: "Saddling and readying a horse: a long journey."
+  gloss_zh: 梦见备马：将有远行之事。
+  review: checked
+- id: zg-12-032
+  gloss_en: "Travelling far, setting out and coming home: your fortunes will run smoothly."
+  gloss_zh: 梦见远行出入：命运通达。
+  review: checked
+- id: zg-13-001
+  gloss_en: "Seeing roads open in all four directions: fame and fortune will come as you wish."
+  gloss_zh: 梦见四方道路畅通：名利如愿。
+  review: checked
+- id: zg-13-002
+  gloss_en: "Coming upon money on the road: things will go smoothly for you."
+  gloss_zh: 梦见在路上得到钱财：主事事通达。
+  motifs_add:
+    - found
+  review: checked
+- id: zg-13-003
+  gloss_en: "A road of mud and thorns: your plans will not succeed."
+  gloss_zh: 梦见道路泥泞、长满荆棘：事情办不成。
+  motifs_add:
+    - road
+  review: checked
+- id: zg-13-004
+  gloss_en: "A highway caving in: loss of money."
+  gloss_zh: 梦见大路崩塌下陷：主失去钱财。
+  tone: bad
+  motifs_add:
+    - road
+  review: checked
+- id: zg-13-005
+  gloss_en: "Repairing a bridge: all things will be in harmony."
+  gloss_zh: 梦见修桥：万事和顺。
+  tone: good
+  review: checked
+- id: zg-13-006
+  gloss_en: "Crossing a bridge: legal trouble."
+  gloss_zh: 梦见过桥：将有官司。
+  motifs_remove:
+    - water
+  review: checked
+- id: zg-13-007
+  gloss_en: "Sitting on a bridge: a promotion is coming."
+  gloss_zh: 梦见坐在桥上：禄位将至。
+  review: checked
+- id: zg-13-008
+  gloss_en: "Seeing a broken-down bridge: legal trouble."
+  gloss_zh: 梦见桥坏了：将有官司。
+  review: checked
+- id: zg-13-009
+  gloss_en: "Walking hand in hand onto a bridge: your wife will become pregnant."
+  gloss_zh: 梦见手拉手上桥：妻子将怀孕。
+  tone: good
+  review: checked
+- id: zg-13-010
+  gloss_en: "Calling out from a bridge: in a lawsuit you will be found in the right."
+  gloss_zh: 梦见在桥上呼喊：打官司能占理。
+  review: checked
+- id: zg-13-011
+  gloss_en: "Building a new bridge: great harmony and coming together."
+  gloss_zh: 梦见新建桥梁：大为和合。
+  review: checked
+- id: zg-13-012
+  gloss_en: "A bridge breaking apart: quarrels and gossip."
+  gloss_zh: 梦见桥断了：主有口舌是非。
+  review: checked
+- id: zg-13-013
+  gloss_en: "A bridge pillar snapping: misfortune for your children and grandchildren."
+  gloss_zh: 梦见桥柱折断：子孙有凶。
+  review: checked
+- id: zg-13-014
+  gloss_en: "Carts going back and forth over bridges and roads: all of it is a bad sign."
+  gloss_zh: 梦见在桥上、路上来往行车：都是凶兆。
+  motifs_add:
+    - car
+  note: 此句断句不明，或读作“桥路上往车，皆凶”，意为在桥上路上行车都凶。
+  review: checked
+- id: zg-13-015
+  gloss_en: "Husband and wife going to the market together: you will acquire property."
+  gloss_zh: 梦见夫妻一同去集市：将置办产业。
+  tone: good
+  review: checked
+- id: zg-13-016
+  gloss_en: "Seeing a market with no one in it: a bad sign."
+  gloss_zh: 梦见集市里空无一人：凶。
+  review: checked
+- id: zg-14-001
+  gloss_en: "Husband and wife at a banquet together: they will part."
+  gloss_zh: 梦见夫妻一同赴宴：主分别。
+  review: checked
+- id: zg-14-002
+  gloss_en: "Husband and wife cursing each other: illness."
+  gloss_zh: 梦见夫妻对骂：主有疾病。
+  review: checked
+- id: zg-14-003
+  gloss_en: "Husband and wife breaking a hairpin in two to share it: separation."
+  gloss_zh: 梦见夫妻分钗：主离别。
+  review: checked
+- id: zg-14-004
+  gloss_en: "Husband and wife hitting each other: they are about to make up and come together."
+  gloss_zh: 梦见夫妻互相打：将要和好。
+  tone: good
+  review: checked
+- id: zg-14-005
+  gloss_en: "Walking along with a woman: loss of money."
+  gloss_zh: 梦见与妇人同行：主失去钱财。
+  tone: bad
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-14-006
+  gloss_en: "Embracing a woman: a happy event."
+  gloss_zh: 梦见抱着妇人：主有喜事。
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-14-007
+  gloss_en: "Sleeping with a woman: an evil spirit is at work."
+  gloss_zh: 梦见与妇人交合：有邪祟作怪。
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-14-008
+  gloss_en: "Sitting together with a woman: a very good sign."
+  gloss_zh: 梦见与妇人坐在一起：大吉。
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-14-009
+  gloss_en: "Embracing your husband: great gains in money and happiness."
+  gloss_zh: 梦见拥抱丈夫：将大得钱财喜事。
+  review: checked
+- id: zg-14-010
+  gloss_en: "A wife going into the water with her husband: a good sign."
+  gloss_zh: 梦见妇人与丈夫一同下水：吉。
+  motifs_add:
+    - water
+  motifs_remove:
+    - gift
+  review: checked
+- id: zg-14-011
+  gloss_en: "Husband and wife combing each other's hair: a good sign."
+  gloss_zh: 梦见夫妻互相梳头：吉。
+  motifs_add:
+    - hair
+  review: checked
+- id: zg-14-012
+  gloss_en: "Husband and wife bowing to each other: they will be separated."
+  gloss_zh: 梦见夫妻相互跪拜：主分离。
+  motifs_remove:
+    - praying
+  review: checked
+- id: zg-14-013
+  gloss_en: "Having sex with a man: loss of money."
+  gloss_zh: 梦见与男子交合：主失去钱财。
+  tone: bad
+  review: checked
+- id: zg-14-014
+  gloss_en: "Your wife dressed in brocade: a son who will do well will be born."
+  gloss_zh: 梦见妻子穿着锦衣：将生贵子。
+  review: checked
+- id: zg-14-015
+  gloss_en: "Your wife being pregnant: a secret love affair outside the home."
+  gloss_zh: 梦见妻子怀孕：主有外遇私情。
+  review: checked
+- id: zg-14-016
+  gloss_en: "Seeing a woman's private parts: quarrels and gossip."
+  gloss_zh: 梦见妇人的阴部：主有口舌是非。
+  motifs_add:
+    - naked
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-14-017
+  gloss_en: "A woman with no clothes on: a very good sign."
+  gloss_zh: 梦见妇人赤身裸体：大吉。
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-14-019
+  gloss_en: "Brothers parting ways: quarrels and gossip are on the way."
+  gloss_zh: 梦见兄弟分别：口舌是非将临。
+  review: checked
+- id: zg-14-020
+  gloss_en: "Holding a little child in your arms: quarrels and gossip."
+  gloss_zh: 梦见抱小孩：主有口舌是非。
+  review: checked
+- id: zg-14-021
+  gloss_en: "A small child dying: quarrels and gossip."
+  gloss_zh: 梦见小孩死了：主有口舌是非。
+  review: checked
+- id: zg-14-022
+  gloss_en: "A newborn boy or girl: a very good sign."
+  gloss_zh: 梦见新生的男孩或女孩：大吉。
+  motifs_add:
+    - baby
+    - pregnancy
+  review: checked
+- id: zg-14-023
+  gloss_en: "Seeing a wedding together with mourning: a bad sign."
+  gloss_zh: 梦见嫁娶和戴孝之事：凶。
+  motifs_add:
+    - grave
+  review: checked
+- id: zg-14-024
+  gloss_en: "A man turning into a Buddhist nun: a bad sign."
+  gloss_zh: 梦见男子变成尼姑：凶。
+  review: checked
+  motifs_add:
+    - divine
+- id: zg-15-001
+  gloss_en: "Someone inviting you to drink wine: a long life."
+  gloss_zh: 梦见有人请你喝酒：主长寿。
+  review: checked
+- id: zg-15-002
+  gloss_en: "Drinking wine with others: quarrels and gossip."
+  gloss_zh: 梦见与人喝酒：有口舌是非。
+  motifs_remove:
+    - gift
+  review: checked
+- id: zg-15-003
+  gloss_en: "Eating together with others at a gathering: wealth and honour are coming."
+  gloss_zh: 梦见与人聚会吃饭：富贵将至。
+  motifs_remove:
+    - gift
+  review: checked
+- id: zg-15-004
+  gloss_en: "Guests at a banquet: your household is about to fall apart."
+  gloss_zh: 梦见设筵会客：家道将要破败。
+  review: checked
+- id: zg-15-005
+  gloss_en: "Drinking wine: something to weep over."
+  gloss_zh: 梦见喝酒：主有哭泣之事。
+  review: checked
+- id: zg-15-006
+  gloss_en: "Drinking until you are drunk: illness."
+  gloss_zh: 梦见喝酒喝醉：主生病。
+  review: checked
+- id: zg-15-007
+  gloss_en: "A person of standing treating you to a banquet: illness."
+  gloss_zh: 梦见贵人赐宴：主生病。
+  review: checked
+- id: zg-15-008
+  gloss_en: "Drinking face to face with a person of standing: a very good sign."
+  gloss_zh: 梦见与贵人对饮：大吉。
+  motifs_add:
+    - drinking
+  review: checked
+- id: zg-15-009
+  gloss_en: "Someone inviting you to eat butter and curds: happiness."
+  gloss_zh: 梦见有人请吃酥酪：主有喜事。
+  review: checked
+- id: zg-15-010
+  gloss_en: "Drinking milk with someone: a respected relative will visit."
+  gloss_zh: 梦见与人一起吃乳：尊长亲戚将来。
+  motifs_remove:
+    - gift
+  note: “与人吃乳”也可解作给人喂奶或请人吃乳品。
+  review: checked
+- id: zg-15-011
+  gloss_en: "Eating honey with someone: very lucky."
+  gloss_zh: 梦见与人一起吃蜂蜜：大吉大利。
+  motifs_remove:
+    - gift
+  review: checked
+- id: zg-15-012
+  gloss_en: "Vomiting: a sick person will recover."
+  gloss_zh: 梦见呕吐：病人将痊愈。
+  tone: good
+  review: checked
+- id: zg-15-013
+  gloss_en: "Drinking water: great profit."
+  gloss_zh: 梦见喝水：将得大利。
+  review: checked
+- id: zg-15-014
+  gloss_en: "A dead person eating: illness."
+  gloss_zh: 梦见死人吃东西：主生病。
+  review: checked
+- id: zg-15-015
+  gloss_en: "Eating beef in the main hall: a good sign."
+  gloss_zh: 梦见在厅堂上吃牛肉：吉。
+  motifs_add:
+    - house
+  review: checked
+- id: zg-15-016
+  gloss_en: "Eating dog meat: disputes and lawsuits."
+  gloss_zh: 梦见吃狗肉：主有争执官司。
+  review: checked
+- id: zg-15-017
+  gloss_en: "Eating pork: illness is coming."
+  gloss_zh: 梦见吃猪肉：疾病将至。
+  review: checked
+- id: zg-15-018
+  gloss_en: "Cutting pork with a knife: you will fall ill."
+  gloss_zh: 梦见用刀割猪肉：主生病。
+  review: checked
+  motifs_add:
+    - kitchen
+  motifs_remove:
+    - eating
+- id: zg-15-019
+  gloss_en: "Eating meat: raw meat is a bad sign, cooked meat a good one."
+  gloss_zh: 梦见吃肉：吃生肉凶，吃熟肉吉。
+  tone: mixed
+  review: checked
+- id: zg-15-020
+  gloss_en: "Eating the meat of an animal that died by itself: separation."
+  gloss_zh: 梦见吃自己死掉的牲畜的肉：主别离。
+  review: checked
+- id: zg-15-021
+  gloss_en: "Eating goose: your concubine will fall ill."
+  gloss_zh: 梦见吃鹅肉：妾将生病。
+  review: checked
+- id: zg-15-022
+  gloss_en: "Eating chicken, duck and the like: all good signs."
+  gloss_zh: 梦见吃鸡鸭等肉：都吉。
+  review: checked
+- id: zg-15-023
+  gloss_en: "Eating steamed buns: quarrels and gossip will die away."
+  gloss_zh: 梦见吃馒头：口舌是非消散。
+  review: checked
+- id: zg-15-024
+  gloss_en: "Seeing steamed buns but not eating them: you will be vexed and angry."
+  gloss_zh: 梦见馒头却没吃：主生闷气。
+  tone: bad
+  review: checked
+- id: zg-15-025
+  gloss_en: "Eating a rotten melon: you will fall ill."
+  gloss_zh: 梦见吃烂瓜：主生病。
+  review: checked
+- id: zg-15-026
+  gloss_en: "Eating flatbread or rice: your heart's wishes will not be met."
+  gloss_zh: 梦见吃饼吃饭：心愿难遂。
+  review: checked
+- id: zg-15-027
+  gloss_en: "Eating melon seeds: a son who will do well will be born."
+  gloss_zh: 梦见吃瓜子：将生贵子。
+  review: checked
+- id: zg-15-028
+  gloss_en: "Eating persimmons or mandarin oranges: illness."
+  gloss_zh: 梦见吃柿子、柑橘：主生病。
+  review: checked
+- id: zg-15-029
+  gloss_en: "Eating persimmons and peaches: those who parted will come back together."
+  gloss_zh: 梦见吃柿子和桃子：离别之后又重聚。
+  review: checked
+- id: zg-15-030
+  gloss_en: "Eating jujubes: a son who will do well will be born."
+  gloss_zh: 梦见吃枣：将生贵子。
+  review: checked
+- id: zg-15-031
+  gloss_en: "Eating mulberries: a son who will do well will be born."
+  gloss_zh: 梦见吃桑葚：将生贵子。
+  review: checked
+- id: zg-15-032
+  gloss_en: "Eating millet: separation."
+  gloss_zh: 梦见吃小米：主有分离。
+  review: checked
+- id: zg-15-033
+  gloss_en: "Eating pears: loss of money and goods."
+  gloss_zh: 梦见吃梨：主失去钱财。
+  tone: bad
+  review: checked
+- id: zg-15-034
+  gloss_en: "Eating vegetables of any kind: misfortune is coming."
+  gloss_zh: 梦见吃各种蔬菜：凶事将至。
+  review: checked
+- id: zg-15-035
+  gloss_en: "Eating aubergine: your wife will have a child."
+  gloss_zh: 梦见吃茄子：妻子将有孩子。
+  tone: good
+  review: checked
+- id: zg-15-036
+  gloss_en: "Eating spring onions or garlic chives: quarrels and fights."
+  gloss_zh: 梦见吃葱、韭菜：主有争斗。
+  review: checked
+- id: zg-15-037
+  gloss_en: "Eating Chinese shallots: a serious injury is coming."
+  gloss_zh: 梦见吃薤（藠头）：将有重伤。
+  review: checked
+- id: zg-15-038
+  gloss_en: "Eating garlic: disaster is coming."
+  gloss_zh: 梦见吃蒜：灾害将至。
+  review: checked
+- id: zg-15-039
+  gloss_en: "Eating vegetables and seeing that they have turned yellow: a bad sign."
+  gloss_zh: 梦见吃菜时看到菜叶发黄：凶。
+  review: checked
+- id: zg-15-040
+  gloss_en: "Eating oil, salt, soy paste, vinegar or fermented black beans: a good sign."
+  gloss_zh: 梦见吃油、盐、酱、醋、豆豉：吉。
+  review: checked
+- id: zg-16-001
+  gloss_en: "A tall grave mound: very lucky."
+  gloss_zh: 梦见高大的坟墓：大吉大利。
+  review: checked
+- id: zg-16-002
+  gloss_en: "A new grave with its coffins: your worries will be lifted."
+  gloss_zh: 梦见新坟和棺椁：忧愁消除。
+  review: checked
+- id: zg-16-003
+  gloss_en: "Cloudy vapour rising above a grave: a good sign."
+  gloss_zh: 梦见坟墓上有云气：吉。
+  motifs_add:
+    - clouds
+  review: checked
+- id: zg-16-004
+  gloss_en: "The door of a tomb standing open: everything will go well."
+  gloss_zh: 梦见坟墓的门打开：百事皆吉。
+  review: checked
+- id: zg-16-005
+  gloss_en: "A grave: bright above it is a good sign, dark above it a bad one."
+  gloss_zh: 梦见坟墓：上方明亮吉，昏暗凶。
+  review: checked
+- id: zg-16-006
+  gloss_en: "A tree growing on a grave: a good sign, but if it breaks, a bad one."
+  gloss_zh: 梦见坟上长树：吉，树折断则凶。
+  review: checked
+- id: zg-16-007
+  gloss_en: "Flowers blooming on a grave: a very good sign."
+  gloss_zh: 梦见坟墓上开花：大吉。
+  motifs_add:
+    - flower
+  review: checked
+- id: zg-16-008
+  gloss_en: "A coffin coming up out of the grave by itself: a very good sign."
+  gloss_zh: 梦见棺材自己从墓中出来：大吉。
+  review: checked
+- id: zg-16-009
+  gloss_en: "Carrying a coffin into the house: a promotion is coming."
+  gloss_zh: 梦见抬棺材进家：禄位将至。
+  review: checked
+- id: zg-16-010
+  gloss_en: "A dead person coming out of a coffin: a visitor from outside will arrive."
+  gloss_zh: 梦见死人从棺材里出来：将有外客来访。
+  review: checked
+- id: zg-16-011
+  gloss_en: "Opening a coffin and talking with the dead: a bad sign."
+  gloss_zh: 梦见打开棺材与死人说话：凶。
+  motifs_add:
+    - deceased
+  review: checked
+- id: zg-16-012
+  gloss_en: "Laying a dead person in a coffin: you will come into money."
+  gloss_zh: 梦见把死人入殓：主得钱财。
+  review: checked
+- id: zg-16-013
+  gloss_en: "Seeing a coffin on the water: great wealth."
+  gloss_zh: 梦见水上有棺材：将大得钱财。
+  review: checked
+- id: zg-16-014
+  gloss_en: "A wide, faraway emptiness with no one around: a long journey."
+  gloss_zh: 梦见空旷荒远、四下无人：将要远行。
+  note: “空远无人”所指不明，或指空旷荒远、无人之地。
+  review: checked
+- id: zg-17-001
+  gloss_en: "Classics and scriptures of every kind: great wealth and honour."
+  gloss_zh: 梦见各种经书：大富大贵。
+  review: checked
+- id: zg-17-002
+  gloss_en: "Paper in five colours: a big gain in money."
+  gloss_zh: 梦见五色纸：大大增加钱财。
+  review: checked
+- id: zg-17-003
+  gloss_en: "Swallowing paper of five colours: progress in your studies and letters."
+  gloss_zh: 梦见吞下五色纸：学问长进。
+  review: checked
+- id: zg-17-004
+  gloss_en: "Books lying on a small table: a promotion is coming."
+  gloss_zh: 梦见几案上有书：禄位将至。
+  review: checked
+- id: zg-17-005
+  gloss_en: "Poems, essays, books and writing characters: a very good sign."
+  gloss_zh: 梦见诗文书籍、写字：大吉。
+  review: checked
+- id: zg-17-006
+  gloss_en: "Someone teaching you from books: great wealth and honour."
+  gloss_zh: 梦见有人教书：大富大贵。
+  motifs_add:
+    - school
+  review: checked
+- id: zg-17-007
+  gloss_en: "Seeing someone reading: cleverness and good sense."
+  gloss_zh: 梦见读书的人：主聪明。
+  review: checked
+- id: zg-17-008
+  gloss_en: "Watching someone read: a son who will do well will be born."
+  gloss_zh: 梦见看别人读书：将生贵子。
+  review: checked
+- id: zg-17-009
+  gloss_en: "Receiving an almanac: you will pass the highest civil-service examination."
+  gloss_zh: 梦见得到历书：将考中黄甲（进士）。
+  tone: good
+  motifs_add:
+    - writing
+  motifs_remove:
+    - sun
+  review: checked
+- id: zg-17-010
+  gloss_en: "Sealing up a letter: things will go smoothly for you."
+  gloss_zh: 梦见封书信：主通达。
+  review: checked
+- id: zg-17-011
+  gloss_en: "Toying with a writing brush and inkstone: news from afar."
+  gloss_zh: 梦见手里摆弄笔砚：将有远方来信。
+  review: checked
+- id: zg-17-012
+  gloss_en: "Someone giving you ink: your writing will improve."
+  gloss_zh: 梦见别人送墨：文章长进。
+  review: checked
+- id: zg-17-013
+  gloss_en: "Someone taking away your writing brush: your writing will fall off."
+  gloss_zh: 梦见别人拿走自己的笔：文章退步。
+  tone: bad
+  review: checked
+- id: zg-17-014
+  gloss_en: "Someone giving you a writing brush: your talents will grow."
+  gloss_zh: 梦见别人送笔：才学长进。
+  review: checked
+- id: zg-17-015
+  gloss_en: "A king's procession or troops: you will win an unusual name for yourself."
+  gloss_zh: 梦见君王的队伍：将有非同寻常的名声。
+  note: “有异名”义不甚明，或指声名出众，或指改换名号。
+  review: checked
+- id: zg-17-016
+  gloss_en: "Being granted a general amnesty: misfortune for your house and home."
+  gloss_zh: 梦见得到大赦：家宅有凶。
+  review: checked
+- id: zg-17-017
+  gloss_en: "Going to someone to have your fortune told by the Book of Changes: illness."
+  gloss_zh: 梦见找人占卜算卦：主生病。
+  review: checked
+- id: zg-17-018
+  gloss_en: "Being given paper money by someone: a very good sign."
+  gloss_zh: 梦见别人给你纸钱：大吉。
+  motifs_add:
+    - gift
+  motifs_remove:
+    - writing
+  note: “纸钱”多指祭祀焚化的冥钱，也可能指纸币。
+  review: checked
+- id: zg-17-019
+  gloss_en: "An official's seat being moved: a transfer to a new post."
+  gloss_zh: 梦见官座移动：将升迁调任。
+  motifs_add:
+    - work
+  review: checked
+- id: zg-17-020
+  gloss_en: "Being given an office and taking up your post: money and goods are coming."
+  gloss_zh: 梦见受职上任：财物将来。
+  motifs_add:
+    - work
+  review: checked
+- id: zg-17-021
+  gloss_en: "Wearing a seal of office and holding a ducal title: a very good sign."
+  gloss_zh: 梦见佩戴官印、身为公爵：大吉。
+  motifs_add:
+    - authority
+  review: checked
+- id: zg-17-022
+  gloss_en: "Wearing a seal of office and holding an envoy's tally: a move to a new home."
+  gloss_zh: 梦见佩戴官印、手持符节：主搬家。
+  motifs_add:
+    - authority
+  review: checked
+- id: zg-17-023
+  gloss_en: "Wearing a seal of office: your good name will spread."
+  gloss_zh: 梦见佩戴印信：名誉远扬。
+  review: checked
+- id: zg-17-024
+  gloss_en: "A seal of office with its ribbon: a transfer to a new post, and a son who will do well will be born."
+  gloss_zh: 梦见印绶：将调迁官职，并生贵子。
+  note: “缓印”疑为“绶印”之误。读作“绶印：改迁，生贵子”，即梦见印绶，预示调任官职并生贵子；“改迁”也可能属梦象（印绶被更换）。
+  review: reviewed
+- id: zg-17-025
+  gloss_en: "Go stones: new members will be added to the family."
+  gloss_zh: 梦见棋子：主添丁进口。
+  review: checked
+- id: zg-17-026
+  gloss_en: "Playing ball: you will gain a hollow reputation."
+  gloss_zh: 梦见打球：将得虚名。
+  tone: mixed
+  review: checked
+- id: zg-17-027
+  gloss_en: "Soldiers and horses entering a city: blessings and rank are coming."
+  gloss_zh: 梦见兵马进城：福禄将至。
+  review: checked
+- id: zg-17-028
+  gloss_en: "Leading a band of people to crush bandits: you will get what you seek."
+  gloss_zh: 梦见率领众人打败贼寇：所求能得。
+  motifs_add:
+    - war
+  review: checked
+- id: zg-17-029
+  gloss_en: "Being in the ranks of an army in battle formation: a very good sign."
+  gloss_zh: 梦见身在军阵之中：大吉。
+  review: checked
+- id: zg-17-030
+  gloss_en: "Generals and soldiers following along with you: a happy event."
+  gloss_zh: 梦见将士跟随而行：主有喜事。
+  motifs_add:
+    - war
+  review: checked
+- id: zg-17-031
+  gloss_en: "A soldier just setting out on campaign: your affairs are not yet accomplished."
+  gloss_zh: 梦见出征的人刚刚出发：事情尚未成功。
+  tone: bad
+  review: checked
+- id: zg-17-032
+  gloss_en: "A soldier coming home from campaign: illness."
+  gloss_zh: 梦见出征的人回来：主生病。
+  review: checked
+- id: zg-17-033
+  gloss_en: "Seeing an army defeated: something bad will happen."
+  gloss_zh: 梦见军队战败：主有凶事。
+  review: checked
+- id: zg-17-034
+  gloss_en: "Shooting an arrow at someone yourself: you are sure to travel far."
+  gloss_zh: 梦见自己用箭射人：必定远行。
+  motifs_add:
+    - weapon
+  review: checked
+- id: zg-17-035
+  gloss_en: "Someone shooting an arrow at you: a traveller will arrive."
+  gloss_zh: 梦见别人用箭射自己：将有远行的人到来。
+  motifs_add:
+    - weapon
+  review: checked
+- id: zg-17-036
+  gloss_en: "Holding a bow and arrows: a very good sign."
+  gloss_zh: 梦见手持弓箭：大吉。
+  review: checked
+- id: zg-17-037
+  gloss_en: "Drawing a bow and the string snapping: misfortune and trouble."
+  gloss_zh: 梦见拉弓弦断：主凶恶之事。
+  review: checked
+- id: zg-17-038
+  gloss_en: "Someone giving you a bow or crossbow: you will gain people's help."
+  gloss_zh: 梦见别人送弓弩：将得人相助。
+  review: checked
+- id: zg-17-039
+  gloss_en: "A crossbow string that is hard to fit: brothers will be scattered."
+  gloss_zh: 梦见弩弦难以上好：兄弟离散。
+  tone: bad
+  review: checked
+- id: zg-17-040
+  gloss_en: "Fighting with bows and crossbows: disputes and arguments."
+  gloss_zh: 梦见用弓弩相斗：主有争论。
+  review: checked
+- id: zg-17-041
+  gloss_en: "Halberds and battle-axes gleaming: a promotion is coming."
+  gloss_zh: 梦见戈钺发光：禄位将至。
+  review: checked
+- id: zg-17-042
+  gloss_en: "Wearing armour and carrying a sword: you will gain high office."
+  gloss_zh: 梦见披甲持剑：将得高官。
+  review: checked
+- id: zg-18-001
+  gloss_en: "Weeping together with others: there will be a celebration."
+  gloss_zh: 梦见与人一起哭泣：将有喜庆之事。
+  motifs_remove:
+    - gift
+  review: checked
+- id: zg-18-002
+  gloss_en: "Crying out loud: joy is coming."
+  gloss_zh: 梦见放声大哭：欢乐将至。
+  review: checked
+- id: zg-18-003
+  gloss_en: "Wearing mourning clothes: a promotion is coming."
+  gloss_zh: 梦见身穿孝服：官禄将至。
+  review: checked
+- id: zg-18-004
+  gloss_en: "Someone from far away arriving and weeping in grief: a bad sign."
+  gloss_zh: 梦见远方的人来了悲伤哭泣：凶。
+  review: checked
+- id: zg-18-005
+  gloss_en: "Weeping on the bed: a very bad sign."
+  gloss_zh: 梦见在床上哭泣：大凶。
+  review: checked
+- id: zg-18-006
+  gloss_en: "Seeing singing and dancing: quarrels and gossip are coming."
+  gloss_zh: 梦见唱歌跳舞的人：口舌是非将至。
+  review: checked
+- id: zg-18-007
+  gloss_en: "Joy and gladness at home: everything will go well."
+  gloss_zh: 梦见家中欢喜：百事皆吉。
+  review: checked
+  motifs_add:
+    - house
+    - peace
+- id: zg-18-008
+  gloss_en: "Holding a pipa lute to your chest: you will get help from others."
+  gloss_zh: 梦见怀抱琵琶：将得人相助。
+  review: checked
+- id: zg-18-009
+  gloss_en: "Someone giving you a flute: you will gain a good name."
+  gloss_zh: 梦见别人送你笛子：将有名声。
+  tone: good
+  review: checked
+- id: zg-18-010
+  gloss_en: "Playing the clappers with someone: quarrels and gossip."
+  gloss_zh: 梦见与人一起打拍板：有口舌是非。
+  note: “与人拍板”也可解作把拍板送给别人。
+  review: checked
+  motifs_remove:
+    - gift
+- id: zg-18-011
+  gloss_en: "Singing and music in the main hall: a death in the family."
+  gloss_zh: 梦见厅堂上奏乐唱歌：主有丧事。
+  review: checked
+- id: zg-18-012
+  gloss_en: "Playing the sheng mouth organ: changes are coming."
+  gloss_zh: 梦见吹笙：主有变更。
+  review: checked
+- id: zg-18-013
+  gloss_en: "Playing the flute and beating drums: good fortune and celebrations."
+  gloss_zh: 梦见吹笛打鼓：有吉庆之事。
+  review: checked
+- id: zg-18-014
+  gloss_en: "Others making music: in a lawsuit you will be found in the right."
+  gloss_zh: 梦见别人奏乐：打官司能占理。
+  tone: mixed
+  review: checked
+- id: zg-18-015
+  gloss_en: "Crying with your teeth bared: disputes and lawsuits."
+  gloss_zh: 梦见露着牙齿哭：主有争执官司。
+  review: checked
+- id: zg-18-016
+  gloss_en: "Lying sick and being helped up by someone: a rise in rank."
+  gloss_zh: 梦见卧病时被人搀扶：将加官。
+  review: checked
+- id: zg-18-017
+  gloss_en: "Being gravely ill: something bad will happen."
+  gloss_zh: 梦见病得很重：主有凶事。
+  review: checked
+- id: zg-18-018
+  gloss_en: "Falling ill yourself: a happy event."
+  gloss_zh: 梦见自己生病：主有喜事。
+  review: checked
+- id: zg-18-019
+  gloss_en: "A sick person singing: a very bad sign."
+  gloss_zh: 梦见病人唱歌：大凶。
+  review: checked
+- id: zg-18-020
+  gloss_en: "A sick person crying or laughing: the illness will go away."
+  gloss_zh: 梦见病人哭或笑：疾病消除。
+  review: checked
+- id: zg-18-021
+  gloss_en: "A sick person getting up: they are sure to die."
+  gloss_zh: 梦见病人起身：必定会死。
+  review: checked
+- id: zg-18-022
+  gloss_en: "A sick person being loaded onto a cart: they are sure to die."
+  gloss_zh: 梦见病人被装上车：必定死亡。
+  review: checked
+- id: zg-18-023
+  gloss_en: "A dead person weeping: quarrels and gossip."
+  gloss_zh: 梦见死人哭泣：有口舌是非。
+  review: checked
+- id: zg-18-024
+  gloss_en: "A dead person standing up: a very bad sign."
+  gloss_zh: 梦见死人站着：大凶。
+  review: checked
+- id: zg-18-025
+  gloss_en: "Holding a dead person in your arms and weeping: you will come into money."
+  gloss_zh: 梦见抱着死人哭：主得钱财。
+  note: “死人哭怀”语序费解，或指抱着死人哭，或指死人在怀中哭。
+  review: checked
+- id: zg-18-026
+  gloss_en: "A dead person coming back to life: news is on its way."
+  gloss_zh: 梦见死人复活：将有音信。
+  review: checked
+- id: zg-18-027
+  gloss_en: "Seeing someone die, or dying yourself: a good sign."
+  gloss_zh: 梦见别人死或自己死：吉。
+  review: checked
+- id: zg-18-028
+  gloss_en: "Your child dying: an added joy is coming."
+  gloss_zh: 梦见孩子死了：将添喜事。
+  motifs_add:
+    - baby
+  review: checked
+- id: zg-18-029
+  gloss_en: "Seeing elders of the family who have passed away: a very good sign."
+  gloss_zh: 梦见已故的尊长：大吉。
+  review: checked
+- id: zg-18-030
+  gloss_en: "Paying a condolence visit to someone: a son will be born."
+  gloss_zh: 梦见去吊唁别人：将生儿子。
+  review: checked
+- id: zg-19-001
+  gloss_en: "Buddhas and bodhisattvas: very lucky."
+  gloss_zh: 梦见诸佛菩萨：大吉大利。
+  review: checked
+- id: zg-19-002
+  gloss_en: "A Buddhist master taking the preaching seat: illness."
+  gloss_zh: 梦见法师登上法座：主生病。
+  motifs_remove:
+    - climbing
+  review: checked
+- id: zg-19-003
+  gloss_en: "Lord Lao or a Daoist immortal: all signs of good fortune."
+  gloss_zh: 梦见太上老君或真人：都主吉。
+  note: “真入”疑为“真人”之误。
+  review: checked
+- id: zg-19-004
+  gloss_en: "Painting gods or buddhas: you will win people's respect."
+  gloss_zh: 梦见画神佛像：将受人钦敬。
+  review: checked
+- id: zg-19-005
+  gloss_en: "Entering a temple and the god's image moving: a very good sign."
+  gloss_zh: 梦见进神庙时神像动了：大吉。
+  review: checked
+- id: zg-19-006
+  gloss_en: "Making temple banners and canopies: very lucky."
+  gloss_zh: 梦见制作幡幢宝盖：大吉大利。
+  motifs_add:
+    - temple
+  review: checked
+- id: zg-19-007
+  gloss_en: "A monk teaching people to chant scripture: a good sign."
+  gloss_zh: 梦见僧师教人念经：吉。
+  motifs_add:
+    - praying
+  review: checked
+- id: zg-19-008
+  gloss_en: "A Daoist priest or priestess speaking: a good sign."
+  gloss_zh: 梦见道士、女道士说话：吉。
+  review: checked
+- id: zg-19-009
+  gloss_en: "Monks and nuns reading scripture: low spirits and gloom."
+  gloss_zh: 梦见和尚尼姑看经：主心中烦闷。
+  tone: bad
+  review: checked
+- id: zg-19-010
+  gloss_en: "Being beaten by gods or ghosts: very inauspicious."
+  gloss_zh: 梦见被神鬼殴打：大不吉祥。
+  review: checked
+- id: zg-19-011
+  gloss_en: "Gods and buddhas in the main hall: very lucky."
+  gloss_zh: 梦见厅堂上有神佛：大吉大利。
+  review: checked
+- id: zg-19-012
+  gloss_en: "Gods or buddhas that have no proper shape: a very bad sign."
+  gloss_zh: 梦见神佛不成形状：大凶。
+  review: checked
+- id: zg-19-013
+  gloss_en: "Burning incense and bowing in worship: all very good signs."
+  gloss_zh: 梦见烧香礼拜：都是大吉。
+  review: checked
+- id: zg-19-014
+  gloss_en: "Welcoming the gods at a village festival: money from outside."
+  gloss_zh: 梦见迎神赛社：将有意外之财。
+  motifs_add:
+    - praying
+  review: checked
+- id: zg-19-015
+  gloss_en: "Immortals and sages coming to your home: blessings and rank are coming."
+  gloss_zh: 梦见神仙圣人来到家中：福禄将至。
+  motifs_add:
+    - house
+  review: checked
+- id: zg-19-016
+  gloss_en: "Fighting with a ghost: a longer life."
+  gloss_zh: 梦见与鬼打斗：主延年益寿。
+  review: checked
+- id: zg-19-017
+  gloss_en: "Making offerings to the gods: very lucky."
+  gloss_zh: 梦见祭祀神灵：大吉大利。
+  review: checked
+- id: zg-19-018
+  gloss_en: "Taking religious vows yourself: your children will be dutiful to you."
+  gloss_zh: 梦见自己受戒修行：子女孝顺。
+  tone: good
+  motifs_add:
+    - praying
+  review: checked
+- id: zg-19-019
+  gloss_en: "Lying with a goddess: you will have a son who will do well."
+  gloss_zh: 梦见与神女交合：将得贵子。
+  review: checked
+- id: zg-19-020
+  gloss_en: "Having sex with a Buddhist nun: loss of money."
+  gloss_zh: 梦见与尼姑交合：主失去钱财。
+  tone: bad
+  review: checked
+- id: zg-19-021
+  gloss_en: "Looking at gods or buddhas: your wife will have a child."
+  gloss_zh: 梦见看神佛：妻子将有孩子。
+  tone: good
+  review: checked
+- id: zg-19-022
+  gloss_en: "A buddha talking with you: blessings and help."
+  gloss_zh: 梦见佛与人说话：有福佑相助。
+  review: checked
+- id: zg-20-001
+  gloss_en: "Being killed by someone: a very good sign."
+  gloss_zh: 梦见被人杀害：大吉。
+  review: checked
+- id: zg-20-002
+  gloss_en: "Killing someone: great wealth and honour."
+  gloss_zh: 梦见杀死别人：大富大贵。
+  review: checked
+- id: zg-20-004
+  gloss_en: "Killing someone and getting their blood on your clothes: you will come into money."
+  gloss_zh: 梦见杀人后血污了衣服：主得钱财。
+  motifs_add:
+    - clothes
+  review: checked
+- id: zg-20-005
+  gloss_en: "Being stabbed with a knife and fire coming out: quick gains."
+  gloss_zh: 梦见被刀刺后冒出火来：将得快利。
+  note: “火出”费解，或为“血出”之误。
+  review: checked
+- id: zg-20-006
+  gloss_en: "Fighting each other with knives and drawing blood: a good sign."
+  gloss_zh: 梦见持刀互相砍杀并见血：吉。
+  motifs_add:
+    - blood
+  review: checked
+- id: zg-20-007
+  gloss_en: "Being cut by a knife and bleeding: food and drink, a feast."
+  gloss_zh: 梦见被刀伤出血：将有酒食。
+  review: checked
+- id: zg-20-008
+  gloss_en: "Hacking or stabbing and drawing blood: a very good sign."
+  gloss_zh: 梦见砍刺见血：大吉。
+  review: checked
+- id: zg-20-009
+  gloss_en: "Your body being burned until blood flows: a very good sign."
+  gloss_zh: 梦见身体被烧灼、流出血来：大吉。
+  motifs_add:
+    - fire
+  note: “炙身”或通“灸身”，指艾灸。
+  review: checked
+- id: zg-20-011
+  gloss_en: "Hacking at someone with a knife: you yourself will lose money."
+  gloss_zh: 梦见持刀砍人：自己会失去钱财。
+  tone: bad
+  review: checked
+- id: zg-20-012
+  gloss_en: "Someone hacking at your head: good fortune, perhaps twice over."
+  gloss_zh: 梦见被人砍头：吉，或主双重吉利。
+  note: “中二吉”费解，或为“主大吉”之误，或指两重吉利。
+  review: checked
+- id: zg-20-013
+  gloss_en: "Being beaten by someone: you will gain strength and support."
+  gloss_zh: 梦见被人打：将得助力。
+  review: checked
+- id: zg-20-014
+  gloss_en: "Being kicked by someone: you will seek money."
+  gloss_zh: 梦见被人用脚踢：主求财。
+  note: “主求财”语意不全，或指求财可得。
+  review: checked
+- id: zg-20-015
+  gloss_en: "Beating your wife: you will lose strength and support."
+  gloss_zh: 梦见打妻妾：将失去助力。
+  review: checked
+- id: zg-20-016
+  gloss_en: "People in your household fighting: the family will scatter."
+  gloss_zh: 梦见家里人打斗：家人将分散。
+  motifs_add:
+    - family
+  review: checked
+- id: zg-20-017
+  gloss_en: "Walking about with your head cut off: great joy."
+  gloss_zh: 梦见断了头还在走：主大喜。
+  review: checked
+- id: zg-20-018
+  gloss_en: "Women fighting each other: illness is coming."
+  gloss_zh: 梦见女人互相打架：疾病将至。
+  review: checked
+- id: zg-20-019
+  gloss_en: "Brothers fighting each other: very lucky."
+  gloss_zh: 梦见兄弟打架：大吉大利。
+  review: checked
+- id: zg-20-020
+  gloss_en: "Being beaten by your wife: something bad will happen."
+  gloss_zh: 梦见被妻妾打：主有凶事。
+  review: checked
+- id: zg-20-021
+  gloss_en: "Seeing someone being killed: a very good sign."
+  gloss_zh: 梦见看到杀人：大吉。
+  review: checked
+- id: zg-20-022
+  gloss_en: "Being pricked and stabbed by someone: great luck and prosperity."
+  gloss_zh: 梦见被人用尖物刺：大吉大昌。
+  note: “签刺”义不甚明，或指被竹签等尖物刺，或指被刺字。
+  review: checked
+- id: zg-20-023
+  gloss_en: "Your hand being wrenched and broken: your child will fall ill."
+  gloss_zh: 梦见手扭伤折断：孩子将生病。
+  motifs_add:
+    - blood
+  note: “措”疑为“挫”之误。
+  review: checked
+- id: zg-20-024
+  gloss_en: "Kowtowing to someone: everything will go well."
+  gloss_zh: 梦见向人磕头：百事皆吉。
+  review: checked
+- id: zg-20-025
+  gloss_en: "Trading insults with someone: a good sign."
+  gloss_zh: 梦见与人对骂：吉。
+  motifs_remove:
+    - gift
+  review: checked
+- id: zg-20-026
+  gloss_en: "Being cursed at and pretending to be mad: great honour is coming."
+  gloss_zh: 梦见被骂后装疯：大贵将至。
+  review: checked
+- id: zg-20-027
+  gloss_en: "Being humiliated by someone: you will come into money."
+  gloss_zh: 梦见被人欺凌侮辱：主得钱财。
+  review: checked
+- id: zg-20-028
+  gloss_en: "Killing pigs: very lucky."
+  gloss_zh: 梦见杀猪：大吉大利。
+  note: “豖”当为“豕”之误，豕即猪。
+  review: checked
+- id: zg-20-029
+  gloss_en: "Killing or beating a sheep: illness and misfortune."
+  gloss_zh: 梦见杀羊打羊：主生病、有凶。
+  review: checked
+- id: zg-20-030
+  gloss_en: "Killing a tiger or leopard: you will receive an important seal of office."
+  gloss_zh: 梦见杀虎豹：将得重要官印。
+  review: checked
+- id: zg-20-031
+  gloss_en: "Killing an ox or a deer: great wealth and honour."
+  gloss_zh: 梦见杀牛鹿：大富大贵。
+  review: checked
+- id: zg-20-032
+  gloss_en: "Slaughtering an ox and eating its meat: your wealth will grow."
+  gloss_zh: 梦见杀牛吃肉：主生财。
+  review: checked
+- id: zg-20-033
+  gloss_en: "Killing donkeys, mules or horses: food and drink, a feast."
+  gloss_zh: 梦见杀驴、骡、马：将有酒食。
+  review: checked
+- id: zg-20-034
+  gloss_en: "Killing a turtle: a death in the family."
+  gloss_zh: 梦见杀龟：主有丧事。
+  review: checked
+- id: zg-20-035
+  gloss_en: "Killing birds or sparrows: disaster for your wife."
+  gloss_zh: 梦见杀鸟雀：妻妾将有灾难。
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-20-036
+  gloss_en: "Killing chickens, geese or ducks: a very good sign."
+  gloss_zh: 梦见杀鸡鹅鸭：大吉。
+  review: checked
+- id: zg-21-001
+  gloss_en: "A prison collapsing: an amnesty, a good sign."
+  gloss_zh: 梦见牢狱崩塌：将有赦免，吉。
+  review: checked
+- id: zg-21-002
+  gloss_en: "Sitting in prison: a pardon is sure to come."
+  gloss_zh: 梦见坐牢：必有恩赦。
+  review: checked
+- id: zg-21-003
+  gloss_en: "Being put in prison and suffering hardship: honour and high standing."
+  gloss_zh: 梦见入狱受苦：主荣华显贵。
+  note: “爱灾”费解，“爱”疑为“受”之误。
+  review: checked
+- id: zg-21-004
+  gloss_en: "Dying in prison: your legal troubles will dissolve."
+  gloss_zh: 梦见死在狱中：官司消散。
+  tone: good
+  review: checked
+- id: zg-21-005
+  gloss_en: "Having someone sent to prison: you will come into money, a good sign."
+  gloss_zh: 梦见让人进监狱：将得钱财，吉利。
+  review: checked
+- id: zg-21-006
+  gloss_en: "Going into prison yourself: great honour and standing lie ahead."
+  gloss_zh: 梦见自己进了牢狱：将有大贵。
+  review: checked
+- id: zg-21-007
+  gloss_en: "Robbers walking into prison of their own accord: a very bad sign."
+  gloss_zh: 梦见盗贼自己走进监狱：大凶。
+  motifs_add:
+    - prison
+  review: checked
+- id: zg-21-008
+  gloss_en: "A prison that is filthy and foul-smelling: everything will go well."
+  gloss_zh: 梦见牢狱又臭又脏：百事吉利。
+  review: checked
+- id: zg-21-009
+  gloss_en: "A convict escaping: illness will leave you."
+  gloss_zh: 梦见罪人逃脱：疾病将会消除。
+  review: checked
+- id: zg-21-010
+  gloss_en: "Chasing a thief and catching sight of him as you go: a very good sign."
+  gloss_zh: 梦见追赶盗贼，一路看见他：大吉。
+  motifs_remove:
+    - chased
+  note: 「行見」义不甚明，或指追赶途中看见盗贼。
+  review: checked
+- id: zg-21-011
+  gloss_en: "A cangue and shackles being fastened on you: illness is coming."
+  gloss_zh: 梦见枷锁加身：疾病将至。
+  note: 「銷」当为「鎖」之误。
+  review: checked
+- id: zg-21-012
+  gloss_en: "A cangue and chains breaking apart: quarrels and gossip will die away."
+  gloss_zh: 梦见枷锁折断损坏：口舌是非消散。
+  review: checked
+- id: zg-21-013
+  gloss_en: "A cangue and chains being brought into your house: a very bad sign."
+  gloss_zh: 梦见枷锁进了家宅：大凶。
+  review: checked
+- id: zg-21-014
+  gloss_en: "Being bound with rope: very lucky."
+  gloss_zh: 梦见绳索捆住身体：大吉大利。
+  motifs_add:
+    - trapped
+  review: checked
+- id: zg-21-015
+  gloss_en: "Being caught in a net: legal trouble."
+  gloss_zh: 梦见身陷罗网：主有官司。
+  review: checked
+- id: zg-21-016
+  gloss_en: "Having a net thrown over you: food and drink, a feast."
+  gloss_zh: 梦见被罗网罩住：将有酒食。
+  review: checked
+- id: zg-21-017
+  gloss_en: "Being sentenced and punished: a promotion is on its way."
+  gloss_zh: 梦见被人判罪处罚：官禄地位将到。
+  review: checked
+- id: zg-21-018
+  gloss_en: "Being treated with contempt: a very good sign."
+  gloss_zh: 梦见被人作践轻贱：大吉。
+  review: checked
+- id: zg-21-019
+  gloss_en: "Being tied up by someone: illness is coming."
+  gloss_zh: 梦见被人绑住：疾病将至。
+  review: checked
+- id: zg-21-020
+  gloss_en: "Being beaten by an official: mourning."
+  gloss_zh: 梦见被官员责打：主有丧事戴孝。
+  motifs_add:
+    - authority
+  review: checked
+- id: zg-21-022
+  gloss_en: "Being terrified of a cangue and chains: separation and scattering."
+  gloss_zh: 梦见枷锁而害怕：主离散。
+  review: checked
+  motifs_add:
+    - fear
+- id: zg-21-023
+  gloss_en: "Going to court over a lawsuit: very lucky."
+  gloss_zh: 梦见到官府打官司：大吉。
+  review: checked
+- id: zg-21-024
+  gloss_en: "Hauling someone before the magistrate: very lucky."
+  gloss_zh: 梦见拉人去见官：大吉。
+  review: checked
+- id: zg-21-025
+  gloss_en: "A clerk leading you into a government office: very lucky."
+  gloss_zh: 梦见小吏领自己进入官署：大吉。
+  review: checked
+- id: zg-21-026
+  gloss_en: "Being taken into custody by a clerk: an urgent matter will arise."
+  gloss_zh: 梦见被官吏拘录：将有急事。
+  note: 「錄」或指登记在册，或指拘押。
+  review: checked
+  motifs_add:
+    - prison
+- id: zg-21-027
+  gloss_en: "A person of standing galloping by on horseback: a legal matter will be cleared up."
+  gloss_zh: 梦见贵人骑马奔驰：官司将会明了。
+  tone: good
+  review: checked
+- id: zg-21-028
+  gloss_en: "Being interrogated under torture and beaten with a rod: very lucky."
+  gloss_zh: 梦见被拷问、受杖刑：大吉。
+  motifs_add:
+    - fight
+  review: checked
+- id: zg-22-001
+  gloss_en: "Weeds growing in the fields: you will come into money."
+  gloss_zh: 梦见田里长草：将得钱财。
+  review: checked
+- id: zg-22-002
+  gloss_en: "Farming wide, spacious fields: a rise in rank."
+  gloss_zh: 梦见耕种的田地广大：将有官禄地位。
+  review: checked
+- id: zg-22-003
+  gloss_en: "Planting crops in the field yourself: a journey."
+  gloss_zh: 梦见自己种田种禾：将要出行。
+  review: checked
+- id: zg-22-004
+  gloss_en: "Seeing someone working the fields: a promotion is coming."
+  gloss_zh: 梦见别人种田：官禄地位将到。
+  review: checked
+- id: zg-22-005
+  gloss_en: "Teaching someone to plough and sow: a long journey is coming."
+  gloss_zh: 梦见教人耕种：将有远行。
+  review: checked
+- id: zg-22-006
+  gloss_en: "Having others farm your land: very lucky."
+  gloss_zh: 梦见让人替自己种田地：大吉。
+  review: checked
+- id: zg-22-007
+  gloss_en: "Buying someone's fields and house: advancement in office."
+  gloss_zh: 梦见买下别人的田地房屋：主升职。
+  review: checked
+- id: zg-22-008
+  gloss_en: "Standing among growing grain: very lucky."
+  gloss_zh: 梦见身在禾苗之中：大吉大利。
+  review: checked
+- id: zg-22-009
+  gloss_en: "Ruined, neglected fields: very lucky."
+  gloss_zh: 梦见田地破败荒废：大吉。
+  review: checked
+- id: zg-22-010
+  gloss_en: "Reaping the grain in the fields: peace at home."
+  gloss_zh: 梦见收割田里的庄稼：家中安宁。
+  review: checked
+- id: zg-22-011
+  gloss_en: "Grain growing on the roof of a house: good for rank and office."
+  gloss_zh: 梦见屋顶上长出禾苗：官位吉利。
+  review: checked
+- id: zg-22-012
+  gloss_en: "Crops growing ripe and abundant: long-lasting wealth and honour."
+  gloss_zh: 梦见禾苗丰收成熟：富贵长久。
+  review: checked
+- id: zg-22-013
+  gloss_en: "Seeing wheat and rice: a great fortune is coming."
+  gloss_zh: 梦见麦子和稻谷：将得大财。
+  review: checked
+- id: zg-22-014
+  gloss_en: "Fine polished rice: money, a good sign."
+  gloss_zh: 梦见精白的粳米：有钱财，吉利。
+  review: checked
+- id: zg-22-015
+  gloss_en: "The five grains growing thick and lush: you will come into money."
+  gloss_zh: 梦见五谷茂盛：将得钱财。
+  review: checked
+- id: zg-22-016
+  gloss_en: "Ears of grain all heading out together: very lucky."
+  gloss_zh: 梦见谷穗整齐抽穗：大吉大利。
+  review: checked
+- id: zg-22-017
+  gloss_en: "Rice and grain: lucky if piled in heaps, a bad sign if scattered."
+  gloss_zh: 梦见米谷：堆积则吉，散落则凶。
+  tone: mixed
+  review: checked
+- id: zg-22-018
+  gloss_en: "Wheat and barley: your wife is keeping selfish designs of her own."
+  gloss_zh: 梦见大麦小麦：妻子怀有私心。
+  tone: bad
+  review: checked
+- id: zg-22-019
+  gloss_en: "Soybean shoots and leaves: misfortune for your children and grandchildren."
+  gloss_zh: 梦见大豆的苗叶：对子孙不利。
+  motifs_add:
+    - harvest
+  review: checked
+- id: zg-22-020
+  gloss_en: "Rice and wheat laid out side by side: very lucky."
+  gloss_zh: 梦见米和麦排在一起：大吉大利。
+  review: checked
+- id: zg-22-021
+  gloss_en: "Sitting or lying on rice and wheat: very lucky."
+  gloss_zh: 梦见坐在或躺在米麦上：大吉。
+  review: checked
+- id: zg-22-022
+  gloss_en: "Holding grain in your hand: good fortune and prosperity."
+  gloss_zh: 梦见手里握着谷子：主有福禄。
+  review: checked
+- id: zg-22-023
+  gloss_en: "Getting hold of grain: very lucky."
+  gloss_zh: 梦见得到禾谷：大吉。
+  review: checked
+- id: zg-22-024
+  gloss_en: "Getting grain and then suddenly losing it: you will achieve your ambitions."
+  gloss_zh: 梦见得到禾谷又忽然失去：将会得志。
+  review: checked
+- id: zg-22-025
+  gloss_en: "Millet: someone will surely bring you gifts."
+  gloss_zh: 梦见粟米：必有人献上礼物。
+  review: checked
+- id: zg-22-026
+  gloss_en: "Planting vegetables: a long life, very lucky."
+  gloss_zh: 梦见种菜：长寿，大吉。
+  review: checked
+- id: zg-22-027
+  gloss_en: "Buckwheat flatbreads: a change in a legal or official matter."
+  gloss_zh: 梦见荞麦面饼：官事有变迁。
+  note: 「喬」当作「蕎」。「官事遷」或指官司拖延转移，或指官职迁调，吉凶难定。
+  review: checked
+  tone: neutral
+- id: zg-22-028
+  gloss_en: "Flour mixed with bran: the household will have to live frugally."
+  gloss_zh: 梦见面粉和糠混在一起：家中将要节俭度日。
+  review: checked
+- id: zg-22-029
+  gloss_en: "Brewer's yeast (the characters are unclear): you will surely suffer an injustice."
+  gloss_zh: 梦见酒曲（原文不清）：必有冤屈之事。
+  review: draft
+- id: zg-22-030
+  gloss_en: "Seeds sprouting: one bad thing after another."
+  gloss_zh: 梦见萌芽：坏事接连不断。
+  review: checked
+- id: zg-22-031
+  gloss_en: "Hemp growing thickly around your body: illness is coming."
+  gloss_zh: 梦见麻丛长满身边：疾病将至。
+  motifs_add:
+    - harvest
+  review: checked
+- id: zg-22-032
+  gloss_en: "Hemp growing as thick as a forest: very lucky."
+  gloss_zh: 梦见麻长得像树林一样茂密：大吉大利。
+  motifs_remove:
+    - tree
+  motifs_add:
+    - harvest
+  review: checked
+- id: zg-23-001
+  gloss_en: "Walking on water: very lucky."
+  gloss_zh: 梦见在水上行走：大吉。
+  review: checked
+- id: zg-23-002
+  gloss_en: "Standing on the water: misfortune."
+  gloss_zh: 梦见站在水上：主有凶事。
+  review: checked
+- id: zg-23-003
+  gloss_en: "Water flowing broad and full: a new marriage."
+  gloss_zh: 梦见水流浩荡：将有新婚之喜。
+  tone: good
+  review: checked
+- id: zg-23-004
+  gloss_en: "Fire rising out of water: very lucky."
+  gloss_zh: 梦见水上冒出火来：大吉。
+  review: checked
+- id: zg-23-005
+  gloss_en: "Being in the water yourself: very lucky."
+  gloss_zh: 梦见自己在水中：大吉大利。
+  review: checked
+- id: zg-23-006
+  gloss_en: "Falling into water and not getting out: a bad sign."
+  gloss_zh: 梦见自己跌进水里出不来：凶。
+  review: checked
+- id: zg-23-007
+  gloss_en: "Drinking water without stopping: great wealth."
+  gloss_zh: 梦见不停地喝水：将得大财。
+  review: checked
+- id: zg-23-008
+  gloss_en: "Flowing water winding around your body: a lawsuit."
+  gloss_zh: 梦见流水绕身：将有牢狱官司。
+  review: checked
+- id: zg-23-009
+  gloss_en: "A great expanse of clear water: very lucky."
+  gloss_zh: 梦见大水清澈：大吉大利。
+  review: checked
+- id: zg-23-010
+  gloss_en: "Water inside a home: a son will die."
+  gloss_zh: 梦见家里有水：儿子将会死去。
+  motifs_add:
+    - house
+  review: checked
+- id: zg-23-011
+  gloss_en: "Rivers and seas swelling and overflowing: great luck and prosperity."
+  gloss_zh: 梦见江海涨水漫溢：大吉大昌。
+  review: checked
+- id: zg-23-012
+  gloss_en: "Sand and stones in a river: good for your writing and studies."
+  gloss_zh: 梦见河水中有沙石：有益于文章学业。
+  review: checked
+- id: zg-23-013
+  gloss_en: "Fire burning the sun and moon: someone will come to your aid."
+  gloss_zh: 梦见火烧日月：将有人相助。
+  review: checked
+- id: zg-23-014
+  gloss_en: "Fire burning on a river: long life, a good sign."
+  gloss_zh: 梦见火烧河水：长寿吉利。
+  review: checked
+- id: zg-23-015
+  gloss_en: "Fire sweeping across hills and fields: you will rise to great eminence."
+  gloss_zh: 梦见火烧山野：将大为显达。
+  tone: good
+  review: checked
+- id: zg-23-016
+  gloss_en: "Your own house on fire: a flourishing, prosperous family."
+  gloss_zh: 梦见火烧自家房屋：主家道兴旺。
+  review: checked
+- id: zg-23-017
+  gloss_en: "Flames blazing high: you will make a fortune."
+  gloss_zh: 梦见火焰熊熊：主发财。
+  review: checked
+- id: zg-23-018
+  gloss_en: "Fire coming up out of the ground: illness is coming."
+  gloss_zh: 梦见火从地里冒出：疾病将至。
+  review: checked
+- id: zg-23-019
+  gloss_en: "Riding along holding a torch: a promotion is coming."
+  gloss_zh: 梦见手持火把乘车马而行：官位将到。
+  review: checked
+- id: zg-23-020
+  gloss_en: "A great fire burning up into the sky: peace in the land."
+  gloss_zh: 梦见大火烧天：国家安定。
+  review: checked
+- id: zg-23-021
+  gloss_en: "Being in the middle of a fire: an influential patron will support you."
+  gloss_zh: 梦见自己身处火中：有贵人扶助。
+  review: checked
+- id: zg-23-022
+  gloss_en: "Black smoke from a fire: illness."
+  gloss_zh: 梦见火冒黑烟：主有疾病。
+  review: checked
+- id: zg-23-023
+  gloss_en: "Walking a road holding a torch: everything will go through smoothly."
+  gloss_zh: 梦见拿着火把走路：万事亨通。
+  review: checked
+- id: zg-23-024
+  gloss_en: "Setting fire to a well with a torch: illness."
+  gloss_zh: 梦见拿火烧井：主有疾病。
+  review: checked
+- id: zg-23-025
+  gloss_en: "Firelight inside your house: very lucky."
+  gloss_zh: 梦见宅中有火光：大吉大利。
+  review: checked
+- id: zg-23-026
+  gloss_en: "Fire breaking out in the kitchen: an urgent matter."
+  gloss_zh: 梦见厨房里起火：将有急事。
+  review: checked
+- id: zg-23-027
+  gloss_en: "Lighting a fire while waiting to be chosen for office: you will become a magistrate."
+  gloss_zh: 梦见候选官职时点燃火：将做明府（地方长官）。
+  tone: good
+  note: 「聽選」指候补待选官职；「明府」为县令、太守的尊称。
+  review: checked
+- id: zg-23-028
+  gloss_en: "Burning a person, with a foul stench: very lucky."
+  gloss_zh: 梦见烧人，气味臭秽：大吉。
+  review: checked
+- id: zg-23-029
+  gloss_en: "Seeing candles: you will make a big fortune."
+  gloss_zh: 梦见蜡烛：主大发财。
+  review: checked
+- id: zg-23-030
+  gloss_en: "Lamps and candles shining bright: very lucky."
+  gloss_zh: 梦见灯烛明亮：大吉。
+  review: checked
+- id: zg-23-031
+  gloss_en: "Many people gathered round a stove: harmony, a good sign."
+  gloss_zh: 梦见众人围炉而坐：和睦吉利。
+  motifs_add:
+    - fire
+  note: 「闈」当为「圍」之误。
+  review: checked
+- id: zg-23-032
+  gloss_en: "Wicked people leading you along: illness is coming."
+  gloss_zh: 梦见恶人来引领自己：疾病将至。
+  review: checked
+- id: zg-23-033
+  gloss_en: "Chasing a thief into the market: a bad sign if you do not come out again."
+  gloss_zh: 梦见追赶盗贼进入集市：出不来则凶。
+  motifs_remove:
+    - chased
+  note: 「不出」主语不明，或指盗贼未被赶出。
+  review: checked
+- id: zg-23-034
+  gloss_en: "Robbers breaking into your house: the family will be ruined."
+  gloss_zh: 梦见强盗闯入家宅：主家破。
+  review: checked
+- id: zg-23-035
+  gloss_en: "Travelling along with thieves: very lucky."
+  gloss_zh: 梦见与盗贼同行：大吉大利。
+  review: checked
+- id: zg-23-036
+  gloss_en: "Becoming a thief yourself: you will get what you seek."
+  gloss_zh: 梦见自己做贼：所求能得。
+  review: checked
+- id: zg-24-001
+  gloss_en: "Being soiled with urine and excrement: you will come into money."
+  gloss_zh: 梦见屎尿弄脏身体：将得钱财。
+  review: checked
+- id: zg-24-002
+  gloss_en: "Excrement all over the ground: wealth and honour."
+  gloss_zh: 梦见满地粪便：主富贵。
+  review: checked
+- id: zg-24-003
+  gloss_en: "Being in a latrine: you will gain office and rank."
+  gloss_zh: 梦见身处厕所中：将得官禄地位。
+  review: checked
+- id: zg-24-004
+  gloss_en: "Falling into a latrine: lucky if you get out, a bad sign if you don't."
+  gloss_zh: 梦见掉进厕所：出来则吉，出不来则凶。
+  tone: mixed
+  review: checked
+- id: zg-24-005
+  gloss_en: "Lying on the roof of a privy: you will come into money."
+  gloss_zh: 梦见躺在厕所屋顶上：将得钱财。
+  review: checked
+- id: zg-24-006
+  gloss_en: "A dried-out latrine: the family will be ruined."
+  gloss_zh: 梦见厕所里干涸：主家破。
+  review: checked
+- id: zg-24-007
+  gloss_en: "Putting up a privy: money and happy events."
+  gloss_zh: 梦见搭建厕所：有财有喜。
+  review: checked
+- id: zg-24-008
+  gloss_en: "Carrying dung home on a shoulder pole: very lucky."
+  gloss_zh: 梦见挑粪回家：大吉大利。
+  review: checked
+- id: zg-24-009
+  gloss_en: "Being in the mud: what you seek will not come about."
+  gloss_zh: 梦见身在泥中：所求不成。
+  review: checked
+- id: zg-24-010
+  gloss_en: "Losing control of your bowels or bladder: loss of money."
+  gloss_zh: 梦见大小便失禁：主破财。
+  tone: bad
+  motifs_remove:
+    - lost
+  review: checked
+- id: zg-24-011
+  gloss_en: "Clothes soiled with mud: danger in childbirth."
+  gloss_zh: 梦见泥污弄脏衣裳：生产有凶险。
+  review: checked
+- id: zg-24-012
+  gloss_en: "Shirts and clothes stained with mud: personal disgrace."
+  gloss_zh: 梦见泥巴弄脏衣衫：主自身受辱。
+  review: checked
+- id: zg-24-013
+  gloss_en: "A man and a woman bathing and then going to bed together: a bad sign."
+  gloss_zh: 梦见男女洗浴后上床：凶。
+  motifs_add:
+    - bed
+    - intimacy
+  review: checked
+- id: zg-24-014
+  gloss_en: "Bathing off dust and grime: illness will ease."
+  gloss_zh: 梦见沐浴洗去尘土：疾病将痊愈。
+  review: checked
+- id: zg-24-015
+  gloss_en: "Washing your hair and moving house: illness will be cleared away."
+  gloss_zh: 梦见洗头、搬家：疾病消除。
+  motifs_add:
+    - hair
+  note: 「遷居」或属占辞，即洗头主迁居、疾病除。
+  review: checked
+- id: zg-24-016
+  gloss_en: "Being insulted and cursed at: you will get drawn into a lawsuit."
+  gloss_zh: 梦见被人辱骂：将惹上官司。
+  review: checked
+- id: zg-25-001
+  gloss_en: "Riding a dragon into water: a high and honoured position."
+  gloss_zh: 梦见乘龙入水：将有显贵地位。
+  review: checked
+- id: zg-25-002
+  gloss_en: "A dragon sleeping in water: what you seek will be achieved."
+  gloss_zh: 梦见龙在水中睡眠：所求之事顺遂。
+  review: checked
+- id: zg-25-003
+  gloss_en: "A dragon standing at your gate: great luck and prosperity."
+  gloss_zh: 梦见龙挡在门口：大吉大昌。
+  review: checked
+- id: zg-25-004
+  gloss_en: "A dragon dying: loss of a high position."
+  gloss_zh: 梦见龙死去：将失去显贵地位。
+  tone: bad
+  review: checked
+- id: zg-25-005
+  gloss_en: "Riding a dragon up a mountain: what you seek will be achieved."
+  gloss_zh: 梦见乘龙上山：所求顺遂。
+  review: checked
+- id: zg-25-006
+  gloss_en: "A dragon going down a well: disgrace in office."
+  gloss_zh: 梦见龙进入井中：做官的将受辱。
+  tone: bad
+  review: checked
+- id: zg-25-007
+  gloss_en: "A dragon in flight: official rank and great honour."
+  gloss_zh: 梦见龙飞：将有官位，大贵。
+  review: checked
+- id: zg-25-008
+  gloss_en: "Riding a dragon into the marketplace: a high and honoured position."
+  gloss_zh: 梦见乘龙进入集市：主有显贵地位。
+  review: checked
+- id: zg-25-009
+  gloss_en: "A dragon or snake coming in at your gate: you will come into money."
+  gloss_zh: 梦见龙或蛇进门：将得钱财。
+  review: checked
+- id: zg-25-010
+  gloss_en: "A dragon or snake getting into the stove: an official post is coming."
+  gloss_zh: 梦见龙或蛇钻进灶里：将有官职到来。
+  review: checked
+- id: zg-25-011
+  gloss_en: "A snake turning into a dragon: an influential patron will help you."
+  gloss_zh: 梦见蛇化为龙：将得贵人相助。
+  review: checked
+- id: zg-25-012
+  gloss_en: "A woman dreaming of a dragon: she will give birth to a son who will do well."
+  gloss_zh: 妇人梦见龙：将生贵子。
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-25-013
+  gloss_en: "A dragon or snake killing someone: a very bad sign."
+  gloss_zh: 梦见龙蛇杀人：大凶。
+  review: checked
+- id: zg-25-014
+  gloss_en: "A snake biting someone: great wealth."
+  gloss_zh: 梦见蛇咬人：将得大财。
+  review: checked
+- id: zg-25-016
+  gloss_en: "A snake swimming in water: an honourable promotion."
+  gloss_zh: 梦见蛇在水中游：主荣升。
+  review: checked
+- id: zg-25-017
+  gloss_en: "A snake following someone away: your wife's heart has turned to another."
+  gloss_zh: 梦见蛇跟着人走：妻子有外心。
+  review: checked
+- id: zg-25-018
+  gloss_en: "A snake entering the anus: quarrels and gossip."
+  gloss_zh: 梦见蛇钻入肛门：主口舌是非。
+  note: 「谷道」旧指肛门，亦可解作山谷间的道路。
+  review: checked
+- id: zg-25-019
+  gloss_en: "A snake coiling around your body: a son who will do well will be born."
+  gloss_zh: 梦见蛇缠绕身体：将生贵子。
+  review: checked
+- id: zg-25-020
+  gloss_en: "Many snakes: a matter involving the underworld."
+  gloss_zh: 梦见很多蛇：主有阴司之事。
+  review: checked
+- id: zg-25-021
+  gloss_en: "A red or black snake: quarrels and gossip; a green one: good luck."
+  gloss_zh: 梦见蛇：红色或黑色主口舌，青色则吉。
+  tone: mixed
+  review: checked
+- id: zg-25-022
+  gloss_en: "A yellow or white snake: legal trouble."
+  gloss_zh: 梦见黄色或白色的蛇：主有官司。
+  review: checked
+- id: zg-25-023
+  gloss_en: "A phoenix: an influential patron will help you."
+  gloss_zh: 梦见凤凰：将有贵人相助。
+  review: checked
+- id: zg-25-024
+  gloss_en: "A phoenix alighting on your palm: your mother will fall ill."
+  gloss_zh: 梦见凤凰落在手掌上：母亲将生病。
+  motifs_add:
+    - mythical
+  review: checked
+- id: zg-25-025
+  gloss_en: "A peacock: very lucky."
+  gloss_zh: 梦见孔雀：大吉大利。
+  review: checked
+- id: zg-25-026
+  gloss_en: "A crane flying up to the sky: trouble for a young child in the family."
+  gloss_zh: 梦见鹤飞上天：家中小孩有灾。
+  review: checked
+- id: zg-25-027
+  gloss_en: "A crane calling: great prominence in rank and office."
+  gloss_zh: 梦见鹤鸣：官禄地位大为显赫。
+  review: checked
+- id: zg-25-028
+  gloss_en: "A crane coming into your arms: a son who will do well will be born."
+  gloss_zh: 梦见鹤飞入怀中：将生贵子。
+  review: checked
+- id: zg-25-029
+  gloss_en: "Cranes drawing a carriage: a military campaign — or, on another reading, being summoned to take up a post (the characters are unclear)."
+  gloss_zh: 梦见鹤拉车：主有征伐之事（一说是被征召接任官职，字义未详）。
+  note: “征代”义未详：或为“征伐”（出征），或为“徵代”（被征召接任官职），释义两说并存，吉凶标为中性。
+  review: reviewed
+- id: zg-25-030
+  gloss_en: "Setting a crane free: money, a good sign."
+  gloss_zh: 梦见放鹤：得财吉利。
+  review: checked
+- id: zg-25-031
+  gloss_en: "Peacocks flying and dancing: success in writing and letters."
+  gloss_zh: 梦见孔雀飞舞：主文章有成。
+  review: checked
+- id: zg-25-032
+  gloss_en: "A parrot: quarrels and gossip among women."
+  gloss_zh: 梦见鹦鹉：主妇人口舌是非。
+  motifs_remove:
+    - partner
+  note: 读作“鹦鹉：主妇人口舌”，与 zg-25-036“鸠鸣者妇人口舌”句式相同，鹦鹉学舌也正应口舌。另有两种读法：梦见鹦鹉与妇人；妇人梦见鹦鹉。
+  review: reviewed
+- id: zg-25-033
+  gloss_en: "A pair of mandarin ducks parting and flying off: misfortune for your wife."
+  gloss_zh: 梦见鸳鸯分散飞走：妻子有凶。
+  review: checked
+- id: zg-25-034
+  gloss_en: "A wild duck coming into the house: a very bad sign."
+  gloss_zh: 梦见野鸭飞进家宅：大凶。
+  review: checked
+- id: zg-25-035
+  gloss_en: "Riding a sparrowhawk: a promotion is coming."
+  gloss_zh: 梦见驾驭鹞鹰：官禄地位将到。
+  note: 「駕」或为「架」，指臂上架鹰。
+  review: checked
+- id: zg-25-036
+  gloss_en: "A turtledove cooing: quarrels and gossip among the women."
+  gloss_zh: 梦见斑鸠鸣叫：主妇人口舌。
+  review: checked
+- id: zg-25-037
+  gloss_en: "A swallow flying into your arms: your wife will bear a son who will do well."
+  gloss_zh: 梦见燕子飞入怀中：妻子将生贵子。
+  review: checked
+- id: zg-25-038
+  gloss_en: "Swallows arriving: a guest from far away is coming."
+  gloss_zh: 梦见燕子飞来：将有远方客人到来。
+  review: checked
+- id: zg-25-039
+  gloss_en: "Birds calling up in the air: your wife will die."
+  gloss_zh: 梦见空中鸟鸣：主妻子亡故。
+  review: checked
+- id: zg-25-040
+  gloss_en: "Flying birds coming into your arms: lucky in every case."
+  gloss_zh: 梦见飞鸟入怀：都主吉。
+  review: checked
+- id: zg-25-041
+  gloss_en: "Catching a bird in flight: news from afar is coming."
+  gloss_zh: 梦见捉住飞鸟：远方将有音信到来。
+  review: checked
+- id: zg-25-042
+  gloss_en: "Sparrows and rats fighting: legal trouble."
+  gloss_zh: 梦见麻雀与老鼠争斗：将有官司。
+  review: checked
+- id: zg-25-043
+  gloss_en: "Crows and sparrows chattering noisily together: food and drink."
+  gloss_zh: 梦见乌鸦麻雀一起聒噪：将有酒食。
+  review: checked
+- id: zg-25-044
+  gloss_en: "Geese and ducks swimming together: you will take a fine concubine."
+  gloss_zh: 梦见鹅鸭一同游水：将添好妾。
+  tone: good
+  motifs_add:
+    - water
+  review: checked
+- id: zg-25-045
+  gloss_en: "A bird heading toward an approaching snake: someone will recommend you."
+  gloss_zh: 梦见鸟朝着来蛇飞去：将有人引荐。
+  tone: good
+  note: 「鳥赴蛇來」语意不甚明，或指鸟去蛇来。
+  review: checked
+- id: zg-25-046
+  gloss_en: "Washing a chicken: you will gain office; a crowing cock: quarrels and gossip."
+  gloss_zh: 梦见洗鸡：主得官；梦见鸡鸣：主口舌是非。
+  tone: mixed
+  note: 疑当分读为「洗雞得官」「（雞）鳴口舌」。
+  review: checked
+- id: zg-25-047
+  gloss_en: "A hen sitting on her eggs: great joy."
+  gloss_zh: 梦见母鸡孵蛋：将有大喜。
+  motifs_remove:
+    - hug
+  review: checked
+- id: zg-25-048
+  gloss_en: "A chicken up in a tree: you will come into money."
+  gloss_zh: 梦见鸡在树上：将得钱财。
+  review: checked
+- id: zg-25-049
+  gloss_en: "A qilin: your name will resound across the land."
+  gloss_zh: 梦见麒麟：名震天下。
+  tone: good
+  review: checked
+- id: zg-25-050
+  gloss_en: "A white elephant or a river porpoise: a promotion is coming."
+  gloss_zh: 梦见白象或江猪（江豚）：官位将到。
+  motifs_remove:
+    - pig
+  review: checked
+- id: zg-25-051
+  gloss_en: "A lion roaring: your fame will spread far and wide."
+  gloss_zh: 梦见狮子吼叫：声名远扬。
+  tone: good
+  review: checked
+- id: zg-25-052
+  gloss_en: "A fierce tiger roaring loudly: you will gain office."
+  gloss_zh: 梦见猛虎大吼：将得官职。
+  review: checked
+- id: zg-25-053
+  gloss_en: "Riding a tiger: no harm will come to you."
+  gloss_zh: 梦见骑虎而行：没有坏事。
+  tone: good
+  review: checked
+- id: zg-25-054
+  gloss_en: "A tiger coming into the house: a weighty official post."
+  gloss_zh: 梦见老虎进入家中：将任要职。
+  review: checked
+- id: zg-25-055
+  gloss_en: "Tigers and wolves standing still: dealings with officials will go well."
+  gloss_zh: 梦见虎狼不动：见官吉利。
+  review: checked
+- id: zg-25-056
+  gloss_en: "Leopards, wolves and vicious dogs: thieves and robbers."
+  gloss_zh: 梦见豹、狼、恶狗：将有盗贼。
+  review: checked
+- id: zg-25-057
+  gloss_en: "A wolf gnawing your foot: you will not get what you want."
+  gloss_zh: 梦见狼咬脚：所求不得。
+  review: checked
+- id: zg-25-058
+  gloss_en: "A camel or a leopard: you will be entrusted with an important seal of office."
+  gloss_zh: 梦见骆驼、豹类：将得重要官印。
+  motifs_remove:
+    - horse
+  note: 「豸」或指獬豸，或泛指兽类，义未详。
+  review: checked
+- id: zg-25-059
+  gloss_en: "Bears: a son who will do well will be born to you."
+  gloss_zh: 梦见熊罴：自身将生贵子。
+  review: checked
+- id: zg-25-060
+  gloss_en: "A crowd of rabbits rising into the sky: a high and honoured position."
+  gloss_zh: 梦见一群兔子飞上天：将得显贵地位。
+  review: checked
+- id: zg-25-061
+  gloss_en: "River deer and deer in your home: office and salary."
+  gloss_zh: 梦见獐子和鹿在家里：将得官禄。
+  motifs_add:
+    - house
+  review: checked
+- id: zg-25-062
+  gloss_en: "A live rabbit in the garden: all your worries will go."
+  gloss_zh: 梦见活兔在园子里：百般忧愁消散。
+  review: checked
+- id: zg-25-063
+  gloss_en: "A cat catching a mouse: great wealth."
+  gloss_zh: 梦见猫捉老鼠：将发大财。
+  review: checked
+- id: zg-25-064
+  gloss_en: "A white rat leading the way: someone will give you a helping hand."
+  gloss_zh: 梦见白鼠带路：将有人提携。
+  tone: good
+  review: checked
+- id: zg-25-065
+  gloss_en: "A rat gnawing someone's clothes: you will get what you seek."
+  gloss_zh: 梦见老鼠咬人衣服：所求能得。
+  review: checked
+- id: zg-25-066
+  gloss_en: "Rats running about wildly: a happy event."
+  gloss_zh: 梦见老鼠四处乱跑：将有喜事。
+  review: checked
+- id: zg-25-067
+  gloss_en: "A mountain monkey: the start of a dispute or lawsuit."
+  gloss_zh: 梦见山猴：将有争讼之端。
+  review: checked
+- id: zg-25-068
+  gloss_en: "A white monkey: you will gain rank and salary."
+  gloss_zh: 梦见白猴：将得官禄地位。
+  review: checked
+- id: zg-26-001
+  gloss_en: "A yellow ox coming to your home: wealth and honour."
+  gloss_zh: 梦见黄牛来到家中：主富贵。
+  review: checked
+- id: zg-26-002
+  gloss_en: "A water buffalo: your ancestors are asking to be fed."
+  gloss_zh: 梦见水牛：先祖来讨要祭食。
+  review: checked
+- id: zg-26-003
+  gloss_en: "An ox going up a hillside: great luck and prosperity."
+  gloss_zh: 梦见牛爬上山坡：大吉大昌。
+  review: checked
+- id: zg-26-004
+  gloss_en: "Leading an ox up a mountain: wealth and honour."
+  gloss_zh: 梦见牵牛上山：主富贵。
+  review: checked
+- id: zg-26-005
+  gloss_en: "Blood on an ox's horns: you will rise to one of the three highest offices of state."
+  gloss_zh: 梦见牛角上有血：将位列三公。
+  tone: good
+  review: checked
+- id: zg-26-006
+  gloss_en: "An ox goring someone: nothing will succeed."
+  gloss_zh: 梦见牛用角顶人：凡事不成。
+  review: checked
+- id: zg-26-007
+  gloss_en: "An ox going out through the gate: good things will come at once."
+  gloss_zh: 梦见牛出门：好事马上到来。
+  tone: good
+  review: checked
+- id: zg-26-008
+  gloss_en: "A water buffalo coming to your home: a funeral in the family."
+  gloss_zh: 梦见水牛来到家中：主有丧事。
+  review: checked
+- id: zg-26-009
+  gloss_en: "A cow giving birth to a calf: you will get all you seek."
+  gloss_zh: 梦见母牛生小牛：所求都能得到。
+  review: checked
+- id: zg-26-010
+  gloss_en: "Riding an ox into town: joy is on its way."
+  gloss_zh: 梦见骑牛进城：将有喜事临门。
+  review: checked
+- id: zg-26-011
+  gloss_en: "A horse dancing in the courtyard: misfortunes will scatter."
+  gloss_zh: 梦见马在庭院前起舞：凶事消散。
+  review: checked
+- id: zg-26-012
+  gloss_en: "Leading oxen and sheep home: joy and happiness."
+  gloss_zh: 梦见牵着牛羊回家：家中欢乐。
+  review: checked
+- id: zg-26-013
+  gloss_en: "A horse travelling a thousand li: great joy is coming."
+  gloss_zh: 梦见马行千里：将有大喜。
+  review: checked
+- id: zg-26-014
+  gloss_en: "Riding a horse: lucky if it is fast, a bad sign if it is sluggish."
+  gloss_zh: 梦见骑马：马快则吉，马慢则凶。
+  tone: mixed
+  review: checked
+- id: zg-26-015
+  gloss_en: "Horses galloping back and forth: matters of letters and official papers."
+  gloss_zh: 梦见马来回奔跑：主有文书之事。
+  review: checked
+- id: zg-26-016
+  gloss_en: "A horse carrying money and goods on its back: loss of rank."
+  gloss_zh: 梦见马驮着钱财货物：将失去官禄地位。
+  tone: bad
+  note: 「駝」通「馱」。
+  review: checked
+- id: zg-26-017
+  gloss_en: "A horse coming into the room: an illicit affair."
+  gloss_zh: 梦见马进入屋内：主有奸情。
+  motifs_add:
+    - house
+  review: checked
+- id: zg-26-018
+  gloss_en: "Saddling, washing or turning a horse loose: all happy events."
+  gloss_zh: 梦见给马披鞍、洗马或放马：都是喜事。
+  review: checked
+- id: zg-26-019
+  gloss_en: "A herd of horses galloping far away: every misfortune will be resolved."
+  gloss_zh: 梦见群马奔向远方：百般凶事化解。
+  review: checked
+- id: zg-26-020
+  gloss_en: "A convict galloping off on a horse: hardship will pass."
+  gloss_zh: 梦见罪人骑马奔走：厄运离去。
+  review: checked
+- id: zg-26-021
+  gloss_en: "Being bitten by a horse: a promotion is coming."
+  gloss_zh: 梦见被马咬：官禄地位将到。
+  review: checked
+- id: zg-26-022
+  gloss_en: "Riding a white horse: illness."
+  gloss_zh: 梦见骑白马：主有疾病。
+  review: checked
+- id: zg-26-023
+  gloss_en: "Riding a donkey or mule: money, a good sign."
+  gloss_zh: 梦见骑驴骑骡：得财吉利。
+  review: checked
+- id: zg-26-024
+  gloss_en: "A pig: killing it is lucky, but a pig dying on its own is a bad sign."
+  gloss_zh: 梦见猪：杀猪则吉，猪自己死了则凶。
+  tone: mixed
+  review: checked
+- id: zg-26-025
+  gloss_en: "A pig turning into a person: legal trouble is coming."
+  gloss_zh: 梦见猪变成人：官司将至。
+  review: checked
+- id: zg-26-026
+  gloss_en: "A sheep walking like a pig: someone away on a journey will arrive."
+  gloss_zh: 梦见羊像猪一样走路：出门在外的人将到来。
+  review: checked
+- id: zg-26-027
+  gloss_en: "Pigs and sheep scratching themselves: quarrels and gossip."
+  gloss_zh: 梦见猪羊蹭痒：主口舌是非。
+  review: checked
+- id: zg-26-028
+  gloss_en: "Riding a goat into the street: you will come into money."
+  gloss_zh: 梦见骑羊上街：将得钱财。
+  review: checked
+- id: zg-26-029
+  gloss_en: "A ewe with her lamb: a longer life, very lucky."
+  gloss_zh: 梦见母羊和小羊：延年益寿，大吉。
+  motifs_remove:
+    - parents
+  review: checked
+- id: zg-26-030
+  gloss_en: "A dog barking at someone: a ghost has come begging for food."
+  gloss_zh: 梦见狗冲人叫：有鬼来讨食。
+  motifs_remove:
+    - ghost
+  review: checked
+- id: zg-26-031
+  gloss_en: "A dog barking at its master: loss of money, a bad sign."
+  gloss_zh: 梦见狗对着主人叫：破财，凶。
+  tone: bad
+  review: checked
+  note: 也可断作“犬吠，主人失财”：狗叫，预示有人破财。两种读法的吉凶相同。
+- id: zg-26-032
+  gloss_en: "A horse born inside the house: very lucky."
+  gloss_zh: 梦见屋里生出马来：大吉。
+  review: checked
+- id: zg-27-001
+  gloss_en: "A turtle going into a well or a house: wealth and honour are coming."
+  gloss_zh: 梦见龟进入井中或宅中：富贵将至。
+  review: checked
+- id: zg-27-002
+  gloss_en: "A turtle and a snake together: you will make money."
+  gloss_zh: 梦见龟蛇在一起：主生财。
+  review: checked
+- id: zg-27-003
+  gloss_en: "Seeing a turtle: the women of the house will rise in standing."
+  gloss_zh: 梦见乌龟：家中女子显贵。
+  review: checked
+- id: zg-27-004
+  gloss_en: "Catching a turtle: a death in the family is coming."
+  gloss_zh: 梦见捉龟：丧事将至。
+  review: checked
+- id: zg-27-005
+  gloss_en: "Seeing a soft-shelled turtle: you will come into money."
+  gloss_zh: 梦见鳖：将得钱财。
+  review: checked
+- id: zg-27-006
+  gloss_en: "Fish leaping above the water: all your affairs will scatter."
+  gloss_zh: 梦见鱼飞出水面：百事散去。
+  note: 「百事散」可解作忧事消散，亦可解作诸事离散，吉凶未明。
+  review: checked
+- id: zg-27-007
+  gloss_en: "Fish in a well: a promotion to a new post is coming."
+  gloss_zh: 梦见井里有鱼：将升迁官职。
+  review: checked
+- id: zg-27-008
+  gloss_en: "Spreading a net to catch fish: very lucky."
+  gloss_zh: 梦见张网捕鱼：大吉大利。
+  review: checked
+- id: zg-27-009
+  gloss_en: "People catching fish: there will be food, and all is lucky."
+  gloss_zh: 梦见有人捕鱼：主有吃食，诸事皆吉。
+  review: checked
+- id: zg-27-010
+  gloss_en: "Snatching fish and eating them: a minor illness."
+  gloss_zh: 梦见抢鱼吃鱼：主有小病。
+  review: checked
+- id: zg-27-011
+  gloss_en: "Fishing with a line in the water: very lucky."
+  gloss_zh: 梦见在水中钓鱼：大吉大利。
+  review: checked
+- id: zg-27-012
+  gloss_en: "Fishing and hunting in a forest: nothing will come of your efforts."
+  gloss_zh: 梦见在林中捕鱼打猎：事情不会成功。
+  tone: bad
+  review: checked
+- id: zg-27-013
+  gloss_en: "A shoal of fish swimming: money."
+  gloss_zh: 梦见成群的鱼在水中游：将有钱财。
+  review: checked
+- id: zg-27-014
+  gloss_en: "A carp: your wife will conceive, very lucky."
+  gloss_zh: 梦见鲤鱼：妻子有孕，大吉。
+  motifs_remove:
+    - partner
+  review: checked
+- id: zg-27-015
+  gloss_en: "A big fish leaping and thrashing: fame and a good name."
+  gloss_zh: 梦见大鱼腾跃摆动：主有声名。
+  tone: good
+  review: checked
+- id: zg-27-016
+  gloss_en: "Little fish spawning: very lucky."
+  gloss_zh: 梦见小鱼产子：大吉大利。
+  review: checked
+- id: zg-27-017
+  gloss_en: "A dried fish going back into the water: your luck will flow again."
+  gloss_zh: 梦见干鱼回到水中：命运重新亨通。
+  tone: good
+  review: checked
+- id: zg-27-018
+  gloss_en: "A shrimp turning into a fish: loss of money and belongings."
+  gloss_zh: 梦见虾变成鱼：主丢失财物。
+  tone: bad
+  review: checked
+- id: zg-27-019
+  gloss_en: "Sitting among fish and bugs: illness will be cured."
+  gloss_zh: 梦见自己坐在鱼虫之中：病患消除。
+  review: checked
+- id: zg-27-020
+  gloss_en: "Crabs: every illness will melt away."
+  gloss_zh: 梦见螃蟹：百病消散。
+  review: checked
+- id: zg-27-021
+  gloss_en: "Shrimp and frogs croaking and hopping about: quarrels and gossip."
+  gloss_zh: 梦见虾和蛤蟆又叫又跑：将有口舌是非。
+  note: 「蛤」此处随「鳴走」，似指蛤蟆（蛙），亦可解作蛤蜊。
+  review: checked
+- id: zg-27-022
+  gloss_en: "A leech: a woman will lose money."
+  gloss_zh: 梦见水蛭：女人破财。
+  tone: bad
+  review: checked
+- id: zg-27-023
+  gloss_en: "River snails: bad luck while away from home."
+  gloss_zh: 梦见螺蛳：出门在外不利。
+  review: checked
+- id: zg-27-024
+  gloss_en: "Clams: a son born late in life."
+  gloss_zh: 梦见蛤蜊：老来得子。
+  review: checked
+- id: zg-27-025
+  gloss_en: "A moth flying into a lamp: someone else will come to ruin."
+  gloss_zh: 梦见飞蛾扑灯：他人败落。
+  review: checked
+- id: zg-27-026
+  gloss_en: "Fleas (perhaps a miscopy for silkworms) flying about without making cocoons: a little luck."
+  gloss_zh: 梦见跳蚤（或为“蚕”之误）飞而不结茧：小吉。
+  note: “蚤”疑为“蚕”之形近误字，但校改后仍不通顺，释义两说并存。待查刻本。
+  review: draft
+- id: zg-27-027
+  gloss_en: "Bees and butterflies playing together: things will not come off."
+  gloss_zh: 梦见蜂蝶交相嬉戏：事情不成。
+  review: checked
+- id: zg-27-028
+  gloss_en: "A bee stinging someone's foot: money and happy events."
+  gloss_zh: 梦见蜜蜂蜇人脚：有财有喜。
+  review: checked
+- id: zg-27-029
+  gloss_en: "Dung beetles building heaps: loss of money."
+  gloss_zh: 梦见屎壳郎堆粪球：主破财。
+  tone: bad
+  review: checked
+- id: zg-27-030
+  gloss_en: "Dragonflies flying in pairs: a beautiful woman will come."
+  gloss_zh: 梦见蜻蜓成对飞舞：将有美人到来。
+  tone: good
+  review: checked
+- id: zg-27-031
+  gloss_en: "Crickets chirping noisily: minor worries."
+  gloss_zh: 梦见蟋蟀叫声频繁：有小烦恼。
+  tone: bad
+  review: checked
+- id: zg-27-032
+  gloss_en: "Bats flying in swarms: secret, shadowy matters will drag on."
+  gloss_zh: 梦见蝙蝠成群飞：阴私之事长久不断。
+  note: 「陰事」或指隐秘之事，或指与阴间、鬼神相关之事。
+  review: checked
+- id: zg-27-033
+  gloss_en: "A centipede biting someone: long life, a good sign."
+  gloss_zh: 梦见蜈蚣咬人：长寿吉利。
+  review: checked
+- id: zg-27-034
+  gloss_en: "A slug: a little money, a good sign."
+  gloss_zh: 梦见蜒蚰（鼻涕虫）：有小财，吉利。
+  note: 「蜓蚰」即「蜒蚰」，蛞蝓。
+  review: checked
+- id: zg-27-035
+  gloss_en: "Earthworms: very lucky for land and property."
+  gloss_zh: 梦见蚯蚓：田宅大吉。
+  review: checked
+- id: zg-27-036
+  gloss_en: "Mosquitoes biting someone: some kind of loss."
+  gloss_zh: 梦见蚊子咬人：主有损失。
+  review: checked
+- id: zg-27-037
+  gloss_en: "Flies soiling someone's clothes: there will surely be slander."
+  gloss_zh: 梦见苍蝇弄脏人的衣服：必有谗言。
+  tone: bad
+  note: 「汸」疑为「污」之误。
+  review: checked
+- id: zg-27-038
+  gloss_en: "Mole crickets (or small frogs): some murky, unclear matter."
+  gloss_zh: 梦见蝼蛄（或蛙）：主有不明之事。
+  note: 「螻蟈」古注或指蛙类，或指蝼蛄。
+  review: checked
+- id: zg-03-011
+  motifs_remove:
+    - clothes

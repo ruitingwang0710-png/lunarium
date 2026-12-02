@@ -1,0 +1,537 @@
+# 全部出处。条目中用 id 引用；字段说明见 src/content.config.ts 与 CONTRIBUTING.md。
+# 核对方法与检索范围见 research/ 目录。
+
+# ───────────── 《庄子》 ─────────────
+
+- id: zz-qiwulun
+  perspective: zhuangzi
+  type: primary-text
+  short: 《庄子·齐物论》
+  citation: 《庄子·齐物论》（内篇第二）。
+  edition: 维基文库 2023-10-29 修订版（oldid=2327619），与 Kanripo KR5c0126 对校；本站转为简体并自加标点。
+  url: https://zh.wikisource.org/w/index.php?oldid=2327619
+  open_access: true
+  rights: 原文属公有领域。维基文库页面以 CC BY-SA 4.0 发布，本站只作短引，标点为本站自加。
+  verified: 2026-11-30
+
+- id: zz-dazongshi
+  perspective: zhuangzi
+  type: primary-text
+  short: 《庄子·大宗师》
+  citation: 《庄子·大宗师》（内篇第六）。
+  edition: 维基文库 2023-10-29 修订版（oldid=2327595），与 Kanripo KR5c0126 对校；本站转为简体并自加标点。
+  url: https://zh.wikisource.org/w/index.php?oldid=2327595
+  open_access: true
+  rights: 原文属公有领域。维基文库页面以 CC BY-SA 4.0 发布，本站只作短引，标点为本站自加。
+  verified: 2026-11-30
+
+- id: zz-zhile
+  perspective: zhuangzi
+  type: primary-text
+  short: 《庄子·至乐》
+  citation: 《庄子·至乐》（外篇第十八）。
+  edition: 维基文库 2023-10-29 修订版（oldid=2327625），与 Kanripo KR5c0126 对校；本站转为简体并自加标点。
+  url: https://zh.wikisource.org/w/index.php?oldid=2327625
+  open_access: true
+  rights: 原文属公有领域。维基文库页面以 CC BY-SA 4.0 发布，本站只作短引，标点为本站自加。
+  verified: 2026-11-30
+
+- id: zz-lieyukou
+  perspective: zhuangzi
+  type: primary-text
+  short: 《庄子·列御寇》
+  citation: 《庄子·列御寇》（杂篇第三十二）。
+  edition: 维基文库 2023-10-29 修订版（oldid=2327621），与 Kanripo KR5c0126 对校；本站转为简体并自加标点。
+  url: https://zh.wikisource.org/w/index.php?oldid=2327621
+  open_access: true
+  rights: 原文属公有领域。维基文库页面以 CC BY-SA 4.0 发布，本站只作短引，标点为本站自加。
+  verified: 2026-11-30
+
+- id: zz-renjianshi
+  perspective: zhuangzi
+  type: primary-text
+  short: 《庄子·人间世》
+  citation: 《庄子·人间世》（内篇第四）。
+  edition: 维基文库 2023-10-29 修订版（oldid=2327589），与 Kanripo KR5c0126 对校；本站转为简体并自加标点。
+  url: https://zh.wikisource.org/w/index.php?oldid=2327589
+  open_access: true
+  rights: 原文属公有领域。维基文库页面以 CC BY-SA 4.0 发布，本站只作短引，标点为本站自加。
+  verified: 2026-12-01
+
+- id: zz-tianyun
+  perspective: zhuangzi
+  type: primary-text
+  short: 《庄子·天运》
+  citation: 《庄子·天运》（外篇第十四）。
+  edition: 维基文库 2023-10-29 修订版（oldid=2327622），与 Kanripo KR5c0126 对校；本站转为简体并自加标点。
+  url: https://zh.wikisource.org/w/index.php?oldid=2327622
+  open_access: true
+  rights: 原文属公有领域。维基文库页面以 CC BY-SA 4.0 发布，本站只作短引，标点为本站自加。
+  verified: 2026-12-01
+
+- id: zz-keyi
+  perspective: zhuangzi
+  type: primary-text
+  short: 《庄子·刻意》
+  citation: 《庄子·刻意》（外篇第十五）。
+  edition: 维基文库 2023-10-29 修订版（oldid=2327623），与 Kanripo KR5c0126 对校；本站转为简体并自加标点。
+  url: https://zh.wikisource.org/w/index.php?oldid=2327623
+  open_access: true
+  rights: 原文属公有领域。维基文库页面以 CC BY-SA 4.0 发布，本站只作短引，标点为本站自加。
+  verified: 2026-12-01
+
+- id: zz-tianzifang
+  perspective: zhuangzi
+  type: primary-text
+  short: 《庄子·田子方》
+  citation: 《庄子·田子方》（外篇第二十一）。
+  edition: 维基文库 2023-10-29 修订版（oldid=2327628），与 Kanripo KR5c0126 对校；本站转为简体并自加标点。梦段有异文：维基文库作“屬之大夫”“黑色而劔”，Kanripo 作“屬之夫夫”“黑色而髯”。
+  url: https://zh.wikisource.org/w/index.php?oldid=2327628
+  open_access: true
+  rights: 原文属公有领域。维基文库页面以 CC BY-SA 4.0 发布，本站只作短引，标点为本站自加。
+  verified: 2026-12-01
+
+- id: zz-waiwu
+  perspective: zhuangzi
+  type: primary-text
+  short: 《庄子·外物》
+  citation: 《庄子·外物》（杂篇第二十六）。
+  edition: 维基文库 2023-10-29 修订版（oldid=2327631），与 Kanripo KR5c0126 对校；本站转为简体并自加标点。
+  url: https://zh.wikisource.org/w/index.php?oldid=2327631
+  open_access: true
+  rights: 原文属公有领域。维基文库页面以 CC BY-SA 4.0 发布，本站只作短引，标点为本站自加。
+  verified: 2026-12-01
+
+- id: zz-kanripo
+  perspective: zhuangzi
+  type: primary-text
+  short: Kanripo《莊子》
+  citation: 《莊子》，Kanripo 汉籍リポジトリ KR5c0126（文件头标注底本为汉达文库 CHANT）。
+  edition: 用作对校本，各段标注了郭庆藩、王叔岷等整理本的页码。
+  url: https://github.com/kanripo/KR5c0126
+  open_access: true
+  rights: 原文属公有领域；Kanripo 数字化文本以 CC BY-SA 4.0 发布。本站仅用于对校，未复制其标点。
+  verified: 2026-11-30
+
+- id: zz-guo-cheng
+  perspective: zhuangzi
+  type: commentary
+  short: 郭象注、成玄英疏
+  citation: 郭象注，成玄英疏：《南华真经注疏》。维基文库录文（页头标“正统道藏”）。
+  edition: 维基文库录文有错字，本站只短引意思清楚的句子，未与道藏影印本逐字核对。
+  url: https://zh.wikisource.org/wiki/%E5%8D%97%E8%8F%AF%E7%9C%9F%E7%B6%93%E8%A8%BB%E7%96%8F
+  open_access: true
+  rights: 注疏原文属公有领域；维基文库页面以 CC BY-SA 4.0 发布。
+  verified: 2026-11-30
+
+- id: zz-linxiyi
+  perspective: zhuangzi
+  type: commentary
+  short: 林希逸《南华真经口义》
+  citation: 林希逸：《南华真经口义》卷三。维基文库录文（正统道藏本）。
+  edition: 维基文库 2023-12-12 修订版（oldid=2341652）。
+  url: https://zh.wikisource.org/w/index.php?oldid=2341652
+  open_access: true
+  rights: 原文属公有领域；维基文库页面以 CC BY-SA 4.0 发布。
+  verified: 2026-11-30
+
+- id: zz-legge
+  perspective: zhuangzi
+  type: translation
+  short: Legge 英译（1891）
+  citation: "Legge, J. (Trans.). (1891). The Texts of Taoism (The Sacred Books of the East, Vols. 39–40). Oxford: Clarendon Press."
+  edition: Internet Archive 1891 年原版扫描本（SBE 39 = wg939，SBE 40 = wg940），仅供英文对照。
+  url: https://archive.org/details/wg939
+  open_access: true
+  rights: 1891 年出版，译者 1897 年去世，属公有领域。本站只注明页码，不转载译文。
+  verified: 2026-11-30
+
+# ───────────── 弗洛伊德 ─────────────
+
+- id: freud-1900
+  perspective: freud
+  type: primary-text
+  short: 《梦的解析》1900 首版
+  citation: "Freud, S. (1900). Die Traumdeutung. Leipzig und Wien: Franz Deuticke.（1899 年 11 月出版，扉页印 1900 年）"
+  edition: 德文首版，Internet Archive 扫描本。页码为首版印刷页码。
+  url: https://archive.org/details/Freud_1900_Die_Traumdeutung_k
+  open_access: true
+  rights: 作者 1939 年去世，德文原著已进入公有领域。本站只作短引，中文为本站自译。
+  verified: 2026-11-30
+
+- id: freud-1909
+  perspective: freud
+  type: primary-text
+  short: 《梦的解析》1909 第 2 版
+  citation: "Freud, S. (1909). Die Traumdeutung (2., vermehrte Auflage). Leipzig und Wien: Franz Deuticke."
+  edition: 德文第 2 版，Internet Archive 扫描本。用于判断某段文字最早出现的版次。
+  url: https://archive.org/details/Freud_1909_Traumdeutung_2te
+  open_access: true
+  rights: 公有领域。本站只作短引，中文为本站自译。
+  verified: 2026-11-30
+
+- id: freud-1911
+  perspective: freud
+  type: primary-text
+  short: 《梦的解析》1911 第 3 版
+  citation: "Freud, S. (1911). Die Traumdeutung (3., vermehrte Auflage). Leipzig und Wien: Franz Deuticke."
+  edition: 德文第 3 版，Internet Archive 扫描本。Brill 1913 年英译即据此版。
+  url: https://archive.org/details/Traumdeutung3.VermehrteAuflage
+  open_access: true
+  rights: 公有领域。本站只作短引，中文为本站自译。
+  verified: 2026-11-30
+
+- id: freud-1914
+  perspective: freud
+  type: primary-text
+  short: 《梦的解析》1914 第 4 版
+  citation: "Freud, S. (1914). Die Traumdeutung (4., vermehrte Auflage; mit Beiträgen von Otto Rank). Leipzig und Wien: Franz Deuticke."
+  edition: 德文第 4 版，Project Gutenberg 电子书 #40739 的校对文本；页码为该版印刷页码。“以象征表现”一节（第六章 E）自此版起独立成节。
+  url: https://www.gutenberg.org/ebooks/40739
+  open_access: true
+  rights: 公有领域。本站只作短引，中文为本站自译。
+  verified: 2026-11-30
+
+- id: freud-brill
+  perspective: freud
+  type: translation
+  short: Brill 英译（1913）
+  citation: "Freud, S. (1913). The Interpretation of Dreams (A. A. Brill, Trans.; authorised translation of the third edition). New York: Macmillan."
+  edition: 据德文第 3 版（1911）翻译，因此不含 1914 年以后的增补。Project Gutenberg 电子书 #66048。
+  url: https://www.gutenberg.org/ebooks/66048
+  open_access: true
+  rights: 1913 年出版，在美国属公有领域；译者 Brill 于 1948 年去世，在“作者去世后 70 年”的国家也已进入公有领域。意象页只注明页码供对照；数据库 db/passages/freud.jsonl 逐字摘录 Brill 译文，快照存于 db/raw/freud/。Strachey 标准版与现行中译本受版权保护，本站未使用。
+  verified: 2026-12-01
+
+# ───────────── 现代梦研究：框架与典型梦问卷 ─────────────
+
+- id: nielsen2003
+  perspective: research
+  type: article
+  short: Nielsen 等（2003）
+  citation: "Nielsen, T. A., Zadra, A. L., Simard, V., Saucier, S., Stenstrom, P., Smith, C., & Kuiken, D. (2003). The typical dreams of Canadian university students. Dreaming, 13(4), 211–235."
+  doi: 10.1023/B:DREM.0000003144.40929.0b
+  method: 典型梦问卷（TDQ，55 题），问“一生中是否梦到过”；加拿大三座城市的 1,181 名一年级大学生（男 28.9%，女 71.1%）。
+  rights: 版权归出版方。本站只引用表 1 中的百分比与作者结论。
+  verified: 2026-11-30
+
+- id: li2023
+  perspective: research
+  type: article
+  short: Li 等（2023）
+  citation: "Li, Y., Zhang, W., Han, L., Li, M., Jing, H., Lu, H., Liu, N., Han, X., Su, M., Yang, T., Yin, F., Xie, B., & Zou, X. (2023). The relationship between typical dreams and mental health of residents in village-in-city. Sleep Medicine: X, 6, 100081."
+  doi: 10.1016/j.sleepx.2023.100081
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10382657/
+  open_access: true
+  method: 中文版典型梦问卷（55 题，是否梦到过）与 SCL-90；中国一个城中村的 1,190 名居民。
+  rights: CC BY-NC-ND 4.0。本站只引用频率表中的百分比。
+  verified: 2026-11-30
+
+- id: schredl-hofmann2003
+  perspective: research
+  type: article
+  short: Schredl & Hofmann（2003）
+  citation: "Schredl, M., & Hofmann, F. (2003). Continuity between waking activities and dream activities. Consciousness and Cognition, 12(2), 298–308."
+  doi: 10.1016/S1053-8100(02)00072-7
+  method: 梦日记，配合对清醒时活动的记录。
+  rights: 版权归出版方。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: domhoff-schneider2008
+  perspective: research
+  type: article
+  short: Domhoff & Schneider（2008）
+  citation: "Domhoff, G. W., & Schneider, A. (2008). Similarities and differences in dream content at the cross-cultural, gender, and individual levels. Consciousness and Cognition, 17(4), 1257–1265."
+  doi: 10.1016/j.concog.2008.08.005
+  method: 用随机化方法估计检出群体或个体差异所需的梦报告数量。
+  rights: 版权归出版方。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: morewedge-norton2009
+  perspective: research
+  type: article
+  short: Morewedge & Norton（2009）
+  citation: "Morewedge, C. K., & Norton, M. I. (2009). When dreaming is believing: The (motivated) interpretation of dreams. Journal of Personality and Social Psychology, 96(2), 249–264."
+  doi: 10.1037/a0013264
+  method: 6 项研究，被试来自东西方多个文化。
+  rights: 版权归出版方。本站只转述摘要结论。
+  verified: 2026-11-30
+
+# ───────────── 现代梦研究：被追赶、坠落 ─────────────
+
+- id: yin2013
+  perspective: research
+  type: article
+  short: Yin 等（2013）
+  citation: "Yin, F., Shen, H., He, Y., Wei, Y., & Cao, W. (2013). Typical dreams of “being chased”: A cross-cultural comparison between Tibetan and Han Chinese dreamers. Dreaming, 23(1), 64–77."
+  doi: 10.1037/a0031004
+  method: 问卷加访谈；569 名藏族和汉族大学生。
+  rights: 版权归出版方。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: wang-feng2024
+  perspective: research
+  type: article
+  short: Wang & Feng（2024）
+  citation: "Wang, J., & Feng, X. (2024). Dreaming of being chased reflects waking-life experiences related to negative relationships with others metaphorically. Frontiers in Psychology, 15, 1413011."
+  doi: 10.3389/fpsyg.2024.1413011
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11310133/
+  open_access: true
+  method: 一日清醒事件日记加次晨梦报告，盲评编码；广州高校 160 名学生（女 137 人）。
+  rights: CC BY 4.0。
+  verified: 2026-11-30
+
+- id: schredl-goritz2018
+  perspective: research
+  type: article
+  short: Schredl & Göritz（2018）
+  citation: "Schredl, M., & Göritz, A. S. (2018). Nightmare themes: An online study of most recent nightmares and childhood nightmares. Journal of Clinical Sleep Medicine, 14(3), 465–471."
+  doi: 10.5664/jcsm.7002
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5837849/
+  open_access: true
+  method: 德国网络样本库调查；2,879 人中 1,216 人报告了一次噩梦，内容编码。
+  rights: 版权归出版方，PMC 免费阅读。本站只引用正文中的数字。
+  verified: 2026-11-30
+
+- id: schredl2021
+  perspective: research
+  type: article
+  short: Schredl（2021）
+  citation: "Schredl, M. (2021). Typical dreams of falling, being chased, and being paralyzed in Germany from 1956 to 2000. International Journal of Dream Research, 14(1)."
+  doi: 10.11588/ijodr.0.0.75878
+  open_access: true
+  method: 合并 1956–2000 年德国 4 次代表性调查，共 5,941 人。
+  rights: IJoDR 开放获取。本站只转述摘要中的数字。
+  verified: 2026-11-30
+
+- id: revonsuo2000
+  perspective: research
+  type: theory
+  short: Revonsuo（2000）
+  citation: "Revonsuo, A. (2000). The reinterpretation of dreams: An evolutionary hypothesis of the function of dreaming. Behavioral and Brain Sciences, 23(6), 877–901."
+  doi: 10.1017/S0140525X00004015
+  method: 理论文章（威胁模拟理论），附同行评论。
+  rights: 版权归出版方。本站只转述其核心观点。
+  verified: 2026-11-30
+
+- id: zadra2006
+  perspective: research
+  type: article
+  short: Zadra 等（2006）
+  citation: "Zadra, A., Desjardins, S., & Marcotte, E. (2006). Evolutionary function of dreams: A test of the threat simulation theory in recurrent dreams. Consciousness and Cognition, 15(2), 450–463."
+  doi: 10.1016/j.concog.2005.02.002
+  method: 212 个反复出现的梦的内容分析。
+  rights: 版权归出版方。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: robert-zadra2014
+  perspective: research
+  type: article
+  short: Robert & Zadra（2014）
+  citation: "Robert, G., & Zadra, A. (2014). Thematic and content analysis of idiopathic nightmares and bad dreams. Sleep, 37(2), 409–417."
+  doi: 10.5665/sleep.3426
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3900621/
+  open_access: true
+  method: 2–5 周家庭梦日志；分析 331 人的 253 个噩梦和 431 个坏梦（加拿大）。
+  rights: 版权归出版方，PMC 免费阅读。本站只引用正文中的数字。
+  verified: 2026-11-30
+
+- id: peters2026
+  perspective: research
+  type: article
+  short: Peters 等（2026）
+  citation: "Peters, E., Poehlmann, J., Wang, X., Fischer, K., Maraschin, S., Jäger, G., Bolliger, G., Kredel, R., Maurer, S., Dresler, M., & Erlacher, D. (2026). Investigating the transfer of physical stimuli to the dreamed body: A comparative study of muscular, vestibular, and haptic stimulation on dream incorporation. PLOS ONE, 21(10), e0358438."
+  doi: 10.1371/journal.pone.0358438
+  open_access: true
+  method: 实验室实验，REM 睡眠中给予肌肉、前庭、触觉刺激并设假刺激对照；24 人，120 份梦报告。
+  rights: 开放获取。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: rozen2018
+  perspective: research
+  type: article
+  short: Rozen & Soffer-Dudek（2018）
+  citation: "Rozen, N., & Soffer-Dudek, N. (2018). Dreams of teeth falling out: An empirical investigation of physiological and psychological correlates. Frontiers in Psychology, 9, 1812."
+  doi: 10.3389/fpsyg.2018.01812
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6168631/
+  open_access: true
+  method: 横断面网络问卷；以色列 210 名本科生（女 76.7%，平均 23.4 岁）。
+  rights: CC BY 4.0。
+  verified: 2026-11-30
+
+# ───────────── 现代梦研究：飞翔、清醒梦、假醒 ─────────────
+
+- id: barrett1991
+  perspective: research
+  type: article
+  short: Barrett（1991）
+  citation: "Barrett, D. (1991). Flying dreams and lucidity: An empirical study of their relationship. Dreaming, 1(2), 129–134."
+  doi: 10.1037/h0094325
+  method: 191 人的 1,910 个梦。
+  rights: 版权归出版方。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: picard-deland2020
+  perspective: research
+  type: article
+  short: Picard-Deland 等（2020）
+  citation: "Picard-Deland, C., Pastor, M., Solomonova, E., Paquette, T., & Nielsen, T. (2020). Flying dreams stimulated by an immersive virtual reality task. Consciousness and Cognition, 83, 102958."
+  doi: 10.1016/j.concog.2020.102958
+  method: 虚拟现实飞行任务后小睡，并记录实验前后的家庭梦日记；137 人。
+  rights: 版权归出版方。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: schredl2011
+  perspective: research
+  type: article
+  short: Schredl（2011）
+  citation: "Schredl, M. (2011). Frequency and nature of flying dreams in a long dream series. International Journal of Dream Research, 4(1)."
+  doi: 10.11588/ijodr.2011.1.9077
+  open_access: true
+  method: 单个做梦者长期记录的 6,701 个梦。
+  rights: IJoDR 开放获取。本站只转述摘要中的数字。
+  verified: 2026-11-30
+
+- id: saunders2016
+  perspective: research
+  type: review
+  short: Saunders 等（2016）
+  citation: "Saunders, D. T., Roe, C. A., Smith, G., & Clegg, H. (2016). Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research. Consciousness and Cognition, 43, 197–215."
+  doi: 10.1016/j.concog.2016.06.002
+  method: 元分析；终生发生率纳入 34 项研究，每月发生率纳入 25 项研究。
+  rights: 版权归出版方。本站只转述摘要中的数字。
+  verified: 2026-11-30
+
+- id: buzzi2011
+  perspective: research
+  type: article
+  short: Buzzi（2011）
+  citation: "Buzzi, G. (2011). False awakenings in light of the dream protoconsciousness theory: A study in lucid dreamers. International Journal of Dream Research, 4(2)."
+  doi: 10.11588/ijodr.2011.2.9085
+  open_access: true
+  method: 网络问卷；从三个清醒梦网站招募的 90 名惯常做清醒梦的人。
+  rights: IJoDR 开放获取。本站只转述摘要中的数字。
+  verified: 2026-11-30
+
+- id: mainieri2021
+  perspective: research
+  type: article
+  short: Mainieri 等（2021）
+  citation: "Mainieri, G., Maranci, J.-B., Champetier, P., Leu-Semenescu, S., Gales, A., Dodet, P., & Arnulf, I. (2021). Are sleep paralysis and false awakenings different from REM sleep and from lucid REM sleep? A spectral EEG analysis. Journal of Clinical Sleep Medicine, 17(4), 719–727."
+  doi: 10.5664/jcsm.9056
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8020694/
+  open_access: true
+  method: 实验室多导睡眠图；5 人，记录到 5 次睡眠瘫痪、2 次假醒。
+  rights: 版权归出版方，PMC 免费阅读。本站只转述摘要结论。
+  verified: 2026-11-30
+
+# ───────────── 现代梦研究：考试、水、牙齿、逝者 ─────────────
+
+- id: arnulf2014
+  perspective: research
+  type: article
+  short: Arnulf 等（2014）
+  citation: "Arnulf, I., Grosliere, L., Le Corvec, T., Golmard, J.-L., Lascols, O., & Duguet, A. (2014). Will students pass a competitive exam that they failed in their dreams? Consciousness and Cognition, 29, 36–47."
+  doi: 10.1016/j.concog.2014.06.010
+  method: 问卷，与真实考试成绩对照；法国医学院入学考试 2,324 名考生中 719 人应答。
+  rights: 版权归出版方。本站只转述摘要中的数字。
+  verified: 2026-11-30
+
+- id: schredl2017
+  perspective: research
+  type: article
+  short: Schredl（2017）
+  citation: "Schredl, M. (2017). Pass or fail? Examination dreams in a long dream series. International Journal of Dream Research, 10(1)."
+  doi: 10.11588/ijodr.2017.1.34578
+  open_access: true
+  method: 单个做梦者长期记录的 10,713 个梦。
+  rights: IJoDR 开放获取。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: yang2023
+  perspective: research
+  type: article
+  short: Yang 等（2023）
+  citation: "Yang, D., Wu, W., Xia, Y., Feng, Y., & Zhang, J. (2023). Typical dreams of Chinese elderly people during COVID-19 pandemic. Dreaming, 33(2), 121–135."
+  doi: 10.1037/drm0000237
+  method: 一对一访谈，加典型梦问卷与死亡焦虑量表；中国四座城市的 264 名老人。
+  rights: 版权归出版方。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: coolidge1984
+  perspective: research
+  type: article
+  short: Coolidge & Bracken（1984）
+  citation: "Coolidge, F. L., & Bracken, D. D. (1984). The loss of teeth in dreams: An empirical investigation. Psychological Reports, 54(3), 931–935."
+  doi: 10.2466/pr0.1984.54.3.931
+  method: 14 名反复梦到掉牙的人，对照 14 名反复梦到飞翔的人，人格量表比较。
+  rights: 版权归出版方。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: maggiolini2020
+  perspective: research
+  type: article
+  short: Maggiolini 等（2020）
+  citation: "Maggiolini, A., Di Lorenzo, M., Falotico, E., & Morelli, M. (2020). The typical dreams in the life cycle. International Journal of Dream Research, 13(1)."
+  doi: 10.11588/ijodr.2020.1.61558
+  open_access: true
+  method: 按典型梦类别对梦报告做内容编码；1,546 人，8–70 岁。
+  rights: IJoDR 开放获取。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: wright2014
+  perspective: research
+  type: article
+  short: Wright 等（2014）
+  citation: "Wright, S. T., Kerr, C. W., Doroszczuk, N. M., Kuszczak, S. M., Hang, P. C., & Luczkiewicz, D. L. (2014). The impact of dreams of the deceased on bereavement: A survey of hospice caregivers. American Journal of Hospice and Palliative Medicine, 31(2), 132–138."
+  doi: 10.1177/1049909113479201
+  method: 问卷；美国临终关怀机构的 278 名丧亲照护者。
+  rights: 版权归出版方。本站只转述摘要中的数字。
+  verified: 2026-11-30
+
+- id: mamat2026
+  perspective: research
+  type: review
+  short: Mamat 等（2026）
+  citation: "Mamat, Z., Owaisi, R. B., Alrai, S., Goktepe, A. K., White, J., Bayley, P. J., & Elzamzamy, K. (2026). Dreams of the deceased: A scoping and mixed-methods systematic review. Sleep Medicine, 140, 108787."
+  doi: 10.1016/j.sleep.2026.108787
+  open_access: true
+  method: 范围综述（110 篇）加混合方法系统综述（76 篇）。
+  rights: 开放获取。本站只转述摘要结论。
+  verified: 2026-11-30
+
+- id: das2025
+  perspective: research
+  type: article
+  short: Das 等（2025）
+  citation: "Das, A., Šćepanović, S., Aiello, L. M., Mallett, R., Barrett, D., & Quercia, D. (2025). Dream content discovery from social media using natural language processing. EPJ Data Science, 14."
+  doi: 10.1140/epjds/s13688-025-00554-w
+  url: https://doi.org/10.6084/m9.figshare.23618064
+  open_access: true
+  method: 用 BERTopic 分析 Reddit r/Dreams 上 34,000 多人发的 44,213 条梦境报告，得到 217 个话题，归成 22 个主题；与 Hall/Van de Castle 编码类别对照。
+  rights: 论文开放获取。本站使用作者在 figshare 公开的汇总数据（v3，CC BY 4.0），只含话题与计数，不含也不转载任何 Reddit 原帖。数字核对自 arXiv 预印本 2307.04167v1 与 figshare 数据；正式版全文本站未能访问。
+  verified: 2026-12-01
+
+- id: dreambank
+  perspective: research
+  type: dataset
+  short: DreamBank
+  citation: "Schneider, A., & Domhoff, G. W. DreamBank. University of California, Santa Cruz. https://www.dreambank.net/"
+  url: https://www.dreambank.net/
+  open_access: true
+  method: 两万多份来自研究项目和长期梦日记的匿名化梦境报告（不收梦境网站投稿），年龄 7 到 74 岁；本站只选用成年人的英文报告。
+  rights: 官网声明全部数据采用 CC BY-NC-SA 4.0（禁止商用）。本站把选用的报告单独放在 db/packs/dreambank/，整包以同一许可发布；商用时可在构建中整包去掉。
+  verified: 2026-12-01
+
+# ───────────── 民间解梦书（数据库 db/ 使用） ─────────────
+
+- id: zhougong-ws
+  perspective: folk
+  type: primary-text
+  short: 《周公解梦》
+  citation: 《周公解梦》（托名周公旦，民间流传本），27 类 988 条。
+  edition: 维基文库修订版 oldid=1754751（2019-12-15），与 2026-07-11 的现行版 7907671 逐字相同。维基文库未注明底本，早期编辑记录写着“未校對”；本站原样保存为 db/raw/zhougong-wikisource-1754751.wiki，简体由 OpenCC 转换。
+  url: https://zh.wikisource.org/w/index.php?oldid=1754751
+  open_access: true
+  rights: 原文属公有领域（维基文库标为 Pd-old）。条目拆分、标签和释义为本站所作。
+  verified: 2026-12-01

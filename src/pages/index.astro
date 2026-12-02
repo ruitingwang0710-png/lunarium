@@ -1,0 +1,133 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { kindLabels, perspectiveLabels, perspectiveOrder, statusLabels, url } from '../lib/labels';
+
+const symbols = (await getCollection('symbols')).sort(
+  (a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title, 'zh-Hans'),
+);
+const mainPersps = perspectiveOrder.filter((k) => k !== 'other');
+
+/** 搜索用的文本：标题、别名、匹配词、摘要 */
+function haystack(s: (typeof symbols)[number]) {
+  return [s.data.title, ...s.data.aliases, ...s.data.match, s.data.summary, s.id].join(' ').toLowerCase();
+}
+---
+
+<Base>
+  <section class="hero read">
+    <h1>梦里的意象，从哪里来、谁说过什么</h1>
+    <blockquote>
+      <p lang="lzh">昔者庄周梦为胡蝶，栩栩然胡蝶也。……不知周之梦为胡蝶与，胡蝶之梦为周与？</p>
+      <footer>《庄子·齐物论》，节引。<a href={url('symbols/butterfly/')}>看“蝶”这一条</a></footer>
+    </blockquote>
+    <p class="lead">
+      两千多年前，庄子没有解释那只蝴蝶“代表什么”，而是问：梦与醒，哪一边才是我？本站沿着这个问题，把《庄子》、弗洛伊德《梦的解析》和现代梦研究放在一起对照。每条说法都标明出处与性质，不给吉凶，不给标准答案。
+    </p>
+  </section>
+
+  <section aria-labelledby="browse-h">
+    <h2 id="browse-h" class="visually-hidden">浏览与搜索意象</h2>
+    <div class="search-box read" id="search-box" hidden>
+      <label for="q">搜索意象</label>
+      <input
+        type="search"
+        id="q"
+        name="q"
+        placeholder="例如：追赶、掉牙、考试、水"
+        autocomplete="off"
+        aria-describedby="q-hint q-status"
+      />
+      <p class="hint" id="q-hint">按标题、别名和常见说法查找。</p>
+      <p class="visually-hidden" id="q-status" role="status" aria-live="polite"></p>
+    </div>
+
+    <ul class="symbol-grid" id="symbol-list">
+      {
+        symbols.map((s) => (
+          <li data-search={haystack(s)}>
+            <a class="symbol-card" href={url(`symbols/${s.id}/`)}>
+              <h3>{s.data.title}</h3>
+              {s.data.aliases.length > 0 && <p class="aliases">{s.data.aliases.slice(0, 4).join(' · ')}</p>}
+              <p>{s.data.summary}</p>
+              <div class="dots">
+                {mainPersps.map((k) => (
+                  <span class={`status status-${s.data.perspectives[k]!.status}`}>
+                    {perspectiveLabels[k].short}
+                    <span class="visually-hidden">：{statusLabels[s.data.perspectives[k]!.status]}</span>
+                  </span>
+                ))}
+              </div>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <div class="empty read" id="empty" hidden>
+      <p><strong>没有找到“<span id="empty-q"></span>”。</strong></p>
+      <p>
+        第一版只收录了 {symbols.length} 个能查到出处的意象，宁缺毋滥。你可以换个说法（比如“追”“掉”“飞”），或者
+        <a href={url('reflect/')}>写下整个梦</a>，从情境本身出发提问。也欢迎按<a href={url('about/#contribute')}>贡献说明</a>补充新的意象。
+      </p>
+    </div>
+  </section>
+
+  <section class="read" aria-labelledby="how-h">
+    <h2 id="how-h">怎么读这些条目</h2>
+    <p>每个意象页回答四个问题：它在哪些文本、理论或研究里出现过；各来源具体说了什么；哪些有直接证据、哪些是诠释或假设；以及你可以问自己什么。</p>
+    <p>卡片下方的圆点表示三种视角各自的情况：</p>
+    <ul class="legend">
+      {(['direct', 'related', 'none'] as const).map((st) => <li><span class={`status status-${st}`}>{statusLabels[st]}</span></li>)}
+    </ul>
+    <p>条目里的每一句话都带一个性质标签：</p>
+    <ul class="legend">
+      {
+        (Object.keys(kindLabels) as (keyof typeof kindLabels)[]).map((k) => (
+          <li>
+            <span class={`kind kind-${k}`}>{kindLabels[k].name}</span>
+            <span class="small">{kindLabels[k].hint}</span>
+          </li>
+        ))
+      }
+    </ul>
+    <p><a href={url('about/')}>检索范围、纳入标准与版权说明 →</a></p>
+  </section>
+</Base>
+
+<script>
+  const box = document.getElementById('search-box');
+  const input = document.getElementById('q') as HTMLInputElement | null;
+  const list = document.getElementById('symbol-list');
+  const empty = document.getElementById('empty');
+  const emptyQ = document.getElementById('empty-q');
+  const status = document.getElementById('q-status');
+
+  if (box && input && list && empty && emptyQ && status) {
+    box.hidden = false;
+    const items = Array.from(list.querySelectorAll<HTMLLIElement>('li[data-search]'));
+
+    const apply = () => {
+      const q = input.value.trim().toLowerCase();
+      const terms = q.split(/\s+/).filter(Boolean);
+      let shown = 0;
+      for (const li of items) {
+        const hay = li.dataset.search ?? '';
+        const hit = terms.length === 0 || terms.every((t) => hay.includes(t));
+        li.hidden = !hit;
+        if (hit) shown++;
+      }
+      empty.hidden = shown > 0;
+      emptyQ.textContent = input.value.trim();
+      status.textContent = terms.length === 0 ? '' : shown > 0 ? `找到 ${shown} 个意象` : '没有找到匹配的意象';
+    };
+
+    input.addEventListener('input', apply);
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        input.value = '';
+        apply();
+      }
+    });
+    apply();
+  }
+</script>

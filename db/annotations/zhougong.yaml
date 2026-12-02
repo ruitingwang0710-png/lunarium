@@ -1,0 +1,58 @@
+# 《周公解梦》的人工补充。按条目 id 写，只写需要改动或补充的字段。
+#
+#   gloss_en / gloss_zh  本站自写的英文、白话释义（不要粘贴别人的译文）
+#   motifs_add / motifs_remove  修正自动标签
+#   tone        修正自动判断的吉凶倾向：good / bad / mixed / neutral
+#   display     normal / caution / hidden（hidden 的条目任何页面都不展示）
+#   note        校勘或展示说明，会显示在“原文详情”里
+#   review      draft（初稿或存疑）/ checked（已独立复核）/ reviewed（网站作者确认），见 db/README.md
+#
+# 释义初稿由本站编者撰写，标为 draft；独立复核后改为 checked，作者确认后改为 reviewed。
+
+# ── 校勘疑点 ──
+- id: zg-25-014
+  note: “蛇蛟人”疑为“蛇咬人”之误。维基文库未注明底本，需找刻本核对。 释义者补充：「蛟」当为「咬」之误。
+  review: checked
+- id: zg-04-033
+  note: “情獘”的“獘”通“弊”还是“斃”，需找刻本核对；两种读法都是坏事，所以标为凶。
+  tone: bad
+  review: checked
+- id: zg-22-029
+  note: “涓麴”义不明，可能有讹字（或为“酒麴”），释义暂按酒曲处理。待查刻本。
+  review: draft
+
+# ── 展示限制 ──
+- id: zg-20-003
+  display: hidden
+  note: 原文把“持刀自杀”说成大吉。本站任何页面都不展示这条，也不让它出现在解读里。
+- id: zg-05-019
+  display: hidden
+  note: 原文把用刀斧伤到自己说成吉兆，本站不展示。
+- id: zg-20-010
+  display: hidden
+  note: 原文把用刀斧伤到自己说成吉兆，本站不展示。
+- id: zg-21-021
+  display: hidden
+  note: 内容涉及自我惩罚，本站不展示。
+
+# ── 释义示例（初稿） ──
+- id: zg-03-029
+  gloss_en: "Teeth falling out on their own: misfortune for one's parents."
+  gloss_zh: 牙齿自己掉落：预示父母不吉。
+  review: checked
+- id: zg-25-015
+  gloss_en: "A snake slipping into your arms: a son who will do well will be born."
+  gloss_zh: 梦见蛇钻进怀里：将生贵子。
+  review: checked
+- id: zg-01-010
+  gloss_en: "Flying up into the sky: wealth, honour and great good fortune."
+  gloss_zh: 飞上天：富贵，大吉。
+  review: checked
+- id: zg-03-011
+  gloss_en: "Your body bare, without clothes: very auspicious."
+  gloss_zh: 赤身露体、不穿衣服：大吉大利。
+  review: checked
+- id: zg-14-018
+  gloss_en: "A naked man: your path in life will open up."
+  gloss_zh: 梦见男子赤身裸体：命运亨通。
+  review: checked

@@ -1,0 +1,122 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { perspectiveLabels, sourceGroupOrder, url } from '../../lib/labels';
+import { sourceLink } from '../../lib/sources';
+
+const sources = await getCollection('sources');
+const symbols = await getCollection('symbols');
+
+// 反向索引：每个出处被哪些意象引用
+const usedBy = new Map<string, Set<string>>();
+for (const s of symbols) {
+  for (const p of Object.values(s.data.perspectives)) {
+    if (!p) continue;
+    for (const it of p.items) {
+      for (const ref of it.sources) {
+        if (!usedBy.has(ref.id.id)) usedBy.set(ref.id.id, new Set());
+        usedBy.get(ref.id.id)!.add(s.id);
+      }
+    }
+  }
+}
+const titleOf = new Map(symbols.map((s) => [s.id, s.data.title]));
+
+// “方法与说明”页直接引用的出处（不属于任何意象）
+const usedByAbout = new Set(['schredl-hofmann2003', 'domhoff-schneider2008', 'morewedge-norton2009']);
+
+const typeOrder = ['primary-text', 'commentary', 'translation', 'book', 'review', 'theory', 'article', 'dataset'];
+const sortSources = (a: (typeof sources)[number], b: (typeof sources)[number]) =>
+  typeOrder.indexOf(a.data.type) - typeOrder.indexOf(b.data.type) ||
+  a.data.short.localeCompare(b.data.short, 'zh-Hans');
+
+const typeLabels: Record<string, string> = {
+  'primary-text': '原文',
+  translation: '公有领域译本',
+  commentary: '注疏',
+  book: '学术专著',
+  article: '期刊论文',
+  review: '综述',
+  theory: '理论文章',
+  dataset: '数据集',
+};
+
+const groups = sourceGroupOrder
+  .map((k) => ({
+    key: k,
+    label: perspectiveLabels[k],
+    items: sources.filter((s) => s.data.perspective === k).sort(sortSources),
+  }))
+  .filter((g) => g.items.length > 0);
+---
+
+<Base title="参考文献" description="本站引用的全部原文、译本与研究文献，附版本、链接与版权状态。">
+  <div class="read">
+    <h1>参考文献</h1>
+    <p class="lead">共 {sources.length} 条。每条注明版本或 DOI、是否开放获取、本站为何可以引用，以及哪些意象用到了它。</p>
+    <nav aria-label="按视角跳转">
+      <ul class="toc">
+        {groups.map((g) => <li><a href={`#g-${g.key}`}>{g.label.name}（{g.items.length}）</a></li>)}
+      </ul>
+    </nav>
+    {
+      groups.map((g) => (
+        <section aria-labelledby={`g-${g.key}`}>
+          <h2 id={`g-${g.key}`}>
+            {g.label.name} <span class="nature">{g.label.nature}</span>
+          </h2>
+          <ol class="biblio">
+            {g.items.map((s) => {
+              const href = sourceLink(s);
+              const used = [...(usedBy.get(s.id) ?? [])];
+              return (
+                <li id={s.id} tabindex="-1">
+                  <p>{s.data.citation}</p>
+                  <p class="meta">
+                    {typeLabels[s.data.type]}
+                    {s.data.edition && <> · 版本：{s.data.edition}</>}
+                    {s.data.open_access && <> · 可免费阅读</>}
+                    {href && (
+                      <>
+                        {' · '}
+                        <a href={href} rel="noopener noreferrer">
+                          {s.data.doi ? `doi.org/${s.data.doi}` : new URL(href).host}
+                        </a>
+                      </>
+                    )}
+                    {s.data.doi && s.data.url && (
+                      <>
+                        {' · '}
+                        <a href={s.data.url} rel="noopener noreferrer">全文</a>
+                      </>
+                    )}
+                  </p>
+                  {s.data.method && <p class="meta">样本与方法：{s.data.method}</p>}
+                  <p class="meta">版权：{s.data.rights}</p>
+                  {(used.length > 0 || usedByAbout.has(s.id)) && (
+                    <p class="meta">
+                      用于：
+                      {used.map((id, i) => (
+                        <>
+                          {i > 0 && '、'}
+                          <a href={url(`symbols/${id}/`)}>{titleOf.get(id)}</a>
+                        </>
+                      ))}
+                      {usedByAbout.has(s.id) && (
+                        <>
+                          {used.length > 0 && '、'}
+                          <a href={url('about/#numbers')}>方法与说明</a>
+                        </>
+                      )}
+                    </p>
+                  )}
+                  <p class="meta">核对日期：{s.data.verified.toISOString().slice(0, 10)}</p>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      ))
+    }
+  </div>
+</Base>

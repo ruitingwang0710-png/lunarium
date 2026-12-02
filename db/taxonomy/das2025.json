@@ -1,0 +1,4643 @@
+{
+ "source": "das2025",
+ "total_reports": 44213,
+ "themes": [
+  {
+   "no": 0,
+   "name": "People and relationships",
+   "topics": 17,
+   "reports": 20786,
+   "dreamers": 17798
+  },
+  {
+   "no": 1,
+   "name": "Indoor locations",
+   "topics": 16,
+   "reports": 13890,
+   "dreamers": 11868
+  },
+  {
+   "no": 2,
+   "name": "Violence and death",
+   "topics": 15,
+   "reports": 8203,
+   "dreamers": 7523
+  },
+  {
+   "no": 3,
+   "name": "Mental reflection and interactions",
+   "topics": 18,
+   "reports": 6808,
+   "dreamers": 6157
+  },
+  {
+   "no": 4,
+   "name": "Feelings",
+   "topics": 16,
+   "reports": 6351,
+   "dreamers": 5907
+  },
+  {
+   "no": 5,
+   "name": "Sights and vision",
+   "topics": 11,
+   "reports": 6185,
+   "dreamers": 5548
+  },
+  {
+   "no": 6,
+   "name": "Animals",
+   "topics": 13,
+   "reports": 5546,
+   "dreamers": 5048
+  },
+  {
+   "no": 7,
+   "name": "Other topics (size, smell, apocalypse, etc.)",
+   "topics": 21,
+   "reports": 5475,
+   "dreamers": 5018
+  },
+  {
+   "no": 8,
+   "name": "Outdoor locations",
+   "topics": 6,
+   "reports": 5020,
+   "dreamers": 4539
+  },
+  {
+   "no": 9,
+   "name": "Personal objects",
+   "topics": 17,
+   "reports": 4639,
+   "dreamers": 4135
+  },
+  {
+   "no": 10,
+   "name": "School",
+   "topics": 3,
+   "reports": 3639,
+   "dreamers": 3352
+  },
+  {
+   "no": 11,
+   "name": "Movement and action",
+   "topics": 12,
+   "reports": 3457,
+   "dreamers": 3208
+  },
+  {
+   "no": 12,
+   "name": "Supernatural entities",
+   "topics": 11,
+   "reports": 3436,
+   "dreamers": 3173
+  },
+  {
+   "no": 13,
+   "name": "Sounds and lack thereof",
+   "topics": 7,
+   "reports": 3125,
+   "dreamers": 2892
+  },
+  {
+   "no": 14,
+   "name": "Media and tech",
+   "topics": 6,
+   "reports": 2970,
+   "dreamers": 2677
+  },
+  {
+   "no": 15,
+   "name": "Religious and spiritual",
+   "topics": 7,
+   "reports": 2859,
+   "dreamers": 2697
+  },
+  {
+   "no": 16,
+   "name": "Life events",
+   "topics": 6,
+   "reports": 2230,
+   "dreamers": 2134
+  },
+  {
+   "no": 17,
+   "name": "Human body, especially teeth and blood",
+   "topics": 5,
+   "reports": 2163,
+   "dreamers": 2055
+  },
+  {
+   "no": 18,
+   "name": "Work",
+   "topics": 1,
+   "reports": 1077,
+   "dreamers": 1024
+  },
+  {
+   "no": 19,
+   "name": "Weather, especially storms",
+   "topics": 3,
+   "reports": 1037,
+   "dreamers": 985
+  },
+  {
+   "no": 20,
+   "name": "Time, time travel and timelines",
+   "topics": 3,
+   "reports": 777,
+   "dreamers": 739
+  },
+  {
+   "no": 21,
+   "name": "Space",
+   "topics": 3,
+   "reports": 448,
+   "dreamers": 438
+  }
+ ],
+ "topics": [
+  {
+   "no": 0,
+   "words": [
+    "lady",
+    "face",
+    "looked",
+    "head",
+    "dress",
+    "tells",
+    "like",
+    "started",
+    "ask",
+    "talk"
+   ],
+   "reports": 13020,
+   "dreamers": 11356,
+   "theme": 0,
+   "motifs": []
+  },
+  {
+   "no": 2,
+   "words": [
+    "dream",
+    "girl-dream",
+    "dreamt",
+    "ve",
+    "stabbed",
+    "having-dreams",
+    "girlfriend",
+    "know",
+    "night-dream",
+    "life"
+   ],
+   "reports": 6785,
+   "dreamers": 6337,
+   "theme": 0,
+   "motifs": []
+  },
+  {
+   "no": 4,
+   "words": [
+    "lights",
+    "sun",
+    "pitch-black",
+    "wearing",
+    "colors",
+    "space",
+    "bright",
+    "beard",
+    "grey",
+    "looked"
+   ],
+   "reports": 4950,
+   "dreamers": 4488,
+   "theme": 5,
+   "motifs": [
+    "light",
+    "sun",
+    "clothes"
+   ]
+  },
+  {
+   "no": 5,
+   "words": [
+    "mall",
+    "restaurant",
+    "eating",
+    "ice-cream",
+    "place",
+    "grocery-store",
+    "taste",
+    "town",
+    "shops",
+    "supermarket"
+   ],
+   "reports": 4660,
+   "dreamers": 4114,
+   "theme": 1,
+   "motifs": [
+    "city",
+    "eating"
+   ]
+  },
+  {
+   "no": 7,
+   "words": [
+    "bus",
+    "driving",
+    "cars",
+    "train-station",
+    "trains",
+    "highway",
+    "parking",
+    "vehicle",
+    "ride",
+    "passenger-seat"
+   ],
+   "reports": 4291,
+   "dreamers": 3966,
+   "theme": 1,
+   "motifs": [
+    "car",
+    "train"
+   ]
+  },
+  {
+   "no": 8,
+   "words": [
+    "ex",
+    "years",
+    "dating",
+    "talk",
+    "crush",
+    "friend",
+    "relationships",
+    "kiss",
+    "married",
+    "high-school"
+   ],
+   "reports": 3786,
+   "dreamers": 3590,
+   "theme": 0,
+   "motifs": [
+    "ex"
+   ]
+  },
+  {
+   "no": 10,
+   "words": [
+    "kitten",
+    "lion",
+    "birds",
+    "owl",
+    "crow",
+    "barking",
+    "animal",
+    "pets",
+    "saw",
+    "fox"
+   ],
+   "reports": 3281,
+   "dreamers": 3060,
+   "theme": 6,
+   "motifs": [
+    "cat",
+    "big-cat",
+    "bird"
+   ]
+  },
+  {
+   "no": 11,
+   "words": [
+    "dreams-mean",
+    "staring",
+    "talk",
+    "people-dream",
+    "having-dreams",
+    "meaning-dreams",
+    "telling",
+    "laughed",
+    "know-dreams",
+    "guys"
+   ],
+   "reports": 3194,
+   "dreamers": 3018,
+   "theme": 0,
+   "motifs": []
+  },
+  {
+   "no": 12,
+   "words": [
+    "beach",
+    "ocean",
+    "swim",
+    "river",
+    "underwater",
+    "shore",
+    "dock",
+    "boats",
+    "aquarium",
+    "swimming-pool"
+   ],
+   "reports": 3119,
+   "dreamers": 2900,
+   "theme": 8,
+   "motifs": [
+    "water"
+   ]
+  },
+  {
+   "no": 13,
+   "words": [
+    "doors",
+    "house",
+    "rooms",
+    "mansion",
+    "hallway",
+    "open-door",
+    "buildings",
+    "lock-door",
+    "apartment",
+    "door-door"
+   ],
+   "reports": 2984,
+   "dreamers": 2741,
+   "theme": 1,
+   "motifs": [
+    "door",
+    "house"
+   ]
+  },
+  {
+   "no": 14,
+   "words": [
+    "death",
+    "died-dream",
+    "going-die",
+    "death-dream",
+    "dying-dream",
+    "ve-died",
+    "dreams-death",
+    "suicidal",
+    "dream-dead",
+    "dead-dream"
+   ],
+   "reports": 2825,
+   "dreamers": 2711,
+   "theme": 2,
+   "motifs": [
+    "death"
+   ]
+  },
+  {
+   "no": 15,
+   "words": [
+    "classroom",
+    "teachers",
+    "principal",
+    "student",
+    "grade",
+    "classmates",
+    "campus",
+    "schools",
+    "professor",
+    "elementary-school"
+   ],
+   "reports": 2769,
+   "dreamers": 2565,
+   "theme": 10,
+   "motifs": [
+    "school"
+   ]
+  },
+  {
+   "no": 16,
+   "words": [
+    "dream-dad",
+    "dad-dream",
+    "dream-mom",
+    "mom-dream",
+    "dreamt",
+    "deceased",
+    "dad-came",
+    "dads",
+    "stepdad",
+    "dreams"
+   ],
+   "reports": 2327,
+   "dreamers": 2197,
+   "theme": 0,
+   "motifs": [
+    "parents"
+   ]
+  },
+  {
+   "no": 19,
+   "words": [
+    "mum",
+    "aunt",
+    "mom-came",
+    "called-mom",
+    "family",
+    "calling",
+    "phone",
+    "tell-mom",
+    "door",
+    "room-mom"
+   ],
+   "reports": 1893,
+   "dreamers": 1793,
+   "theme": 0,
+   "motifs": [
+    "parents",
+    "family"
+   ]
+  },
+  {
+   "no": 20,
+   "words": [
+    "felt-real",
+    "dream-felt",
+    "real-dream",
+    "real-like",
+    "feel-real",
+    "just-felt",
+    "real-woke",
+    "real-feel",
+    "isn-real",
+    "dream-vivid"
+   ],
+   "reports": 1840,
+   "dreamers": 1769,
+   "theme": 4,
+   "motifs": []
+  },
+  {
+   "no": 25,
+   "words": [
+    "dream-ends",
+    "story",
+    "endings",
+    "recurring-theme",
+    "completely-different",
+    "dream",
+    "different-dream",
+    "remember-started",
+    "twist",
+    "similar"
+   ],
+   "reports": 1677,
+   "dreamers": 1584,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 26,
+   "words": [
+    "know-make",
+    "sure-don",
+    "know-think",
+    "know-sure",
+    "dont-know",
+    "clue",
+    "really-know",
+    "sure-think",
+    "know-knows",
+    "x200b"
+   ],
+   "reports": 1649,
+   "dreamers": 1580,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 27,
+   "words": [
+    "school-dream",
+    "dream-school",
+    "college",
+    "dream-high",
+    "elementary-school",
+    "graduated",
+    "classes",
+    "dreams",
+    "going-school",
+    "dream-started"
+   ],
+   "reports": 1632,
+   "dreamers": 1553,
+   "theme": 10,
+   "motifs": [
+    "school"
+   ]
+  },
+  {
+   "no": 28,
+   "words": [
+    "creature",
+    "bite",
+    "mouth",
+    "face",
+    "stared",
+    "kill",
+    "arm",
+    "claws",
+    "attacking",
+    "grabbed"
+   ],
+   "reports": 1621,
+   "dreamers": 1555,
+   "theme": 12,
+   "motifs": [
+    "monster"
+   ]
+  },
+  {
+   "no": 29,
+   "words": [
+    "path",
+    "garden",
+    "hills",
+    "plants",
+    "area",
+    "surrounded",
+    "grassy",
+    "fields",
+    "forests",
+    "beautiful"
+   ],
+   "reports": 1595,
+   "dreamers": 1494,
+   "theme": 8,
+   "motifs": [
+    "road",
+    "flower",
+    "mountain"
+   ]
+  },
+  {
+   "no": 31,
+   "words": [
+    "theater",
+    "anime",
+    "movie-like",
+    "tv",
+    "horror-movies",
+    "watching-movie",
+    "movie-dream",
+    "recording",
+    "seen",
+    "like-watching"
+   ],
+   "reports": 1544,
+   "dreamers": 1448,
+   "theme": 14,
+   "motifs": [
+    "screen"
+   ]
+  },
+  {
+   "no": 33,
+   "words": [
+    "dressed",
+    "mask",
+    "naked",
+    "clothing",
+    "dresses",
+    "suit",
+    "robes",
+    "outfit",
+    "wearing-black",
+    "costumes"
+   ],
+   "reports": 1415,
+   "dreamers": 1303,
+   "theme": 9,
+   "motifs": [
+    "clothes",
+    "naked"
+   ]
+  },
+  {
+   "no": 35,
+   "words": [
+    "blood",
+    "skin",
+    "humanoid",
+    "arms",
+    "finger",
+    "wound",
+    "body",
+    "cut",
+    "scar",
+    "claws"
+   ],
+   "reports": 1392,
+   "dreamers": 1331,
+   "theme": 17,
+   "motifs": [
+    "blood"
+   ]
+  },
+  {
+   "no": 36,
+   "words": [
+    "toilet",
+    "shower",
+    "restroom",
+    "bathrooms",
+    "use",
+    "peeing",
+    "public-bathroom",
+    "clean",
+    "sink",
+    "use-restroom"
+   ],
+   "reports": 1374,
+   "dreamers": 1301,
+   "theme": 1,
+   "motifs": [
+    "toilet",
+    "washing"
+   ]
+  },
+  {
+   "no": 37,
+   "words": [
+    "house-dream",
+    "dream-house",
+    "apartment",
+    "childhood-home",
+    "old-house",
+    "living",
+    "houses",
+    "home-dream",
+    "dream-old",
+    "dream-childhood"
+   ],
+   "reports": 1332,
+   "dreamers": 1290,
+   "theme": 1,
+   "motifs": [
+    "house",
+    "childhood-home"
+   ]
+  },
+  {
+   "no": 39,
+   "words": [
+    "woke-crying",
+    "started-crying",
+    "woke-tears",
+    "crying-dream",
+    "tears-eyes",
+    "bawling",
+    "wake-crying",
+    "uncontrollably",
+    "crying-like",
+    "crying-just"
+   ],
+   "reports": 1280,
+   "dreamers": 1250,
+   "theme": 4,
+   "motifs": [
+    "crying"
+   ]
+  },
+  {
+   "no": 40,
+   "words": [
+    "yeah",
+    "like-wtf",
+    "hell",
+    "like-fuck",
+    "holy",
+    "actual-fuck",
+    "oh-god",
+    "god",
+    "like-ok",
+    "seriously"
+   ],
+   "reports": 1250,
+   "dreamers": 1187,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 41,
+   "words": [
+    "singing",
+    "songs",
+    "lyrics",
+    "stage",
+    "concert",
+    "band",
+    "music-playing",
+    "radio",
+    "musical",
+    "playing-background"
+   ],
+   "reports": 1205,
+   "dreamers": 1127,
+   "theme": 13,
+   "motifs": [
+    "music"
+   ]
+  },
+  {
+   "no": 42,
+   "words": [
+    "elevator",
+    "stairs",
+    "floors",
+    "escalator",
+    "climb",
+    "staircases",
+    "doors",
+    "building",
+    "stairwell",
+    "wooden"
+   ],
+   "reports": 1152,
+   "dreamers": 1093,
+   "theme": 1,
+   "motifs": [
+    "stairs"
+   ]
+  },
+  {
+   "no": 43,
+   "words": [
+    "pistol",
+    "shooting",
+    "shot-head",
+    "shotgun",
+    "guns",
+    "pull-trigger",
+    "aim",
+    "ammo",
+    "shooter",
+    "hand"
+   ],
+   "reports": 1131,
+   "dreamers": 1104,
+   "theme": 2,
+   "motifs": [
+    "killing"
+   ]
+  },
+  {
+   "no": 44,
+   "words": [
+    "police",
+    "officer",
+    "officers",
+    "kidnapped",
+    "police-car",
+    "arrest",
+    "police-station",
+    "run",
+    "crime",
+    "policeman"
+   ],
+   "reports": 1102,
+   "dreamers": 1061,
+   "theme": 2,
+   "motifs": [
+    "prison",
+    "trapped"
+   ]
+  },
+  {
+   "no": 46,
+   "words": [
+    "nuke",
+    "war",
+    "fires",
+    "missile",
+    "smoke",
+    "distance",
+    "explosions",
+    "flame",
+    "fireworks",
+    "stove"
+   ],
+   "reports": 1082,
+   "dreamers": 1047,
+   "theme": 2,
+   "motifs": [
+    "war",
+    "fire"
+   ]
+  },
+  {
+   "no": 47,
+   "words": [
+    "new-job",
+    "boss",
+    "jobs",
+    "shift",
+    "work-dream",
+    "got-job",
+    "office",
+    "dream-working",
+    "used-work",
+    "nurse"
+   ],
+   "reports": 1077,
+   "dreamers": 1024,
+   "theme": 18,
+   "motifs": [
+    "work"
+   ]
+  },
+  {
+   "no": 48,
+   "words": [
+    "spider",
+    "maggots",
+    "batman",
+    "thanos",
+    "butterflies",
+    "insect",
+    "avengers",
+    "giant",
+    "hulk",
+    "mantis"
+   ],
+   "reports": 1076,
+   "dreamers": 1030,
+   "theme": 6,
+   "motifs": [
+    "spider",
+    "insects"
+   ]
+  },
+  {
+   "no": 49,
+   "words": [
+    "soldiers",
+    "hitler",
+    "russia",
+    "world-war",
+    "obama",
+    "dream",
+    "enemy",
+    "donald-trump",
+    "camp",
+    "group"
+   ],
+   "reports": 1062,
+   "dreamers": 1019,
+   "theme": 2,
+   "motifs": [
+    "war"
+   ]
+  },
+  {
+   "no": 50,
+   "words": [
+    "hospital",
+    "surgery",
+    "nurse",
+    "doctors",
+    "needle",
+    "syringe",
+    "arm",
+    "inject",
+    "appointment",
+    "operation"
+   ],
+   "reports": 1040,
+   "dreamers": 981,
+   "theme": 1,
+   "motifs": [
+    "illness"
+   ]
+  },
+  {
+   "no": 52,
+   "words": [
+    "asked-doing",
+    "tell",
+    "help",
+    "begged",
+    "said-just",
+    "annoyed",
+    "didn-want",
+    "explained",
+    "laughed",
+    "said-don"
+   ],
+   "reports": 1037,
+   "dreamers": 994,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 53,
+   "words": [
+    "know",
+    "okay",
+    "yeah",
+    "know-going",
+    "did",
+    "don-remember",
+    "need",
+    "don-worry",
+    "worry",
+    "hello"
+   ],
+   "reports": 1032,
+   "dreamers": 917,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 56,
+   "words": [
+    "phones",
+    "ringing",
+    "check-phone",
+    "battery",
+    "looking-phone",
+    "pocket",
+    "phone-started",
+    "use-phone",
+    "phone-dream",
+    "pull-phone"
+   ],
+   "reports": 966,
+   "dreamers": 933,
+   "theme": 9,
+   "motifs": [
+    "phone"
+   ]
+  },
+  {
+   "no": 57,
+   "words": [
+    "minecraft",
+    "games",
+    "vr",
+    "game-like",
+    "graphics",
+    "super-mario",
+    "haven-played",
+    "gta",
+    "wii",
+    "videogame"
+   ],
+   "reports": 957,
+   "dreamers": 880,
+   "theme": 14,
+   "motifs": [
+    "screen"
+   ]
+  },
+  {
+   "no": 59,
+   "words": [
+    "birth",
+    "babies",
+    "pregnancy",
+    "newborn",
+    "giving-birth",
+    "labor",
+    "twins",
+    "mother",
+    "hospital",
+    "care"
+   ],
+   "reports": 911,
+   "dreamers": 895,
+   "theme": 16,
+   "motifs": [
+    "baby",
+    "pregnancy"
+   ]
+  },
+  {
+   "no": 60,
+   "words": [
+    "flying",
+    "airport",
+    "helicopter",
+    "planes",
+    "crash",
+    "aircraft",
+    "pilot",
+    "able-fly",
+    "air",
+    "land"
+   ],
+   "reports": 895,
+   "dreamers": 873,
+   "theme": 1,
+   "motifs": [
+    "flying",
+    "plane"
+   ]
+  },
+  {
+   "no": 61,
+   "words": [
+    "don-want",
+    "needed",
+    "doing-don",
+    "remember-doing",
+    "didn",
+    "waste-time",
+    "flow",
+    "decided",
+    "think-doing",
+    "wouldn"
+   ],
+   "reports": 893,
+   "dreamers": 858,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 64,
+   "words": [
+    "feel-pain",
+    "painful",
+    "pain-dream",
+    "felt-pain",
+    "vomit",
+    "pain-just",
+    "excruciating",
+    "pain-like",
+    "hurt-dream",
+    "actually-feel"
+   ],
+   "reports": 807,
+   "dreamers": 783,
+   "theme": 4,
+   "motifs": []
+  },
+  {
+   "no": 66,
+   "words": [
+    "demons",
+    "devil",
+    "monster",
+    "demonic",
+    "possessed",
+    "entity",
+    "hell-dream",
+    "black-figure",
+    "satanic",
+    "nightmare"
+   ],
+   "reports": 776,
+   "dreamers": 759,
+   "theme": 15,
+   "motifs": [
+    "ghost",
+    "monster"
+   ]
+  },
+  {
+   "no": 67,
+   "words": [
+    "left",
+    "wanted-leave",
+    "time-leave",
+    "wanted-home",
+    "time-home",
+    "home-just",
+    "head-home",
+    "walked",
+    "leave-place",
+    "trying-leave"
+   ],
+   "reports": 751,
+   "dreamers": 723,
+   "theme": 11,
+   "motifs": [
+    "house"
+   ]
+  },
+  {
+   "no": 68,
+   "words": [
+    "church",
+    "cult",
+    "lot-people",
+    "dream-god",
+    "religion",
+    "christian",
+    "biblical",
+    "pope",
+    "ritual",
+    "greek"
+   ],
+   "reports": 747,
+   "dreamers": 724,
+   "theme": 15,
+   "motifs": [
+    "temple",
+    "divine"
+   ]
+  },
+  {
+   "no": 70,
+   "words": [
+    "demon",
+    "devil",
+    "demons",
+    "angel",
+    "demonic",
+    "entity",
+    "like-demon",
+    "soul",
+    "horns",
+    "voice"
+   ],
+   "reports": 729,
+   "dreamers": 708,
+   "theme": 15,
+   "motifs": [
+    "ghost",
+    "divine"
+   ]
+  },
+  {
+   "no": 72,
+   "words": [
+    "party",
+    "invited",
+    "having-party",
+    "brother",
+    "party-people",
+    "birthday-party",
+    "friends-family",
+    "party-house",
+    "members",
+    "friends-went"
+   ],
+   "reports": 716,
+   "dreamers": 684,
+   "theme": 16,
+   "motifs": [
+    "music",
+    "family"
+   ]
+  },
+  {
+   "no": 74,
+   "words": [
+    "pages",
+    "pen",
+    "ink",
+    "letters",
+    "notebook",
+    "piece-paper",
+    "stickers",
+    "reading",
+    "text",
+    "printed"
+   ],
+   "reports": 681,
+   "dreamers": 632,
+   "theme": 9,
+   "motifs": [
+    "writing"
+   ]
+  },
+  {
+   "no": 75,
+   "words": [
+    "relieved",
+    "felt-peace",
+    "happiness",
+    "felt-happy",
+    "felt-relief",
+    "happiest",
+    "feeling",
+    "excited",
+    "calm",
+    "relaxing"
+   ],
+   "reports": 649,
+   "dreamers": 638,
+   "theme": 4,
+   "motifs": [
+    "peace"
+   ]
+  },
+  {
+   "no": 76,
+   "words": [
+    "serial-killer",
+    "dream-killing",
+    "killed-dream",
+    "killers",
+    "recurring",
+    "murders",
+    "having-dreams",
+    "knife",
+    "ve",
+    "recurring-dream"
+   ],
+   "reports": 641,
+   "dreamers": 632,
+   "theme": 2,
+   "motifs": [
+    "killing"
+   ]
+  },
+  {
+   "no": 77,
+   "words": [
+    "voices",
+    "heard-voice",
+    "hear-voice",
+    "voice-head",
+    "voice-saying",
+    "whispers",
+    "voice-sounded",
+    "sounded-like",
+    "suddenly-heard",
+    "voice-like"
+   ],
+   "reports": 635,
+   "dreamers": 606,
+   "theme": 13,
+   "motifs": [
+    "voices"
+   ]
+  },
+  {
+   "no": 78,
+   "words": [
+    "giving-birth",
+    "dreamt",
+    "dream",
+    "twins",
+    "child-dream",
+    "having-dreams",
+    "boy",
+    "dream-having",
+    "vivid",
+    "night-dream"
+   ],
+   "reports": 627,
+   "dreamers": 619,
+   "theme": 16,
+   "motifs": [
+    "pregnancy"
+   ]
+  },
+  {
+   "no": 79,
+   "words": [
+    "rain",
+    "tornado",
+    "hurricane",
+    "started-raining",
+    "storms",
+    "weather",
+    "windy",
+    "thunderstorm",
+    "hail",
+    "cloud"
+   ],
+   "reports": 609,
+   "dreamers": 588,
+   "theme": 19,
+   "motifs": [
+    "rain",
+    "storm"
+   ]
+  },
+  {
+   "no": 80,
+   "words": [
+    "ex-boyfriend",
+    "dreams",
+    "having-dreams",
+    "relationship",
+    "years",
+    "ve-dreaming",
+    "recurring-dreams",
+    "week",
+    "dreamed",
+    "night-dream"
+   ],
+   "reports": 591,
+   "dreamers": 579,
+   "theme": 0,
+   "motifs": [
+    "ex",
+    "partner"
+   ]
+  },
+  {
+   "no": 81,
+   "words": [
+    "expression",
+    "tears",
+    "shock",
+    "nervous",
+    "depressed",
+    "look-face",
+    "rage",
+    "excited",
+    "smile",
+    "looks"
+   ],
+   "reports": 582,
+   "dreamers": 553,
+   "theme": 4,
+   "motifs": [
+    "crying"
+   ]
+  },
+  {
+   "no": 83,
+   "words": [
+    "tw",
+    "warning",
+    "nsfw",
+    "sexual-assault",
+    "content",
+    "sensitive",
+    "self-harm",
+    "topics",
+    "tagged",
+    "gross"
+   ],
+   "reports": 566,
+   "dreamers": 540,
+   "theme": 2,
+   "motifs": []
+  },
+  {
+   "no": 85,
+   "words": [
+    "continued-walking",
+    "continue",
+    "street",
+    "walk-home",
+    "decided-walk",
+    "walking-street",
+    "started-walk",
+    "walking-just",
+    "destination",
+    "went-outside"
+   ],
+   "reports": 560,
+   "dreamers": 536,
+   "theme": 11,
+   "motifs": [
+    "road",
+    "house"
+   ]
+  },
+  {
+   "no": 86,
+   "words": [
+    "huge",
+    "inches",
+    "like-size",
+    "big-small",
+    "taller",
+    "huge-like",
+    "sizes",
+    "feet-long",
+    "larger",
+    "tiny"
+   ],
+   "reports": 557,
+   "dreamers": 536,
+   "theme": 7,
+   "motifs": [
+    "size"
+   ]
+  },
+  {
+   "no": 87,
+   "words": [
+    "reflection",
+    "looked-mirror",
+    "looking-mirror",
+    "mirrors",
+    "mirror-saw",
+    "face",
+    "bathroom-mirror",
+    "bathroom-looked",
+    "distorted",
+    "seeing"
+   ],
+   "reports": 553,
+   "dreamers": 537,
+   "theme": 5,
+   "motifs": [
+    "mirror"
+   ]
+  },
+  {
+   "no": 88,
+   "words": [
+    "snakes",
+    "alligator",
+    "turtle",
+    "bite",
+    "python",
+    "tail",
+    "big",
+    "saw",
+    "afraid",
+    "pond"
+   ],
+   "reports": 544,
+   "dreamers": 532,
+   "theme": 6,
+   "motifs": [
+    "snake",
+    "turtle"
+   ]
+  },
+  {
+   "no": 89,
+   "words": [
+    "footsteps",
+    "ghost",
+    "noises",
+    "ringing",
+    "humming",
+    "sounded",
+    "heard-noise",
+    "started-hearing",
+    "feel-presence",
+    "ear"
+   ],
+   "reports": 535,
+   "dreamers": 525,
+   "theme": 13,
+   "motifs": [
+    "voices",
+    "ghost"
+   ]
+  },
+  {
+   "no": 90,
+   "words": [
+    "game-dream",
+    "dream-playing",
+    "vr",
+    "video-games",
+    "switch",
+    "super-mario",
+    "wii",
+    "game-like",
+    "played-game",
+    "characters"
+   ],
+   "reports": 517,
+   "dreamers": 495,
+   "theme": 14,
+   "motifs": [
+    "screen"
+   ]
+  },
+  {
+   "no": 92,
+   "words": [
+    "hugged",
+    "hug",
+    "kissed",
+    "arms",
+    "hugging",
+    "lap",
+    "wrapped",
+    "touching",
+    "held-hand",
+    "rubbed"
+   ],
+   "reports": 487,
+   "dreamers": 450,
+   "theme": 0,
+   "motifs": [
+    "hug",
+    "intimacy"
+   ]
+  },
+  {
+   "no": 95,
+   "words": [
+    "run",
+    "started-running",
+    "run-like",
+    "sprinting",
+    "just-running",
+    "ran-fast",
+    "jogging",
+    "running-like",
+    "like-running",
+    "try-run"
+   ],
+   "reports": 461,
+   "dreamers": 448,
+   "theme": 11,
+   "motifs": [
+    "running"
+   ]
+  },
+  {
+   "no": 96,
+   "words": [
+    "shadows",
+    "shadowy-figure",
+    "dark-figure",
+    "entity",
+    "standing",
+    "black-shadow",
+    "silhouette",
+    "saw-figure",
+    "corner-room",
+    "like-shadow"
+   ],
+   "reports": 456,
+   "dreamers": 448,
+   "theme": 12,
+   "motifs": [
+    "stranger"
+   ]
+  },
+  {
+   "no": 97,
+   "words": [
+    "zombies",
+    "zombie-apocalypse",
+    "outbreak",
+    "like-zombie",
+    "walking-dead",
+    "kill",
+    "bitten",
+    "horde",
+    "world",
+    "team"
+   ],
+   "reports": 456,
+   "dreamers": 441,
+   "theme": 12,
+   "motifs": [
+    "monster",
+    "apocalypse"
+   ]
+  },
+  {
+   "no": 98,
+   "words": [
+    "falling",
+    "hit-ground",
+    "fall-ground",
+    "let-fall",
+    "jumping",
+    "start-falling",
+    "air",
+    "fell-floor",
+    "railing",
+    "didn-fall"
+   ],
+   "reports": 447,
+   "dreamers": 437,
+   "theme": 11,
+   "motifs": [
+    "falling"
+   ]
+  },
+  {
+   "no": 99,
+   "words": [
+    "pov",
+    "3rd-person",
+    "person-perspective",
+    "person-view",
+    "camera",
+    "movie",
+    "person-point",
+    "person-watching",
+    "like-watching",
+    "switch"
+   ],
+   "reports": 439,
+   "dreamers": 431,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 100,
+   "words": [
+    "paralyzed",
+    "able",
+    "speak",
+    "couldn-speak",
+    "muscle",
+    "limbs",
+    "body-couldn",
+    "limp",
+    "arms-legs",
+    "weak"
+   ],
+   "reports": 436,
+   "dreamers": 423,
+   "theme": 13,
+   "motifs": [
+    "trapped"
+   ]
+  },
+  {
+   "no": 101,
+   "words": [
+    "passed-away",
+    "cancer",
+    "away-years",
+    "father-passed",
+    "grandma",
+    "context",
+    "covid",
+    "death",
+    "complications",
+    "2018"
+   ],
+   "reports": 430,
+   "dreamers": 419,
+   "theme": 2,
+   "motifs": [
+    "deceased",
+    "illness",
+    "parents"
+   ]
+  },
+  {
+   "no": 102,
+   "words": [
+    "timeline",
+    "time-travel",
+    "time-skip",
+    "like-time",
+    "time-jump",
+    "going-time",
+    "rewind",
+    "time-stopped",
+    "years-future",
+    "time-place"
+   ],
+   "reports": 429,
+   "dreamers": 407,
+   "theme": 20,
+   "motifs": [
+    "road"
+   ]
+  },
+  {
+   "no": 104,
+   "words": [
+    "snow",
+    "snowing",
+    "cold",
+    "winter",
+    "weather",
+    "road",
+    "boots",
+    "forest",
+    "layer",
+    "sliding"
+   ],
+   "reports": 405,
+   "dreamers": 392,
+   "theme": 19,
+   "motifs": [
+    "snow"
+   ]
+  },
+  {
+   "no": 105,
+   "words": [
+    "cave",
+    "tunnels",
+    "underground",
+    "tower",
+    "entrance",
+    "deeper",
+    "area",
+    "climbed",
+    "exploring",
+    "hidden"
+   ],
+   "reports": 400,
+   "dreamers": 388,
+   "theme": 8,
+   "motifs": []
+  },
+  {
+   "no": 106,
+   "words": [
+    "names",
+    "remember-faces",
+    "characters",
+    "man-woman",
+    "girl",
+    "actors",
+    "recognize",
+    "older",
+    "recall",
+    "dont"
+   ],
+   "reports": 396,
+   "dreamers": 391,
+   "theme": 0,
+   "motifs": []
+  },
+  {
+   "no": 107,
+   "words": [
+    "ll",
+    "nickname",
+    "named",
+    "mr",
+    "know-don",
+    "bob",
+    "remember",
+    "andrew",
+    "nick",
+    "ben"
+   ],
+   "reports": 394,
+   "dreamers": 385,
+   "theme": 0,
+   "motifs": []
+  },
+  {
+   "no": 108,
+   "words": [
+    "teeth",
+    "falling",
+    "tongue",
+    "pain",
+    "clenching",
+    "feel",
+    "blood",
+    "chewing",
+    "broken",
+    "hand"
+   ],
+   "reports": 387,
+   "dreamers": 379,
+   "theme": 17,
+   "motifs": [
+    "teeth",
+    "falling"
+   ]
+  },
+  {
+   "no": 109,
+   "words": [
+    "religious",
+    "atheist",
+    "catholic",
+    "supernatural",
+    "don-believe",
+    "bible",
+    "tarot",
+    "believer",
+    "jewish",
+    "muslim"
+   ],
+   "reports": 382,
+   "dreamers": 376,
+   "theme": 15,
+   "motifs": [
+    "divine"
+   ]
+  },
+  {
+   "no": 110,
+   "words": [
+    "hell",
+    "purgatory",
+    "afterlife",
+    "heaven-hell",
+    "reincarnated",
+    "souls",
+    "layer",
+    "life-death",
+    "consciousness",
+    "going"
+   ],
+   "reports": 374,
+   "dreamers": 371,
+   "theme": 15,
+   "motifs": [
+    "sky"
+   ]
+  },
+  {
+   "no": 111,
+   "words": [
+    "room-starts",
+    "walking",
+    "family",
+    "house-starts",
+    "home",
+    "starts-like",
+    "started-mom",
+    "basically-started",
+    "living-room",
+    "school"
+   ],
+   "reports": 372,
+   "dreamers": 366,
+   "theme": 7,
+   "motifs": [
+    "house",
+    "family"
+   ]
+  },
+  {
+   "no": 112,
+   "words": [
+    "really-cool",
+    "pretty",
+    "neat",
+    "thought-cool",
+    "pretty-interesting",
+    "really-funny",
+    "think-cool",
+    "entertaining",
+    "thought-funny",
+    "thought-kind"
+   ],
+   "reports": 369,
+   "dreamers": 356,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 114,
+   "words": [
+    "forest",
+    "field",
+    "grass",
+    "dream-starts",
+    "path",
+    "plants",
+    "pine-trees",
+    "meadow",
+    "wooded",
+    "yard"
+   ],
+   "reports": 357,
+   "dreamers": 346,
+   "theme": 8,
+   "motifs": [
+    "tree",
+    "harvest",
+    "grass"
+   ]
+  },
+  {
+   "no": 115,
+   "words": [
+    "crush",
+    "falling-love",
+    "fell-love",
+    "fall-love",
+    "dreams-love",
+    "romantic",
+    "crushes",
+    "recurring",
+    "relationships",
+    "school"
+   ],
+   "reports": 351,
+   "dreamers": 342,
+   "theme": 0,
+   "motifs": []
+  },
+  {
+   "no": 116,
+   "words": [
+    "universes",
+    "alternate-reality",
+    "different-dimension",
+    "travel",
+    "multiverse",
+    "worlds",
+    "version",
+    "realm",
+    "going-different",
+    "fourth"
+   ],
+   "reports": 349,
+   "dreamers": 338,
+   "theme": 1,
+   "motifs": [
+    "road"
+   ]
+  },
+  {
+   "no": 117,
+   "words": [
+    "sex-dream",
+    "sexual",
+    "wet-dream",
+    "dream-sex",
+    "having-sex",
+    "orgasm",
+    "dream",
+    "dreams-having",
+    "lucid",
+    "dream-does"
+   ],
+   "reports": 341,
+   "dreamers": 335,
+   "theme": 0,
+   "motifs": [
+    "intimacy"
+   ]
+  },
+  {
+   "no": 118,
+   "words": [
+    "apocalyptic",
+    "dream-end",
+    "world-dreams",
+    "earth",
+    "world-end",
+    "night-dream",
+    "going-end",
+    "night",
+    "universe",
+    "having-dreams"
+   ],
+   "reports": 339,
+   "dreamers": 331,
+   "theme": 7,
+   "motifs": [
+    "apocalypse"
+   ]
+  },
+  {
+   "no": 119,
+   "words": [
+    "wasn-scary",
+    "scary-just",
+    "frightening",
+    "scariest",
+    "unnerving",
+    "scary-like",
+    "alarming",
+    "absolutely-terrifying",
+    "honestly",
+    "pretty"
+   ],
+   "reports": 338,
+   "dreamers": 333,
+   "theme": 4,
+   "motifs": [
+    "fear"
+   ]
+  },
+  {
+   "no": 120,
+   "words": [
+    "said-yes",
+    "respond",
+    "didn-answer",
+    "yes-did",
+    "answers",
+    "yes-ve",
+    "immediately-said",
+    "happened-said",
+    "commented",
+    "confidence"
+   ],
+   "reports": 335,
+   "dreamers": 319,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 121,
+   "words": [
+    "silent",
+    "sound",
+    "went-silent",
+    "eerily",
+    "couldn-hear",
+    "quieter",
+    "entire",
+    "birds",
+    "room",
+    "audience"
+   ],
+   "reports": 331,
+   "dreamers": 322,
+   "theme": 13,
+   "motifs": []
+  },
+  {
+   "no": 122,
+   "words": [
+    "know-knew",
+    "knew-didn",
+    "knew-don",
+    "known",
+    "just-know",
+    "know-said",
+    "know-reason",
+    "actually-know",
+    "knowledge",
+    "know-time"
+   ],
+   "reports": 331,
+   "dreamers": 328,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 124,
+   "words": [
+    "lungs",
+    "couldn-breathe",
+    "like-couldn",
+    "heart",
+    "suffocating",
+    "throat",
+    "able-breathe",
+    "holding-breath",
+    "feel-like",
+    "breathed"
+   ],
+   "reports": 327,
+   "dreamers": 321,
+   "theme": 11,
+   "motifs": []
+  },
+  {
+   "no": 125,
+   "words": [
+    "aliens",
+    "invasion",
+    "grey",
+    "race",
+    "invaded",
+    "old-man",
+    "government",
+    "sanctuary",
+    "contact",
+    "mars"
+   ],
+   "reports": 319,
+   "dreamers": 311,
+   "theme": 12,
+   "motifs": [
+    "monster"
+   ]
+  },
+  {
+   "no": 127,
+   "words": [
+    "matter",
+    "case",
+    "know-isn",
+    "mattered",
+    "doesn",
+    "wasn-wasn",
+    "really-matter",
+    "don-think",
+    "importance",
+    "like-mix"
+   ],
+   "reports": 307,
+   "dreamers": 299,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 128,
+   "words": [
+    "remove",
+    "string",
+    "try-pull",
+    "tugged",
+    "pry",
+    "stuck",
+    "peel",
+    "arm",
+    "hard",
+    "eventually"
+   ],
+   "reports": 306,
+   "dreamers": 298,
+   "theme": 11,
+   "motifs": []
+  },
+  {
+   "no": 129,
+   "words": [
+    "ve-felt",
+    "felt-feeling",
+    "feeling-felt",
+    "haven-felt",
+    "felt-really",
+    "feeling-ve",
+    "know-felt",
+    "did-feel",
+    "indescribable",
+    "like-feeling"
+   ],
+   "reports": 304,
+   "dreamers": 299,
+   "theme": 4,
+   "motifs": []
+  },
+  {
+   "no": 130,
+   "words": [
+    "teeth",
+    "tooth",
+    "falling",
+    "gums",
+    "clenching",
+    "having-dreams",
+    "common",
+    "chewing",
+    "recurring-dream",
+    "like-teeth"
+   ],
+   "reports": 299,
+   "dreamers": 295,
+   "theme": 17,
+   "motifs": [
+    "teeth",
+    "falling"
+   ]
+  },
+  {
+   "no": 132,
+   "words": [
+    "feel-right",
+    "felt-wrong",
+    "wasn-right",
+    "feel",
+    "somethings",
+    "like-wrong",
+    "red-flags",
+    "doesn",
+    "realize-wrong",
+    "notice"
+   ],
+   "reports": 294,
+   "dreamers": 291,
+   "theme": 4,
+   "motifs": []
+  },
+  {
+   "no": 133,
+   "words": [
+    "blood",
+    "like-blood",
+    "covered-blood",
+    "splatter",
+    "axe",
+    "dripping",
+    "tub",
+    "orange-juice",
+    "cleaning",
+    "saw-blood"
+   ],
+   "reports": 294,
+   "dreamers": 289,
+   "theme": 17,
+   "motifs": [
+    "blood"
+   ]
+  },
+  {
+   "no": 134,
+   "words": [
+    "shocked",
+    "shock",
+    "surprise",
+    "disbelief",
+    "taken-aback",
+    "aback",
+    "quite",
+    "happened-weeks",
+    "morning-dreamt",
+    "matter-fact"
+   ],
+   "reports": 281,
+   "dreamers": 270,
+   "theme": 4,
+   "motifs": []
+  },
+  {
+   "no": 135,
+   "words": [
+    "control",
+    "couldn-control",
+    "control-body",
+    "hopeless",
+    "lost",
+    "eventually-gave",
+    "actions",
+    "situation-just",
+    "lose-control",
+    "feel-like"
+   ],
+   "reports": 280,
+   "dreamers": 276,
+   "theme": 11,
+   "motifs": []
+  },
+  {
+   "no": 136,
+   "words": [
+    "crying",
+    "gasped",
+    "terrified",
+    "fear",
+    "looked-scared",
+    "expression",
+    "disbelief",
+    "filled-fear",
+    "people-faces",
+    "home-looked"
+   ],
+   "reports": 274,
+   "dreamers": 264,
+   "theme": 4,
+   "motifs": [
+    "crying",
+    "fear"
+   ]
+  },
+  {
+   "no": 137,
+   "words": [
+    "powers",
+    "abilities",
+    "superpowers",
+    "telekinesis",
+    "fly",
+    "transformation",
+    "realm",
+    "extraordinary",
+    "supernatural",
+    "infinite"
+   ],
+   "reports": 271,
+   "dreamers": 266,
+   "theme": 15,
+   "motifs": []
+  },
+  {
+   "no": 139,
+   "words": [
+    "lied",
+    "did-don",
+    "wish",
+    "don-just",
+    "sir",
+    "know-don",
+    "know-just",
+    "maybe-im",
+    "think-wasn",
+    "guess-did"
+   ],
+   "reports": 267,
+   "dreamers": 259,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 140,
+   "words": [
+    "blinded",
+    "vision-blurry",
+    "blur",
+    "recite",
+    "fades",
+    "went-black",
+    "ritual",
+    "sight",
+    "like-eyes",
+    "distorted"
+   ],
+   "reports": 264,
+   "dreamers": 258,
+   "theme": 5,
+   "motifs": []
+  },
+  {
+   "no": 141,
+   "words": [
+    "hid",
+    "closet",
+    "stairs",
+    "underneath",
+    "fast",
+    "ran-room",
+    "house",
+    "corner",
+    "hiding-spot",
+    "place-hide"
+   ],
+   "reports": 263,
+   "dreamers": 256,
+   "theme": 11,
+   "motifs": [
+    "hiding",
+    "stairs"
+   ]
+  },
+  {
+   "no": 142,
+   "words": [
+    "look-like",
+    "hair",
+    "skinny",
+    "face",
+    "body",
+    "obese",
+    "remember-looking",
+    "ugly",
+    "female",
+    "real"
+   ],
+   "reports": 257,
+   "dreamers": 247,
+   "theme": 7,
+   "motifs": [
+    "hair"
+   ]
+  },
+  {
+   "no": 143,
+   "words": [
+    "boxes",
+    "necklace",
+    "rings",
+    "cardboard-box",
+    "christmas",
+    "display",
+    "stuffed-animals",
+    "letters",
+    "collected",
+    "dozen"
+   ],
+   "reports": 252,
+   "dreamers": 246,
+   "theme": 9,
+   "motifs": [
+    "jewelry"
+   ]
+  },
+  {
+   "no": 144,
+   "words": [
+    "escape",
+    "escaped",
+    "way-escape",
+    "managed-escape",
+    "trying-escape",
+    "able-escape",
+    "manage",
+    "break-free",
+    "couldn",
+    "broke-free"
+   ],
+   "reports": 249,
+   "dreamers": 240,
+   "theme": 11,
+   "motifs": []
+  },
+  {
+   "no": 145,
+   "words": [
+    "shoes",
+    "pair",
+    "barefoot",
+    "sock",
+    "wear",
+    "flip",
+    "rack",
+    "rubber",
+    "vans",
+    "white"
+   ],
+   "reports": 244,
+   "dreamers": 239,
+   "theme": 9,
+   "motifs": [
+    "shoes"
+   ]
+  },
+  {
+   "no": 146,
+   "words": [
+    "crystals",
+    "statues",
+    "stone",
+    "gems",
+    "shapes",
+    "diamonds",
+    "structure",
+    "carving",
+    "cubes",
+    "infinity"
+   ],
+   "reports": 244,
+   "dreamers": 233,
+   "theme": 9,
+   "motifs": [
+    "stone"
+   ]
+  },
+  {
+   "no": 147,
+   "words": [
+    "911",
+    "dial",
+    "emergency",
+    "ambulance",
+    "calling",
+    "services",
+    "help",
+    "cell-phone",
+    "button",
+    "phone-tried"
+   ],
+   "reports": 242,
+   "dreamers": 237,
+   "theme": 1,
+   "motifs": []
+  },
+  {
+   "no": 151,
+   "words": [
+    "plan",
+    "care",
+    "notices",
+    "did-just",
+    "don-think",
+    "know-did",
+    "paid",
+    "know-don",
+    "just-don",
+    "weren"
+   ],
+   "reports": 231,
+   "dreamers": 228,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 153,
+   "words": [
+    "thousands",
+    "total",
+    "maybe-20",
+    "voodoo",
+    "haircut",
+    "counted",
+    "collected",
+    "teams",
+    "rolls",
+    "money"
+   ],
+   "reports": 228,
+   "dreamers": 223,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 156,
+   "words": [
+    "rape",
+    "sexually-assaulted",
+    "abuse",
+    "nightmares",
+    "dreamt",
+    "sex",
+    "having-dreams",
+    "nsfw",
+    "trigger-warning",
+    "reoccurring"
+   ],
+   "reports": 225,
+   "dreamers": 218,
+   "theme": 2,
+   "motifs": []
+  },
+  {
+   "no": 158,
+   "words": [
+    "jail",
+    "dream",
+    "court",
+    "police-car",
+    "prisoner",
+    "held-hostage",
+    "swat",
+    "kidnapping",
+    "night",
+    "criminal"
+   ],
+   "reports": 224,
+   "dreamers": 222,
+   "theme": 2,
+   "motifs": [
+    "prison",
+    "car"
+   ]
+  },
+  {
+   "no": 159,
+   "words": [
+    "sun",
+    "earth",
+    "eclipse",
+    "phases",
+    "dragon",
+    "blood-red",
+    "looked-sky",
+    "stars",
+    "orbit",
+    "horizon"
+   ],
+   "reports": 222,
+   "dreamers": 219,
+   "theme": 21,
+   "motifs": [
+    "sun"
+   ]
+  },
+  {
+   "no": 160,
+   "words": [
+    "felt-sad",
+    "kind-sad",
+    "feel-sad",
+    "distraught",
+    "depressed",
+    "saddened",
+    "felt",
+    "pretty",
+    "incredibly",
+    "heavy"
+   ],
+   "reports": 222,
+   "dreamers": 222,
+   "theme": 4,
+   "motifs": []
+  },
+  {
+   "no": 161,
+   "words": [
+    "confused-just",
+    "im",
+    "kinda-confused",
+    "just-really",
+    "feeling-confused",
+    "confused-don",
+    "baffled",
+    "lost",
+    "confused-hell",
+    "conflicted"
+   ],
+   "reports": 220,
+   "dreamers": 218,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 163,
+   "words": [
+    "backpack",
+    "bags",
+    "suitcase",
+    "packing",
+    "realized-forgot",
+    "shopping",
+    "basket",
+    "patio",
+    "belongings",
+    "new-things"
+   ],
+   "reports": 214,
+   "dreamers": 209,
+   "theme": 9,
+   "motifs": []
+  },
+  {
+   "no": 164,
+   "words": [
+    "knives",
+    "axe",
+    "pocket-knife",
+    "kitchen",
+    "grab",
+    "hand",
+    "weapons",
+    "carrying",
+    "grip",
+    "run-upstairs"
+   ],
+   "reports": 214,
+   "dreamers": 213,
+   "theme": 9,
+   "motifs": [
+    "weapon",
+    "kitchen"
+   ]
+  },
+  {
+   "no": 165,
+   "words": [
+    "time-travel",
+    "dream-world",
+    "universes",
+    "dream-time",
+    "dream-universe",
+    "dimension",
+    "alternate-reality",
+    "worlds",
+    "dreaming",
+    "past-dream"
+   ],
+   "reports": 212,
+   "dreamers": 208,
+   "theme": 20,
+   "motifs": [
+    "road"
+   ]
+  },
+  {
+   "no": 166,
+   "words": [
+    "apocalypse",
+    "world-end",
+    "cosmic",
+    "event",
+    "coming-end",
+    "news",
+    "august",
+    "beginning",
+    "know-big",
+    "planet"
+   ],
+   "reports": 211,
+   "dreamers": 210,
+   "theme": 7,
+   "motifs": [
+    "apocalypse"
+   ]
+  },
+  {
+   "no": 169,
+   "words": [
+    "versions",
+    "different-person",
+    "identity",
+    "perfect",
+    "adult",
+    "understand",
+    "like-wasn",
+    "appearance",
+    "character",
+    "different-stages"
+   ],
+   "reports": 205,
+   "dreamers": 200,
+   "theme": 0,
+   "motifs": []
+  },
+  {
+   "no": 170,
+   "words": [
+    "portals",
+    "dimension",
+    "tunnel",
+    "hell",
+    "magic",
+    "rv",
+    "fly",
+    "shaped",
+    "travel",
+    "tube"
+   ],
+   "reports": 205,
+   "dreamers": 198,
+   "theme": 1,
+   "motifs": []
+  },
+  {
+   "no": 172,
+   "words": [
+    "upset",
+    "angry",
+    "livid",
+    "got-pissed",
+    "angrier",
+    "irritated",
+    "frustration",
+    "got-really",
+    "anger",
+    "started-crying"
+   ],
+   "reports": 202,
+   "dreamers": 201,
+   "theme": 4,
+   "motifs": []
+  },
+  {
+   "no": 173,
+   "words": [
+    "gay",
+    "trans",
+    "gender",
+    "feminine",
+    "sex",
+    "dream-girl",
+    "dreams",
+    "night-dream",
+    "guy-dream",
+    "dream-thinking"
+   ],
+   "reports": 199,
+   "dreamers": 195,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 174,
+   "words": [
+    "disappeared",
+    "went-look",
+    "window",
+    "lost",
+    "search",
+    "saw-eyes",
+    "room-couldn",
+    "wii",
+    "man",
+    "house-trying"
+   ],
+   "reports": 199,
+   "dreamers": 199,
+   "theme": 5,
+   "motifs": [
+    "lost"
+   ]
+  },
+  {
+   "no": 175,
+   "words": [
+    "couldn-just",
+    "couldn-time",
+    "couldn-didn",
+    "know-able",
+    "couldn-thing",
+    "doubted",
+    "remember-knowing",
+    "saying-couldn",
+    "concentrate",
+    "reddit-post"
+   ],
+   "reports": 198,
+   "dreamers": 194,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 176,
+   "words": [
+    "horse",
+    "goats",
+    "brown",
+    "granny",
+    "wizard",
+    "barn",
+    "saw",
+    "transformed",
+    "fence",
+    "rope"
+   ],
+   "reports": 197,
+   "dreamers": 196,
+   "theme": 6,
+   "motifs": [
+    "horse",
+    "sheep",
+    "ancestors"
+   ]
+  },
+  {
+   "no": 177,
+   "words": [
+    "projector",
+    "remote",
+    "screen",
+    "television",
+    "keyboard",
+    "monitor",
+    "device",
+    "box",
+    "projection",
+    "table"
+   ],
+   "reports": 195,
+   "dreamers": 189,
+   "theme": 9,
+   "motifs": [
+    "screen"
+   ]
+  },
+  {
+   "no": 178,
+   "words": [
+    "dragon",
+    "chinese",
+    "bearded",
+    "red",
+    "egg",
+    "scales",
+    "shape",
+    "battle",
+    "lava",
+    "large"
+   ],
+   "reports": 190,
+   "dreamers": 164,
+   "theme": 12,
+   "motifs": [
+    "dragon"
+   ]
+  },
+  {
+   "no": 180,
+   "words": [
+    "dolls",
+    "porcelain",
+    "voodoo",
+    "haunted",
+    "chucky",
+    "look",
+    "shelf",
+    "features",
+    "dots",
+    "room"
+   ],
+   "reports": 189,
+   "dreamers": 185,
+   "theme": 9,
+   "motifs": [
+    "ghost"
+   ]
+  },
+  {
+   "no": 181,
+   "words": [
+    "started-normal",
+    "normal-like",
+    "normal-looked",
+    "completely-normal",
+    "normal-life",
+    "going-normal",
+    "normal-time",
+    "things-normal",
+    "felt-normal",
+    "acted-like"
+   ],
+   "reports": 189,
+   "dreamers": 185,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 182,
+   "words": [
+    "speak",
+    "couldn-speak",
+    "mouth",
+    "whisper",
+    "able-talk",
+    "like-voice",
+    "hear-voice",
+    "say-words",
+    "able-say",
+    "talking-couldn"
+   ],
+   "reports": 187,
+   "dreamers": 184,
+   "theme": 13,
+   "motifs": [
+    "voices"
+   ]
+  },
+  {
+   "no": 184,
+   "words": [
+    "alien",
+    "invasion",
+    "abducted",
+    "jar",
+    "dream-dreamed",
+    "ships",
+    "vivid-dream",
+    "grey",
+    "remember-wanted",
+    "technology"
+   ],
+   "reports": 185,
+   "dreamers": 183,
+   "theme": 12,
+   "motifs": [
+    "monster",
+    "trapped"
+   ]
+  },
+  {
+   "no": 186,
+   "words": [
+    "relationship",
+    "brother",
+    "mother-father",
+    "wife",
+    "best-friends",
+    "couples",
+    "assumed",
+    "divorced",
+    "grandmother",
+    "fell-love"
+   ],
+   "reports": 183,
+   "dreamers": 181,
+   "theme": 0,
+   "motifs": [
+    "family",
+    "parents",
+    "partner"
+   ]
+  },
+  {
+   "no": 187,
+   "words": [
+    "noon",
+    "00am",
+    "early-morning",
+    "evening",
+    "looked-time",
+    "late",
+    "daylight",
+    "dark",
+    "05",
+    "24"
+   ],
+   "reports": 182,
+   "dreamers": 181,
+   "theme": 20,
+   "motifs": []
+  },
+  {
+   "no": 188,
+   "words": [
+    "smell",
+    "smelled-like",
+    "rot",
+    "disgusting",
+    "lingered",
+    "smelt",
+    "burning",
+    "rotten",
+    "blood",
+    "like-death"
+   ],
+   "reports": 180,
+   "dreamers": 176,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 189,
+   "words": [
+    "robots",
+    "ai",
+    "giant",
+    "colony",
+    "suits",
+    "operator",
+    "sentient",
+    "resembling",
+    "skills",
+    "arms-legs"
+   ],
+   "reports": 180,
+   "dreamers": 176,
+   "theme": 12,
+   "motifs": [
+    "size"
+   ]
+  },
+  {
+   "no": 190,
+   "words": [
+    "party",
+    "party-dream",
+    "dream-party",
+    "dinner",
+    "birthday-party",
+    "dream-house",
+    "dream-friends",
+    "family",
+    "party-house",
+    "event"
+   ],
+   "reports": 179,
+   "dreamers": 179,
+   "theme": 16,
+   "motifs": [
+    "music",
+    "eating"
+   ]
+  },
+  {
+   "no": 191,
+   "words": [
+    "bear",
+    "polar",
+    "fence",
+    "started-chasing",
+    "hind-legs",
+    "mauled",
+    "large-brown",
+    "fur",
+    "aggressive",
+    "forest"
+   ],
+   "reports": 179,
+   "dreamers": 178,
+   "theme": 6,
+   "motifs": [
+    "bear",
+    "chased"
+   ]
+  },
+  {
+   "no": 192,
+   "words": [
+    "zombie-apocalypse",
+    "zombies",
+    "outbreak",
+    "walking-dead",
+    "recurring",
+    "worm",
+    "like-zombie",
+    "nightmares",
+    "night",
+    "dream-lately"
+   ],
+   "reports": 177,
+   "dreamers": 173,
+   "theme": 12,
+   "motifs": [
+    "monster",
+    "apocalypse",
+    "death"
+   ]
+  },
+  {
+   "no": 193,
+   "words": [
+    "counting",
+    "lottery",
+    "significance",
+    "noticed",
+    "letters",
+    "left-right",
+    "formula",
+    "head-woke",
+    "random",
+    "repetitive"
+   ],
+   "reports": 174,
+   "dreamers": 170,
+   "theme": 9,
+   "motifs": [
+    "money"
+   ]
+  },
+  {
+   "no": 194,
+   "words": [
+    "guilt",
+    "felt-guilty",
+    "feel-guilty",
+    "remorse",
+    "felt-intense",
+    "felt-kind",
+    "confess",
+    "feel-really",
+    "started-feel",
+    "immediately"
+   ],
+   "reports": 165,
+   "dreamers": 164,
+   "theme": 4,
+   "motifs": []
+  },
+  {
+   "no": 195,
+   "words": [
+    "make-sense",
+    "makes",
+    "logic",
+    "sense-like",
+    "don-understand",
+    "logically",
+    "sense-just",
+    "sense-don",
+    "comprehend",
+    "don-make"
+   ],
+   "reports": 164,
+   "dreamers": 163,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 197,
+   "words": [
+    "ghosts",
+    "haunted",
+    "like-ghost",
+    "saw",
+    "interpretation",
+    "spirits",
+    "climbing-stairs",
+    "russian",
+    "doorway",
+    "house"
+   ],
+   "reports": 157,
+   "dreamers": 154,
+   "theme": 12,
+   "motifs": [
+    "ghost"
+   ]
+  },
+  {
+   "no": 198,
+   "words": [
+    "wedding",
+    "ceremony",
+    "aisle",
+    "venue",
+    "church",
+    "party",
+    "suits",
+    "crowd",
+    "attend",
+    "hall"
+   ],
+   "reports": 157,
+   "dreamers": 152,
+   "theme": 16,
+   "motifs": [
+    "wedding"
+   ]
+  },
+  {
+   "no": 199,
+   "words": [
+    "describing",
+    "hard",
+    "try-best",
+    "properly",
+    "ll",
+    "forms",
+    "way",
+    "really-know",
+    "sorry",
+    "know-like"
+   ],
+   "reports": 155,
+   "dreamers": 150,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 201,
+   "words": [
+    "panic",
+    "panicking",
+    "panicked",
+    "started-panic",
+    "frantic",
+    "mode",
+    "dazed",
+    "started-started",
+    "thinking-time",
+    "panic-just"
+   ],
+   "reports": 151,
+   "dreamers": 149,
+   "theme": 4,
+   "motifs": [
+    "fear"
+   ]
+  },
+  {
+   "no": 202,
+   "words": [
+    "wooden",
+    "driving",
+    "bridges",
+    "unfinished",
+    "george",
+    "walk",
+    "flooded",
+    "san-francisco",
+    "overpass",
+    "crack"
+   ],
+   "reports": 150,
+   "dreamers": 148,
+   "theme": 8,
+   "motifs": [
+    "car",
+    "bridge"
+   ]
+  },
+  {
+   "no": 203,
+   "words": [
+    "wolf",
+    "pack",
+    "grey",
+    "attack",
+    "forest",
+    "chased",
+    "saw",
+    "howling",
+    "barking",
+    "doll"
+   ],
+   "reports": 150,
+   "dreamers": 146,
+   "theme": 6,
+   "motifs": [
+    "wolf",
+    "killing"
+   ]
+  },
+  {
+   "no": 205,
+   "words": [
+    "fight",
+    "vs",
+    "duel",
+    "eachother",
+    "battles",
+    "machete",
+    "fists",
+    "fighter",
+    "godzilla",
+    "scene"
+   ],
+   "reports": 149,
+   "dreamers": 141,
+   "theme": 2,
+   "motifs": [
+    "fight"
+   ]
+  },
+  {
+   "no": 206,
+   "words": [
+    "coincidence",
+    "connection",
+    "thought",
+    "uncanny",
+    "probably",
+    "pok",
+    "thanos",
+    "represents",
+    "really-weird",
+    "meaning"
+   ],
+   "reports": 148,
+   "dreamers": 147,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 207,
+   "words": [
+    "scene-changed",
+    "things-changed",
+    "switched",
+    "shifting",
+    "change-like",
+    "things-started",
+    "war",
+    "atmosphere",
+    "reason-stopped",
+    "happened-exactly"
+   ],
+   "reports": 148,
+   "dreamers": 148,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 209,
+   "words": [
+    "violent",
+    "disturbing",
+    "dreams-past",
+    "weird-dreams",
+    "vivid-dreams",
+    "having-dreams",
+    "dreams-like",
+    "experienced",
+    "dreams-lately",
+    "frequently-dreams"
+   ],
+   "reports": 146,
+   "dreamers": 145,
+   "theme": 2,
+   "motifs": []
+  },
+  {
+   "no": 211,
+   "words": [
+    "faded-away",
+    "existence",
+    "outline",
+    "suddenly-felt",
+    "fades",
+    "disappear",
+    "chaos",
+    "disappeared-air",
+    "kitchen-island",
+    "suddenly-disappeared"
+   ],
+   "reports": 144,
+   "dreamers": 140,
+   "theme": 5,
+   "motifs": []
+  },
+  {
+   "no": 212,
+   "words": [
+    "stared",
+    "head-looked",
+    "looked-eyes",
+    "looking-direction",
+    "creepy-smile",
+    "kept-staring",
+    "blinking",
+    "turned-head",
+    "like-looking",
+    "head-just"
+   ],
+   "reports": 142,
+   "dreamers": 134,
+   "theme": 5,
+   "motifs": []
+  },
+  {
+   "no": 213,
+   "words": [
+    "cheating",
+    "having-dreams",
+    "dream-boyfriend",
+    "relationship",
+    "reoccurring-dreams",
+    "night-dream",
+    "feel-guilty",
+    "having-reoccurring",
+    "irl-boyfriend",
+    "months"
+   ],
+   "reports": 141,
+   "dreamers": 140,
+   "theme": 0,
+   "motifs": [
+    "cheating",
+    "partner"
+   ]
+  },
+  {
+   "no": 214,
+   "words": [
+    "chaos",
+    "disaster",
+    "mess",
+    "society",
+    "world",
+    "feel-calm",
+    "life-isn",
+    "started-happen",
+    "stricken",
+    "compete"
+   ],
+   "reports": 140,
+   "dreamers": 138,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 215,
+   "words": [
+    "blurry",
+    "quality",
+    "picture",
+    "coated",
+    "film",
+    "10-meters",
+    "vivid-long",
+    "telescope",
+    "crop",
+    "things-little"
+   ],
+   "reports": 140,
+   "dreamers": 137,
+   "theme": 5,
+   "motifs": [
+    "clothes"
+   ]
+  },
+  {
+   "no": 216,
+   "words": [
+    "dream-like",
+    "like-ve",
+    "haven-dream",
+    "like-long",
+    "time-ve",
+    "dreams-like",
+    "dreamed-like",
+    "kind-dream",
+    "dream-years",
+    "ve-dreamed"
+   ],
+   "reports": 139,
+   "dreamers": 136,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 217,
+   "words": [
+    "miss",
+    "say-love",
+    "loved",
+    "dearly",
+    "unfold",
+    "love-know",
+    "daddy",
+    "potential",
+    "fear-going",
+    "happy-sad"
+   ],
+   "reports": 136,
+   "dreamers": 134,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 218,
+   "words": [
+    "remember-saying",
+    "said-words",
+    "understand",
+    "mumbling",
+    "saying-don",
+    "keeps-repeating",
+    "saying-thing",
+    "kept-saying",
+    "michigan",
+    "sounded-like"
+   ],
+   "reports": 136,
+   "dreamers": 135,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 219,
+   "words": [
+    "cartoon",
+    "documentary",
+    "girl-guy",
+    "lisa",
+    "main-character",
+    "gt",
+    "group",
+    "kids",
+    "shit-remember",
+    "movie-started"
+   ],
+   "reports": 136,
+   "dreamers": 130,
+   "theme": 14,
+   "motifs": [
+    "screen"
+   ]
+  },
+  {
+   "no": 220,
+   "words": [
+    "roller-coaster",
+    "rollercoaster",
+    "rides",
+    "wheel",
+    "amusement-park",
+    "cart",
+    "backwards",
+    "driving-road",
+    "donald",
+    "themed"
+   ],
+   "reports": 135,
+   "dreamers": 132,
+   "theme": 1,
+   "motifs": []
+  },
+  {
+   "no": 221,
+   "words": [
+    "space",
+    "space-ship",
+    "nasa",
+    "oxygen",
+    "planets",
+    "explore",
+    "dad-mom",
+    "bubbles",
+    "transport",
+    "shaped"
+   ],
+   "reports": 130,
+   "dreamers": 129,
+   "theme": 21,
+   "motifs": [
+    "boat"
+   ]
+  },
+  {
+   "no": 222,
+   "words": [
+    "sight",
+    "seen",
+    "walkway",
+    "bodies",
+    "morning-didn",
+    "witnesses",
+    "people-seen",
+    "queue",
+    "altar",
+    "tennis"
+   ],
+   "reports": 129,
+   "dreamers": 126,
+   "theme": 5,
+   "motifs": []
+  },
+  {
+   "no": 223,
+   "words": [
+    "laughter",
+    "couldn-hear",
+    "hear-talking",
+    "couldn-understand",
+    "tilting",
+    "radio",
+    "talking-couldn",
+    "voices",
+    "microphone",
+    "muffled"
+   ],
+   "reports": 128,
+   "dreamers": 124,
+   "theme": 13,
+   "motifs": []
+  },
+  {
+   "no": 224,
+   "words": [
+    "blankets",
+    "bed",
+    "pillow",
+    "felt",
+    "sleep",
+    "tugging",
+    "curled",
+    "carefully",
+    "woke-immediately",
+    "cuddling"
+   ],
+   "reports": 128,
+   "dreamers": 126,
+   "theme": 9,
+   "motifs": [
+    "bed"
+   ]
+  },
+  {
+   "no": 226,
+   "words": [
+    "sight",
+    "majestic",
+    "really-pretty",
+    "stunning",
+    "looked-pretty",
+    "behold",
+    "ve-seen",
+    "performance",
+    "lovely",
+    "pretty-like"
+   ],
+   "reports": 126,
+   "dreamers": 123,
+   "theme": 5,
+   "motifs": []
+  },
+  {
+   "no": 227,
+   "words": [
+    "horrible",
+    "good-bad",
+    "bad-just",
+    "know-good",
+    "doesn-sound",
+    "wasn-bad",
+    "really-good",
+    "like-really",
+    "word-word",
+    "thing-real"
+   ],
+   "reports": 125,
+   "dreamers": 122,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 229,
+   "words": [
+    "cult",
+    "leaders",
+    "satanic",
+    "ritual",
+    "like-people",
+    "treehouse",
+    "bible",
+    "jake",
+    "know-time",
+    "meeting"
+   ],
+   "reports": 123,
+   "dreamers": 122,
+   "theme": 15,
+   "motifs": [
+    "praying"
+   ]
+  },
+  {
+   "no": 233,
+   "words": [
+    "oh",
+    "say",
+    "reply",
+    "asked-said",
+    "said-lines",
+    "said-wait",
+    "supposed-mean",
+    "calmly",
+    "said-like",
+    "shoulders"
+   ],
+   "reports": 122,
+   "dreamers": 120,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 235,
+   "words": [
+    "doesn-exist",
+    "didn-exist",
+    "just-know",
+    "indication",
+    "knew-place",
+    "exist-irl",
+    "dumbfounded",
+    "does-exist",
+    "hesitate",
+    "know-thing"
+   ],
+   "reports": 121,
+   "dreamers": 118,
+   "theme": 3,
+   "motifs": []
+  },
+  {
+   "no": 236,
+   "words": [
+    "batman",
+    "marvel",
+    "thanos",
+    "loki",
+    "power",
+    "superhero",
+    "hulk",
+    "actors",
+    "dream",
+    "doom"
+   ],
+   "reports": 121,
+   "dreamers": 118,
+   "theme": 14,
+   "motifs": []
+  },
+  {
+   "no": 237,
+   "words": [
+    "lose",
+    "round",
+    "hockey",
+    "scissors",
+    "games",
+    "remember-thinking",
+    "repetitively",
+    "fact",
+    "long-went",
+    "play"
+   ],
+   "reports": 120,
+   "dreamers": 119,
+   "theme": 11,
+   "motifs": [
+    "lost",
+    "weapon"
+   ]
+  },
+  {
+   "no": 238,
+   "words": [
+    "killed",
+    "putting-hands",
+    "fighting",
+    "beat",
+    "inhuman",
+    "stab",
+    "vertically",
+    "kill-people",
+    "ended",
+    "brutally"
+   ],
+   "reports": 119,
+   "dreamers": 117,
+   "theme": 2,
+   "motifs": [
+    "killing",
+    "fight"
+   ]
+  },
+  {
+   "no": 239,
+   "words": [
+    "knew",
+    "travelling",
+    "end-finally",
+    "didn-finish",
+    "finale",
+    "end-don",
+    "abrupt",
+    "things-come",
+    "later-just",
+    "lisa"
+   ],
+   "reports": 119,
+   "dreamers": 119,
+   "theme": 7,
+   "motifs": [
+    "road"
+   ]
+  },
+  {
+   "no": 241,
+   "words": [
+    "bees",
+    "stung",
+    "swarm",
+    "buzzing",
+    "allergic",
+    "colony",
+    "uses",
+    "pot",
+    "accents",
+    "simpsons"
+   ],
+   "reports": 117,
+   "dreamers": 114,
+   "theme": 6,
+   "motifs": [
+    "insects"
+   ]
+  },
+  {
+   "no": 242,
+   "words": [
+    "really-creepy",
+    "weird-creepy",
+    "creepiest",
+    "sounds",
+    "eerie",
+    "think-head",
+    "weird-haven",
+    "compliments",
+    "thing-night",
+    "thought-kind"
+   ],
+   "reports": 116,
+   "dreamers": 114,
+   "theme": 4,
+   "motifs": [
+    "fear"
+   ]
+  },
+  {
+   "no": 243,
+   "words": [
+    "brother-dream",
+    "younger-brother",
+    "dream-younger",
+    "talking-little",
+    "brothers-room",
+    "10-11",
+    "dream-ending",
+    "character-dream",
+    "siblings",
+    "passed-away"
+   ],
+   "reports": 114,
+   "dreamers": 113,
+   "theme": 0,
+   "motifs": [
+    "family"
+   ]
+  },
+  {
+   "no": 246,
+   "words": [
+    "paintings",
+    "art",
+    "wall",
+    "canvas",
+    "depicted",
+    "come-life",
+    "drawings",
+    "color",
+    "landscape",
+    "war"
+   ],
+   "reports": 112,
+   "dreamers": 110,
+   "theme": 9,
+   "motifs": []
+  },
+  {
+   "no": 249,
+   "words": [
+    "islands",
+    "beings",
+    "coast",
+    "plans",
+    "locals",
+    "port",
+    "sand",
+    "tiny",
+    "pokemon",
+    "jungle"
+   ],
+   "reports": 110,
+   "dreamers": 109,
+   "theme": 8,
+   "motifs": []
+  },
+  {
+   "no": 250,
+   "words": [
+    "house",
+    "amp-x200b",
+    "window",
+    "walking",
+    "13th",
+    "home-looked",
+    "wooded-area",
+    "battlefield",
+    "mystical",
+    "crowds"
+   ],
+   "reports": 110,
+   "dreamers": 108,
+   "theme": 1,
+   "motifs": [
+    "house"
+   ]
+  },
+  {
+   "no": 251,
+   "words": [
+    "meteors",
+    "earth",
+    "asteroid",
+    "coming",
+    "hit-ground",
+    "news",
+    "nasa",
+    "look-sky",
+    "distance",
+    "infinity"
+   ],
+   "reports": 109,
+   "dreamers": 108,
+   "theme": 21,
+   "motifs": [
+    "apocalypse"
+   ]
+  },
+  {
+   "no": 252,
+   "words": [
+    "wedding",
+    "getting-married",
+    "engaged",
+    "ceremony",
+    "dream-getting",
+    "bride",
+    "dream-forced",
+    "arranged",
+    "prince",
+    "dresses"
+   ],
+   "reports": 107,
+   "dreamers": 106,
+   "theme": 16,
+   "motifs": [
+    "wedding"
+   ]
+  },
+  {
+   "no": 253,
+   "words": [
+    "realised",
+    "exploring",
+    "felt-confused",
+    "bathroom-looked",
+    "clocks",
+    "closing-door",
+    "room-completely",
+    "rotating",
+    "time-getting",
+    "stages"
+   ],
+   "reports": 106,
+   "dreamers": 105,
+   "theme": 3,
+   "motifs": [
+    "toilet"
+   ]
+  },
+  {
+   "no": 254,
+   "words": [
+    "bodies",
+    "corpses",
+    "dead-bodies",
+    "body-parts",
+    "mangled",
+    "flesh",
+    "people-hanging",
+    "walls",
+    "laying-floor",
+    "piles"
+   ],
+   "reports": 105,
+   "dreamers": 104,
+   "theme": 17,
+   "motifs": [
+    "death"
+   ]
+  },
+  {
+   "no": 255,
+   "words": [
+    "eggs",
+    "ipad",
+    "scrambled",
+    "cracking",
+    "pan",
+    "frog",
+    "plate",
+    "bowl",
+    "picnic-table",
+    "grow"
+   ],
+   "reports": 104,
+   "dreamers": 104,
+   "theme": 9,
+   "motifs": []
+  },
+  {
+   "no": 258,
+   "words": [
+    "clowns",
+    "little-girl",
+    "creepy",
+    "costume",
+    "50-people",
+    "stephen",
+    "animal-crossing",
+    "coming",
+    "doorway",
+    "circus"
+   ],
+   "reports": 99,
+   "dreamers": 98,
+   "theme": 0,
+   "motifs": [
+    "fear"
+   ]
+  },
+  {
+   "no": 259,
+   "words": [
+    "mirrors",
+    "looking-mirror",
+    "bathroom-mirror",
+    "dream-looked",
+    "surfaces",
+    "walked-bathroom",
+    "scary",
+    "mirror-saw",
+    "lucid-dreaming",
+    "hair"
+   ],
+   "reports": 99,
+   "dreamers": 99,
+   "theme": 5,
+   "motifs": [
+    "mirror",
+    "toilet"
+   ]
+  },
+  {
+   "no": 261,
+   "words": [
+    "know-sounds",
+    "sounds-weird",
+    "weird-know",
+    "crazy",
+    "cheesy",
+    "know-probably",
+    "title",
+    "know-ll",
+    "bear",
+    "stick"
+   ],
+   "reports": 99,
+   "dreamers": 99,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 262,
+   "words": [
+    "scientists",
+    "experiments",
+    "laboratory",
+    "discover",
+    "cells",
+    "computers",
+    "machine",
+    "door-opened",
+    "photos",
+    "sort"
+   ],
+   "reports": 98,
+   "dreamers": 97,
+   "theme": 7,
+   "motifs": []
+  },
+  {
+   "no": 263,
+   "words": [
+    "rat",
+    "traps",
+    "bites",
+    "swarming",
+    "saw",
+    "wake-morning",
+    "kitchen",
+    "vomiting",
+    "jar",
+    "hand"
+   ],
+   "reports": 98,
+   "dreamers": 97,
+   "theme": 6,
+   "motifs": [
+    "rat"
+   ]
+  },
+  {
+   "no": 264,
+   "words": [
+    "decided-look",
+    "kept-looking",
+    "look",
+    "looking-looked",
+    "observe",
+    "clues",
+    "looked-saw",
+    "started-running",
+    "immediately-noticed",
+    "left-walked"
+   ],
+   "reports": 97,
+   "dreamers": 88,
+   "theme": 5,
+   "motifs": []
+  },
+  {
+   "no": 265,
+   "words": [
+    "monkeys",
+    "enclosure",
+    "jungle",
+    "goo",
+    "human-like",
+    "lab",
+    "thrashing",
+    "exhibit",
+    "window",
+    "run-inside"
+   ],
+   "reports": 97,
+   "dreamers": 97,
+   "theme": 6,
+   "motifs": [
+    "monkey",
+    "tree"
+   ]
+  },
+  {
+   "no": 266,
+   "words": [
+    "calm",
+    "calmed",
+    "tried-calm",
+    "feel-calm",
+    "trying-calm",
+    "confident",
+    "like-alright",
+    "time-managed",
+    "composure",
+    "tried-stay"
+   ],
+   "reports": 96,
+   "dreamers": 95,
+   "theme": 4,
+   "motifs": [
+    "peace"
+   ]
+  },
+  {
+   "no": 267,
+   "words": [
+    "dinosaur",
+    "park",
+    "spawn",
+    "edges",
+    "glider",
+    "crowd",
+    "hunters",
+    "movie",
+    "robot",
+    "big"
+   ],
+   "reports": 95,
+   "dreamers": 92,
+   "theme": 6,
+   "motifs": []
+  },
+  {
+   "no": 268,
+   "words": [
+    "violence",
+    "person-real",
+    "want-hurt",
+    "hate",
+    "harm",
+    "feared",
+    "try-kill",
+    "know-don",
+    "attacks",
+    "environment"
+   ],
+   "reports": 92,
+   "dreamers": 91,
+   "theme": 2,
+   "motifs": [
+    "blood"
+   ]
+  },
+  {
+   "no": 269,
+   "words": [
+    "tests",
+    "failed",
+    "exam",
+    "professor",
+    "chocolate",
+    "kid",
+    "finish",
+    "grade",
+    "did-fact",
+    "life-idea"
+   ],
+   "reports": 92,
+   "dreamers": 89,
+   "theme": 10,
+   "motifs": [
+    "exam"
+   ]
+  },
+  {
+   "no": 270,
+   "words": [
+    "keys",
+    "pocket",
+    "puzzle",
+    "box",
+    "hidden",
+    "mouse",
+    "sword",
+    "like-ordinary",
+    "turned",
+    "searching"
+   ],
+   "reports": 91,
+   "dreamers": 91,
+   "theme": 9,
+   "motifs": [
+    "door"
+   ]
+  },
+  {
+   "no": 271,
+   "words": [
+    "tornado",
+    "storms",
+    "april",
+    "category",
+    "time-dream",
+    "predicted",
+    "dreams",
+    "flying",
+    "cosmic",
+    "coming"
+   ],
+   "reports": 91,
+   "dreamers": 89,
+   "theme": 19,
+   "motifs": [
+    "storm"
+   ]
+  },
+  {
+   "no": 272,
+   "words": [
+    "queue",
+    "line-people",
+    "waiting-line",
+    "standing-line",
+    "long-line",
+    "people-waiting",
+    "patterns",
+    "people-going",
+    "concert",
+    "building"
+   ],
+   "reports": 91,
+   "dreamers": 91,
+   "theme": 11,
+   "motifs": []
+  },
+  {
+   "no": 273,
+   "words": [
+    "maze",
+    "hyper",
+    "tunnels",
+    "runner",
+    "paths",
+    "marble",
+    "like",
+    "kept-growing",
+    "room",
+    "diverse"
+   ],
+   "reports": 86,
+   "dreamers": 86,
+   "theme": 1,
+   "motifs": [
+    "lost"
+   ]
+  },
+  {
+   "no": 274,
+   "words": [
+    "tattoos",
+    "artist",
+    "sleeve",
+    "piercing",
+    "needle",
+    "design",
+    "partying",
+    "symbol",
+    "spanish",
+    "hand"
+   ],
+   "reports": 85,
+   "dreamers": 83,
+   "theme": 9,
+   "motifs": []
+  },
+  {
+   "no": 275,
+   "words": [
+    "tier",
+    "different-levels",
+    "sam",
+    "happens-time",
+    "path",
+    "version",
+    "nintendo",
+    "5th",
+    "snake",
+    "amp-x200b"
+   ],
+   "reports": 82,
+   "dreamers": 81,
+   "theme": 1,
+   "motifs": []
+  },
+  {
+   "no": 276,
+   "words": [
+    "bunny",
+    "glitched",
+    "grey",
+    "hopping",
+    "cute",
+    "yard",
+    "old-friends",
+    "lots",
+    "fur",
+    "hat"
+   ],
+   "reports": 82,
+   "dreamers": 80,
+   "theme": 6,
+   "motifs": [
+    "rabbit"
+   ]
+  },
+  {
+   "no": 277,
+   "words": [
+    "elevators",
+    "dreams",
+    "reoccurring-dreams",
+    "recurrent",
+    "phobia",
+    "help-understanding",
+    "10th",
+    "dream-falling",
+    "railroad",
+    "dream-normal"
+   ],
+   "reports": 80,
+   "dreamers": 79,
+   "theme": 1,
+   "motifs": [
+    "stairs"
+   ]
+  },
+  {
+   "no": 278,
+   "words": [
+    "vampires",
+    "gang",
+    "hunter",
+    "glowing-red",
+    "protect",
+    "gain",
+    "turns",
+    "playground",
+    "people-like",
+    "mario"
+   ],
+   "reports": 80,
+   "dreamers": 78,
+   "theme": 12,
+   "motifs": [
+    "light"
+   ]
+  },
+  {
+   "no": 279,
+   "words": [
+    "intruder",
+    "breaking",
+    "recurring",
+    "recurring-dream",
+    "middle-night",
+    "nightmares",
+    "dream-people",
+    "house-getting",
+    "week",
+    "knocking-door"
+   ],
+   "reports": 78,
+   "dreamers": 76,
+   "theme": 2,
+   "motifs": [
+    "thief"
+   ]
+  },
+  {
+   "no": 280,
+   "words": [
+    "dream-running",
+    "running-dream",
+    "run-fast",
+    "dream-run",
+    "run-just",
+    "couldn-run",
+    "jogging",
+    "dream",
+    "dream-realized",
+    "movements"
+   ],
+   "reports": 78,
+   "dreamers": 78,
+   "theme": 11,
+   "motifs": [
+    "running"
+   ]
+  },
+  {
+   "no": 281,
+   "words": [
+    "coins",
+    "drawer",
+    "wallet",
+    "rare",
+    "worth",
+    "collect",
+    "cash",
+    "including",
+    "pink",
+    "mario"
+   ],
+   "reports": 74,
+   "dreamers": 73,
+   "theme": 9,
+   "motifs": [
+    "money"
+   ]
+  },
+  {
+   "no": 282,
+   "words": [
+    "toad",
+    "poison",
+    "green",
+    "psychedelic",
+    "bucket",
+    "yard",
+    "snake",
+    "tiny",
+    "pond",
+    "deer"
+   ],
+   "reports": 73,
+   "dreamers": 72,
+   "theme": 6,
+   "motifs": []
+  },
+  {
+   "no": 283,
+   "words": [
+    "clones",
+    "disabled",
+    "machine",
+    "scientist",
+    "created",
+    "evil",
+    "cult",
+    "sword",
+    "talking-talking",
+    "benefit"
+   ],
+   "reports": 72,
+   "dreamers": 71,
+   "theme": 12,
+   "motifs": []
+  },
+  {
+   "no": 284,
+   "words": [
+    "deer",
+    "saw",
+    "tried-bite",
+    "road",
+    "corpses",
+    "woods",
+    "gathered",
+    "turned",
+    "aggressive",
+    "nature"
+   ],
+   "reports": 56,
+   "dreamers": 56,
+   "theme": 6,
+   "motifs": [
+    "deer",
+    "road"
+   ]
+  },
+  {
+   "no": 285,
+   "words": [
+    "spongebob",
+    "episode",
+    "freeze",
+    "robots",
+    "jurassic",
+    "netflix",
+    "sonic",
+    "begins",
+    "pokemon",
+    "class"
+   ],
+   "reports": 54,
+   "dreamers": 54,
+   "theme": 14,
+   "motifs": []
+  }
+ ],
+ "unmatched": [
+  0,
+  2,
+  11,
+  20,
+  25,
+  26,
+  40,
+  52,
+  53,
+  61,
+  64,
+  83,
+  99,
+  105,
+  106,
+  107,
+  112,
+  115,
+  120,
+  121,
+  122,
+  124,
+  127,
+  128,
+  129
+ ]
+}

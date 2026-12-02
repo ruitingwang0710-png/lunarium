@@ -1,0 +1,191 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/labels';
+
+const symbols = (await getCollection('symbols')).sort((a, b) => a.data.order - b.data.order);
+
+// 构建时把匹配词和问题写进页面，运行时不需要任何网络请求
+const data = symbols.map((s) => ({
+  id: s.id,
+  title: s.data.title,
+  match: s.data.match,
+  questions: s.data.questions,
+  href: url(`symbols/${s.id}/`),
+}));
+
+const general = [
+  '梦里最强烈的感受是什么？醒来之后，这种感受还剩下多少？',
+  '梦发生在什么地方？你认得那里吗？它让你想起醒着时的哪个场景？',
+  '梦里有谁？他们和你现在的生活有什么关系？',
+  '梦里的你在做什么？你有没有选择，或者觉得自己别无选择？',
+  '最近醒着的时候，有没有哪个时刻带给你相似的感受？',
+  '如果给这个梦起一个标题，你会叫它什么？',
+];
+---
+
+<Base title="写下一个梦" description="在浏览器里写下一个梦，找出其中的意象，得到一些帮助回想情境的问题。文字不保存、不上传。">
+  <div class="read">
+    <h1>写下一个梦</h1>
+    <div class="notice privacy" id="privacy">
+      <p><strong>你的文字只留在这个页面里。</strong></p>
+      <p>
+        匹配完全在你的浏览器中进行：不保存到本地存储，不上传到任何服务器，本站也没有统计或分析脚本。网站发布版设置了禁止页面发起网络连接的安全策略（CSP <code>connect-src 'none'</code>）。刷新或关闭页面后文字即清空。输入框关闭了浏览器拼写检查，因为部分浏览器的“增强拼写检查”会把输入内容发给云端。
+      </p>
+    </div>
+
+    <form id="reflect-form" autocomplete="off" novalidate>
+      <label for="dream">梦的内容</label>
+      <p class="muted small" id="dream-hint">尽量写下具体的情境：在哪里、有谁、发生了什么、你有什么感受。</p>
+      <textarea
+        id="dream"
+        rows="8"
+        autocomplete="off"
+        autocorrect="off"
+        autocapitalize="off"
+        spellcheck="false"
+        data-gramm="false"
+        aria-describedby="dream-hint"
+        placeholder="例如：我在老家的楼梯上一直往下跑，后面有人在追我，可我看不清他的脸……"></textarea>
+      <div class="reflect-actions">
+        <button type="submit" class="btn">找出梦里的意象</button>
+        <button type="button" class="btn secondary" id="clear">清空</button>
+      </div>
+    </form>
+
+    <noscript>
+      <p class="notice">这个功能需要 JavaScript（只在本地运行）。你也可以直接<a href={url('')}>浏览意象</a>，并参考下面的通用问题。</p>
+    </noscript>
+
+    <fieldset id="picker">
+      <legend>梦里的意象（可自行勾选或取消）</legend>
+      <p class="muted small" id="match-status" role="status" aria-live="polite">
+        自动匹配只看字面，可能会误判或漏掉，请按你的理解调整。
+      </p>
+      <ul class="chips">
+        {
+          data.map((s) => (
+            <li>
+              <label class="chip">
+                <input type="checkbox" value={s.id} />
+                {s.title}
+                <span class="why" data-why={s.id} />
+              </label>
+            </li>
+          ))
+        }
+      </ul>
+    </fieldset>
+
+    <section aria-labelledby="out-h">
+      <h2 id="out-h">可以问问自己</h2>
+      <p class="muted small"><span class="kind kind-site">本站联想</span> 这些问题没有标准答案，也不是诊断。它们只是帮你回到梦里的具体情境。</p>
+      <div id="symbol-questions"></div>
+      <div class="result-block">
+        <h3>关于整个梦</h3>
+        <ol class="questions">
+          {general.map((q) => <li>{q}</li>)}
+        </ol>
+      </div>
+    </section>
+  </div>
+
+  <script type="application/json" id="symbol-data" set:html={JSON.stringify(data)} />
+</Base>
+
+<script>
+  type Sym = { id: string; title: string; match: string[]; questions: string[]; href: string };
+
+  const dataEl = document.getElementById('symbol-data');
+  const symbols: Sym[] = dataEl ? JSON.parse(dataEl.textContent || '[]') : [];
+  const form = document.getElementById('reflect-form') as HTMLFormElement;
+  const dream = document.getElementById('dream') as HTMLTextAreaElement;
+  const clearBtn = document.getElementById('clear') as HTMLButtonElement;
+  const status = document.getElementById('match-status') as HTMLElement;
+  const out = document.getElementById('symbol-questions') as HTMLElement;
+  const boxes = Array.from(document.querySelectorAll<HTMLInputElement>('#picker input[type=checkbox]'));
+  const whyFor = (id: string) => document.querySelector<HTMLElement>(`[data-why="${CSS.escape(id)}"]`);
+
+  function render() {
+    out.replaceChildren();
+    const selected = boxes.filter((b) => b.checked).map((b) => symbols.find((s) => s.id === b.value)!);
+    for (const s of selected) {
+      const block = document.createElement('div');
+      block.className = 'result-block';
+      const h = document.createElement('h3');
+      const a = document.createElement('a');
+      a.href = s.href;
+      a.textContent = s.title;
+      h.append(a);
+      const ol = document.createElement('ol');
+      ol.className = 'questions';
+      for (const q of s.questions) {
+        const li = document.createElement('li');
+        li.textContent = q;
+        ol.append(li);
+      }
+      const more = document.createElement('p');
+      more.className = 'small';
+      const ma = document.createElement('a');
+      ma.href = s.href;
+      ma.textContent = `看“${s.title}”在《庄子》、弗洛伊德和现代研究里的出处 →`;
+      more.append(ma);
+      block.append(h, ol, more);
+      out.append(block);
+    }
+  }
+
+  function match() {
+    const text = dream.value;
+    let n = 0;
+    for (const b of boxes) {
+      const s = symbols.find((x) => x.id === b.value)!;
+      const hits = text ? s.match.filter((m) => text.includes(m)) : [];
+      const why = whyFor(s.id);
+      b.checked = hits.length > 0;
+      if (why) why.textContent = hits.length ? `（梦里有“${hits.slice(0, 2).join('”“')}”）` : '';
+      if (hits.length) n++;
+    }
+    status.textContent = text.trim()
+      ? n > 0
+        ? `找到 ${n} 个可能相关的意象。自动匹配只看字面，请按你的理解勾选或取消。`
+        : '没有自动匹配到已收录的意象。你可以手动勾选，或者直接看下面关于整个梦的问题。'
+      : '还没有写内容。你也可以直接勾选意象。';
+    render();
+  }
+
+  function clearAll() {
+    dream.value = '';
+    for (const b of boxes) b.checked = false;
+    for (const s of symbols) {
+      const why = whyFor(s.id);
+      if (why) why.textContent = '';
+    }
+    status.textContent = '已清空。';
+    render();
+  }
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    match();
+  });
+  clearBtn.addEventListener('click', () => {
+    clearAll();
+    dream.focus();
+  });
+  for (const b of boxes) b.addEventListener('change', render);
+
+  // 浏览器“后退/前进缓存”或表单恢复可能把文字带回来：页面每次显示时都清空
+  window.addEventListener('pageshow', () => {
+    dream.value = '';
+    preselect();
+  });
+
+  // 从意象页跳转过来时（?s=butterfly）预先勾选该意象；只读取 URL，不写入任何东西
+  function preselect() {
+    const want = new URLSearchParams(location.search).get('s');
+    for (const b of boxes) b.checked = b.value === want;
+    render();
+  }
+  preselect();
+</script>

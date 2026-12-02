@@ -1,0 +1,32 @@
+{
+  "name": "dream-imagery-zh",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "中文梦境意象查阅站：庄子、弗洛伊德与现代梦研究的有出处对照",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npm run db:build -- --quiet && astro dev",
+    "build": "npm run db:build -- --quiet && npm run db:test && astro build",
+    "preview": "astro preview",
+    "check:links": "node scripts/check-links.mjs",
+    "db:import:zhougong": "node scripts/db/import-zhougong.mjs",
+    "db:import:zhuangzi": "node scripts/db/import-zhuangzi.mjs",
+    "db:import:freud": "node scripts/db/import-freud.mjs",
+    "db:import:das2025": "node scripts/db/import-das2025.mjs",
+    "db:import:dreambank": "node scripts/db/import-dreambank.mjs",
+    "db:build": "node scripts/db/build.mjs",
+    "db:test": "node scripts/db/test-match.mjs",
+    "db:search": "node scripts/db/search.mjs"
+  },
+  "dependencies": {
+    "astro": "7.4.13"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "devDependencies": {
+    "opencc-js": "1.4.2",
+    "yaml": "2.9.1"
+  }
+}

@@ -1,0 +1,64 @@
+# 检索样例：同一个情节的不同说法 → 应该认出的意象。
+# 它们不算数据库条目，单独统计；scripts/db/test-match.mjs 会逐条检查，
+# 改词表后跑一遍，就知道有没有把原来认得出的说法弄丢，或者多出误判。
+#
+#   text     访客可能写的话
+#   expect   必须认出的意象
+#   reject   不应该认出的意象（可选）
+
+- text: Someone kept chasing me and I couldn't get away
+  expect: [chased]
+- text: I was running away from a man with a knife
+  expect: [chased, weapon]
+- text: I got chased into a dead end
+  expect: [chased]
+- text: 一直有人追我，怎么跑都甩不掉
+  expect: [chased]
+- text: 被追到死胡同里
+  expect: [chased]
+- text: My teeth started crumbling and falling out
+  expect: [teeth, falling]
+- text: 梦见掉牙，一颗接一颗
+  expect: [teeth]
+- text: I fell asleep on the train and missed my stop
+  expect: [train]
+  reject: [falling]
+- text: I fell off a cliff and woke up right before I hit the ground
+  expect: [falling, mountain]
+- text: I could fly over the city and it felt amazing
+  expect: [flying, city]
+- text: 我坐飞机去旅行
+  expect: [plane, road]
+  reject: [flying]
+- text: I was being followed by a black snake
+  expect: [snake]
+  reject: [insects]
+- text: My late grandmother was cooking in her kitchen
+  expect: [ancestors, kitchen]
+- text: 梦到去世的奶奶在厨房做饭
+  expect: [deceased, ancestors, kitchen]
+- text: I showed up to the exam naked and hadn't studied
+  expect: [exam, naked]
+- text: I was late for my flight and couldn't find my phone
+  expect: [late, lost, phone]
+- text: My ex was at my wedding
+  expect: [ex, wedding]
+- text: I found myself in a house with a secret room
+  expect: [house, hidden-room]
+  reject: [found]
+- text: I got fired from work and cried
+  expect: [work, crying]
+  reject: [fire]
+- text: There was a huge wave and the whole town flooded
+  expect: [water, city]
+- text: 梦见家里着火了，我拼命往外跑
+  expect: [fire]
+- text: I couldn't move or scream, there was a dark figure by my bed
+  expect: [trapped, bed, stranger]
+- text: 我马上就要迟到了
+  expect: [late]
+  reject: [horse]
+- text: A butterfly landed on my hand
+  expect: [butterfly]
+- text: I dreamed that I woke up, but I was still dreaming
+  expect: [dream-in-dream]

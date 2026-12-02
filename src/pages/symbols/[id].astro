@@ -1,0 +1,159 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Claim from '../../components/Claim.astro';
+import {
+  evidenceLabels,
+  perspectiveLabels,
+  perspectiveOrder,
+  REPO_URL,
+  statusLabels,
+  url,
+} from '../../lib/labels';
+
+export async function getStaticPaths() {
+  const symbols = await getCollection('symbols');
+  return symbols.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+
+interface Props {
+  entry: CollectionEntry<'symbols'>;
+}
+
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+
+const all = await getCollection('symbols');
+const byId = new Map(all.map((s) => [s.id, s]));
+const related = d.related.map((r) => {
+  const s = byId.get(r.id);
+  if (!s) throw new Error(`[内容错误] 意象 ${entry.id} 的 related 引用了不存在的意象 "${r.id}"`);
+  return s;
+});
+
+const persps = perspectiveOrder
+  .filter((k) => d.perspectives[k])
+  .map((k) => ({ key: k, p: d.perspectives[k]!, label: perspectiveLabels[k] }));
+
+const evidenceKeys = ['direct', 'interpretive', 'speculative', 'missing'] as const;
+const issueHref = REPO_URL
+  ? `${REPO_URL}/issues/new?title=${encodeURIComponent(`[纠错] ${d.title}`)}`
+  : undefined;
+---
+
+<Base title={`梦见${d.title}`} description={d.summary}>
+  <div class="read">
+    <p class="breadcrumb"><a href={url('')}>全部意象</a> / {d.title}</p>
+    <header class="symbol-head">
+      <h1>{d.title}</h1>
+      {d.aliases.length > 0 && <p class="aliases">也写作：{d.aliases.join('、')}</p>}
+      <p class="lead">{d.summary}</p>
+    </header>
+
+    <nav aria-label="本页目录">
+      <ol class="toc">
+        <li><a href="#where">出现在哪里</a></li>
+        <li><a href="#what">各来源怎么说</a></li>
+        <li><a href="#evidence">证据与诠释</a></li>
+        <li><a href="#ask">问问自己</a></li>
+      </ol>
+    </nav>
+
+    <Content />
+
+    <h2 id="where">这个意象在哪里出现过？</h2>
+    <table class="overview">
+      <thead>
+        <tr><th scope="col">视角</th><th scope="col">状态</th><th scope="col">一句话</th></tr>
+      </thead>
+      <tbody>
+        {
+          persps.map(({ key, p, label }) => (
+            <tr>
+              <th scope="row">
+                <a href={`#p-${key}`}>{label.name}</a>
+                <br />
+                <span class="nature">{label.nature}</span>
+              </th>
+              <td>
+                <span class={`status status-${p.status}`}>{statusLabels[p.status]}</span>
+              </td>
+              <td>{p.summary}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+
+    <h2 id="what">各来源具体说了什么？</h2>
+    <p class="muted small">
+      每条前面的标签说明它的性质：原文、作者观点、后世诠释、研究发现、理论假说或本站联想。标签只区分性质，不代表可信度排名；哲学文本、历史理论和实证研究回答的是不同的问题。
+    </p>
+    {
+      persps.map(({ key, p, label }) => (
+        <section class="persp" id={`p-${key}`} aria-labelledby={`h-${key}`}>
+          <div class="persp-head">
+            <h3 id={`h-${key}`}>{label.name}</h3>
+            <span class="nature">{label.nature}</span>
+            <span class={`status status-${p.status}`}>{statusLabels[p.status]}</span>
+          </div>
+          {p.gap && <p class="gap-note">{p.gap}</p>}
+          {p.items.map((item, i) => (
+            <Claim item={item} context={`意象 ${entry.id} / ${key} 第 ${i + 1} 条`} />
+          ))}
+        </section>
+      ))
+    }
+
+    <h2 id="evidence">哪些有直接证据，哪些是诠释或假设？</h2>
+    <div class="evidence">
+      {
+        evidenceKeys
+          .filter((k) => d.evidence[k].length > 0)
+          .map((k) => (
+            <section>
+              <h3>{evidenceLabels[k]}</h3>
+              <ul>
+                {d.evidence[k].map((line) => (
+                  <li>{line}</li>
+                ))}
+              </ul>
+            </section>
+          ))
+      }
+    </div>
+
+    <h2 id="ask">我可以问自己什么？</h2>
+    <p class="muted small">
+      <span class="kind kind-site">本站联想</span>
+      这些问题不是解梦答案，而是帮你回到梦里的具体情境。同一个意象，在不同人、不同处境的梦里可以完全不同。
+    </p>
+    <ol class="questions">
+      {d.questions.map((q) => <li>{q}</li>)}
+    </ol>
+    <p>
+      <a class="btn secondary" href={url(`reflect/?s=${entry.id}`)}>带着这个意象写下我的梦</a>
+    </p>
+
+    {
+      related.length > 0 && (
+        <>
+          <h2 id="related">相关意象</h2>
+          <ul>
+            {related.map((r) => (
+              <li>
+                <a href={url(`symbols/${r.id}/`)}>{r.data.title}</a>：{r.data.summary}
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    }
+
+    <p class="muted small">
+      内容更新于 {d.updated.toISOString().slice(0, 10)}。
+      {issueHref && <>发现错误或有更好的出处？<a href={issueHref}>在 GitHub 提出纠错</a>。</>}
+    </p>
+  </div>
+</Base>

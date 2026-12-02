@@ -1,0 +1,156 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { kindLabels, perspectiveLabels, REPO_URL, url } from '../../lib/labels';
+
+const symbols = await getCollection('symbols');
+const sources = await getCollection('sources');
+const repoLink = (path: string) => (REPO_URL ? `${REPO_URL}/blob/main/${path}` : undefined);
+---
+
+<Base title="方法与说明" description="本站的检索范围、纳入标准、标签含义、隐私做法与版权说明。">
+  <div class="read">
+    <h1>方法与说明</h1>
+    <p class="lead">
+      本站目前收录 {symbols.length} 个意象、{sources.length} 条出处。这一页说明内容从哪里来、怎样筛选、标签是什么意思，以及本站不做什么。
+    </p>
+
+    <nav aria-label="本页目录">
+      <ol class="toc">
+        <li><a href="#stance">立场</a></li>
+        <li><a href="#perspectives">三种视角</a></li>
+        <li><a href="#labels">标签</a></li>
+        <li><a href="#numbers">怎样读研究数字</a></li>
+        <li><a href="#search">检索范围与纳入标准</a></li>
+        <li><a href="#privacy">隐私</a></li>
+        <li><a href="#rights">版权</a></li>
+        <li><a href="#contribute">参与贡献</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="stance">立场：不解梦，只对照</h2>
+    <p>
+      网上常见的“梦见 X 代表 Y”对照表，大多说不清出处。本站反过来做：先问某个意象在哪些文本、理论或研究里真正出现过，这些来源各自说了什么，再把问题交还给做梦的人。
+    </p>
+    <ul>
+      <li>不做吉凶预测，不提供通用的符号对照表。</li>
+      <li>不根据一个梦推断访客有什么心理问题。现代研究大多描述的是“很多人做过这类梦”，不能用来解释某一个人的某一个梦。</li>
+      <li>某个视角查不到对应的文本或研究，就写“暂无对应”，并说明查过哪里，不替它补写解释。</li>
+      <li>若噩梦、失眠或梦带来的情绪持续困扰你，请向医生或心理专业人员求助。本站不能替代专业帮助。</li>
+    </ul>
+
+    <h2 id="perspectives">三种视角，回答不同的问题</h2>
+    <dl>
+      <dt><strong>{perspectiveLabels.zhuangzi.name}</strong> <span class="nature">{perspectiveLabels.zhuangzi.nature}</span></dt>
+      <dd>
+        <p>
+          《庄子》谈梦，大多是借梦追问认识与自我：梦中不知是梦，醒来又怎么知道此刻不是另一场梦。它不解释某个意象“代表什么”。本站把原文、历代注疏和本站的释义分开标注，并注明所据的版本。
+        </p>
+      </dd>
+      <dt><strong>{perspectiveLabels.freud.name}</strong> <span class="nature">{perspectiveLabels.freud.nature}</span></dt>
+      <dd>
+        <p>
+          《梦的解析》首版 1899 年 11 月出版，扉页印 1900 年。弗洛伊德生前多次修订，象征一节的许多内容是 1909 年以后才加入的，所以本站会标出每段话所属的版次，并区分弗洛伊德本人的观点、他引用的他人观点，以及后来流行的简化说法。它是理解 20 世纪思想史的重要文本，但它的具体主张大多没有得到后来实证研究的支持。
+        </p>
+      </dd>
+      <dt><strong>{perspectiveLabels.research.name}</strong> <span class="nature">{perspectiveLabels.research.nature}</span></dt>
+      <dd>
+        <p>
+          现代梦研究主要用问卷、梦日记、实验室唤醒和内容分析等方法。本站对每项研究写明观察到了什么、样本是谁，以及它能否支持对单个梦的解释。“很多人做过”与“这个梦意味着什么”是两回事。
+        </p>
+      </dd>
+    </dl>
+    <p>三种视角性质不同，本站不给它们打统一的“可信度分数”，而是用标签说明每句话是什么。</p>
+
+    <h2 id="labels">标签</h2>
+    <ul class="legend">
+      {
+        (Object.keys(kindLabels) as (keyof typeof kindLabels)[]).map((k) => (
+          <li>
+            <span class={`kind kind-${k}`}>{kindLabels[k].name}</span>
+            <span class="small">{kindLabels[k].hint}</span>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h2 id="numbers">怎样读研究里的数字</h2>
+    <ul>
+      <li>
+        <strong>先看问法。</strong>典型梦问卷问的是“一生中是否梦到过”，所以“81.5% 的人梦到过被追赶”不等于大多数人经常梦到。同一个主题，如果问“最近一次梦”或看一段时间的梦日记，比例往往低得多。
+      </li>
+      <li>
+        <strong>再看样本。</strong>很多研究的对象是大学生，而且女生居多。本站在每条研究旁注明了样本；用到的中国样本包括广州的大学生、一个城中村的居民、藏族和汉族大学生，以及四座城市的老人。
+      </li>
+      <li>
+        <strong>群体相关不等于个人含义。</strong>梦与清醒生活确有联系，但不是一一对应：不同的清醒活动进入梦中的比例并不一样（<a href={url('sources/#schredl-hofmann2003')}>Schredl & Hofmann, 2003</a>）。要可靠地看出一个人和别人的差异，通常需要一百多份梦报告（<a href={url('sources/#domhoff-schneider2008')}>Domhoff & Schneider, 2008</a>）。单独一个梦，说明不了什么。
+      </li>
+      <li>
+        <strong>解梦本身也会受偏见影响。</strong>一组实验发现，人们倾向于认为梦比类似的清醒念头更有意义，并且更看重符合自己原有想法的梦（<a href={url('sources/#morewedge-norton2009')}>Morewedge & Norton, 2009</a>）。这也是本站只提问题、不给答案的原因之一。
+      </li>
+    </ul>
+
+    <h2 id="search">检索范围与纳入标准</h2>
+    <h3>检索范围（2026 年 11 月）</h3>
+    <ul>
+      <li>
+        <strong>《庄子》</strong>：在维基文库与 Kanripo 两个全文本中逐篇检索“梦”字（含异体）及“寐”“寤”“眯”“魇”，两本结果一致：“梦”共 30 次，分布在 9 篇 11 段。注疏查阅了维基文库《南华真经注疏》与《南华真经口义》，英译对照 Legge 1891 年译本。中国哲学书电子化计划（ctext.org）禁止自动抓取，本次没有核对其文字。
+      </li>
+      <li>
+        <strong>弗洛伊德</strong>：取得 1900、1909、1911、1914、1919、1921、1922、1925、1930 年各版及 1942 年全集版的扫描或校对文本，在全文中检索每个主题，以“最早出现的版次”判断一段文字是首版就有还是后来增补。没有使用 Strachey 标准版的年代标注。
+      </li>
+      <li>
+        <strong>现代研究</strong>：使用 Crossref、DataCite、OpenAlex、Semantic Scholar、PubMed 等数据库，以典型梦、各主题的英文关键词及“典型梦”等中文关键词检索。每个 DOI 都通过 doi.org 和 Crossref（或 DataCite）核对了题名、作者、刊名与卷期。没有检索知网、万方等中文数据库，这是本版的已知局限。
+      </li>
+    </ul>
+    <h3>纳入标准</h3>
+    <ul>
+      <li><strong>《庄子》</strong>：正文中出现“梦”字或明确叙述梦境的段落。原文对照中国哲学书电子化计划（ctext.org）与维基文库两个在线版本，并参考郭庆藩《庄子集释》所收郭象注、成玄英疏。</li>
+      <li><strong>弗洛伊德</strong>：只引用《梦的解析》德文原著中能定位到章节的段落，并注明首版是否已有。中文释义为本站自译。</li>
+      <li><strong>现代研究</strong>：同行评议期刊论文、学术出版社专著或综述；必须直接测量或讨论梦境内容中的这个主题；DOI 须能解析。只讨论象征含义而没有数据的普及读物不纳入。</li>
+      <li>找不到直接出处的意象或视角，标为“暂无对应”，不用相近主题的研究去推断。</li>
+    </ul>
+    <h3>检索记录</h3>
+    <p>
+      每个视角用了哪些数据库、检索词，排除了哪些材料，都记录在仓库的 <code>research/</code> 目录中{
+        repoLink('research/') && (
+          <>
+            （<a href={repoLink('research/')}>在 GitHub 查看</a>）
+          </>
+        )
+      }。完整书目见<a href={url('sources/')}>参考文献</a>。
+    </p>
+
+    <h2 id="privacy">隐私</h2>
+    <ul>
+      <li>本站是纯静态网站，没有后端、账号、评论、统计或广告脚本，不加载任何第三方字体或资源。</li>
+      <li>“<a href={url('reflect/')}>写下一个梦</a>”的匹配完全在浏览器里进行，文字不保存到本地存储，也不发送到任何地方。发布版的内容安全策略（CSP）设置了 <code>connect-src 'none'</code>，页面脚本无法发起网络连接。</li>
+      <li>网站托管在 GitHub Pages 上，GitHub 作为托管方会按其政策记录访问日志（如 IP 地址）；这不包括你在输入框里写的内容。</li>
+    </ul>
+
+    <h2 id="rights">版权</h2>
+    <ul>
+      <li>代码：MIT 许可证。</li>
+      <li>本站原创文字（条目说明、自译、反思问题、方法说明）：CC BY 4.0。</li>
+      <li>《庄子》原文与古代注疏：公有领域。标点与分段参照所注明的在线版本。</li>
+      <li>弗洛伊德德文原著：作者 1939 年去世，在多数法域已进入公有领域；本站只作短引。</li>
+      <li>研究论文：版权归作者或出版方，本站只使用书目信息和自写的摘要，不转载正文、图表。</li>
+      <li>本站不转载任何受版权保护的现行译本，例如《梦的解析》的中译本或 Strachey 英译标准版。引文旁的中文均为本站自译或转述。</li>
+      <li>本站没有使用插图或转载图片。</li>
+    </ul>
+
+    <h2 id="contribute">参与贡献</h2>
+    <p>
+      每个意象是一个 Markdown 文件，出处集中放在一个 YAML 文件里。新增意象时，复制模板，填写出处与证据局限，运行构建检查即可。构建会拒绝没有出处的主张和引用不存在的出处。
+    </p>
+    {
+      REPO_URL ? (
+        <p>
+          详见 <a href={repoLink('CONTRIBUTING.md')}>CONTRIBUTING.md</a>。发现错误，请<a href={`${REPO_URL}/issues/new`}>提交 issue</a>。
+        </p>
+      ) : (
+        <p>详见仓库中的 CONTRIBUTING.md。</p>
+      )
+    }
+  </div>
+</Base>

@@ -1,0 +1,74 @@
+---
+import '../styles/global.css';
+import { REPO_URL, SITE_NAME, SITE_TAGLINE, url } from '../lib/labels';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title, description = '以《庄子》、弗洛伊德《梦的解析》与现代梦研究对照常见梦境意象：每条说法都有出处，并标明是原文、诠释还是研究发现。' } = Astro.props;
+const fullTitle = title ? `${title} · ${SITE_NAME}` : `${SITE_NAME} · ${SITE_TAGLINE}`;
+
+const path = Astro.url.pathname;
+const nav = [
+  { href: url(''), label: '意象', match: (p: string) => p === url('') || p.startsWith(url('symbols/')) },
+  { href: url('reflect/'), label: '写下一个梦', match: (p: string) => p.startsWith(url('reflect/')) },
+  { href: url('about/'), label: '方法与说明', match: (p: string) => p.startsWith(url('about/')) },
+  { href: url('sources/'), label: '参考文献', match: (p: string) => p.startsWith(url('sources/')) },
+];
+
+// 生产环境加 CSP：禁止任何网络连接（connect-src 'none'）与表单提交，
+// 保证"写下一个梦"里的文字没有途径被发出。开发服务器需要 websocket，故不加。
+const csp =
+  "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'self'; object-src 'none'";
+---
+
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {import.meta.env.PROD && <meta http-equiv="Content-Security-Policy" content={csp} />}
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <meta name="color-scheme" content="light dark" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href={url('')}>{SITE_NAME}<small>{SITE_TAGLINE}</small></a>
+        <nav class="site-nav" aria-label="主导航">
+          <ul>
+            {
+              nav.map((n) => (
+                <li>
+                  <a href={n.href} aria-current={n.match(path) ? 'page' : undefined}>
+                    {n.label}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="wrap">
+        <slot />
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>本站不是心理诊断工具，也不做吉凶预测。若噩梦或睡眠问题持续困扰你，请向医生或心理专业人员求助。</p>
+        <p>
+          代码以 MIT 许可证开源；本站原创文字以 CC BY 4.0 发布；引用的原文与研究版权归原作者或出版方，详见<a href={url('about/#rights')}>版权说明</a>。
+          {REPO_URL && <>源代码与纠错：<a href={REPO_URL}>GitHub</a>。</>}
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
