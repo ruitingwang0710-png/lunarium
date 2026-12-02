@@ -1415,9 +1415,7 @@
    "reports": 557,
    "dreamers": 536,
    "theme": 7,
-   "motifs": [
-    "size"
-   ]
+   "motifs": []
   },
   {
    "no": 87,
@@ -3045,9 +3043,7 @@
    "reports": 180,
    "dreamers": 176,
    "theme": 12,
-   "motifs": [
-    "size"
-   ]
+   "motifs": []
   },
   {
    "no": 190,
@@ -4626,6 +4622,7 @@
   61,
   64,
   83,
+  86,
   99,
   105,
   106,

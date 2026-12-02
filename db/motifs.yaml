@@ -360,7 +360,7 @@
   zh: 坠落
   cat: action
   en_terms: [fall, fell, falling, fallen, plummet, plummeting, dropped off, tumbling]
-  en_not: [fall asleep, fell asleep, falling asleep, fall in love, fell in love, falling in love, fall love, fell love, falling love, fall apart, fell apart, falling apart]
+  en_not: [fall asleep, fell asleep, falling asleep, fall in love, fell in love, falling in love, fall love, fell love, falling love, fall apart, fell apart, falling apart, falling out, fell out, fall out]
   zh_terms: [掉下, 坠落, 摔, 跌, 往下掉, 掉进]
   lzh: [墜, 跌, 墮, 落地, 落井, 落水, 落廁]
   symbol: falling
@@ -967,8 +967,8 @@
   en: Growing or shrinking
   zh: 变大或变小
   cat: action
-  en_terms: [giant, gigantic, huge, tiny, shrinking, shrank, shrunk, grew taller, enormous]
-  zh_terms: [巨大, 变大, 变小, 缩小, 巨人]
+  en_terms: [i was tiny, i was huge, i was a giant, i became tiny, i became huge, i grew taller, shrinking, shrank, shrunk, grew giant]
+  zh_terms: [我变大, 我变小, 缩小, 变成巨人, 变成小人]
 - id: observer
   en: Seeing yourself from outside
   zh: 从外面看到自己

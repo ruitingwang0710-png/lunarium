@@ -17,7 +17,8 @@
 - text: 被追到死胡同里
   expect: [chased]
 - text: My teeth started crumbling and falling out
-  expect: [teeth, falling]
+  expect: [teeth]
+  reject: [falling]
 - text: 梦见掉牙，一颗接一颗
   expect: [teeth]
 - text: I fell asleep on the train and missed my stop
@@ -62,3 +63,10 @@
   expect: [butterfly]
 - text: I dreamed that I woke up, but I was still dreaming
   expect: [dream-in-dream]
+- text: I was chased by a huge snake
+  expect: [chased, snake]
+  reject: [size]
+- text: Suddenly I was tiny and everything around me was enormous
+  expect: [size]
+- text: I fell off the roof and kept falling
+  expect: [falling]

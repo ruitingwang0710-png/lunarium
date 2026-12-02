@@ -1,0 +1,124 @@
+---
+/**
+ * 英文写梦页（给 Instagram 链接打开用）：写下梦 → 解读卡片 → 补充细节再读 → 生成快拍分享卡。
+ * 全部在浏览器里完成：梦境文字不保存、不发送；数据随页面脚本一起下载。
+ */
+import App from '../../layouts/App.astro';
+import { url } from '../../lib/labels';
+import { SITE, FEELINGS } from '../../data/reading-en.js';
+import { SIGNS, SIGN_GLYPHS, SIGN_DATES } from '../../lib/sky.js';
+---
+
+<App>
+  <main id="main" class="app">
+    <header class="app-head">
+      <span class="brand"><span class="brand-moon" aria-hidden="true">☾</span> {SITE.name}</span>
+    </header>
+
+    <section id="write" class="screen" aria-labelledby="write-title">
+      <h1 id="write-title">What did you dream?</h1>
+      <p class="sub">{SITE.tagline}</p>
+
+      <form id="dream-form" class="card form" novalidate>
+        <label for="dream" class="visually-hidden">Your dream</label>
+        <textarea
+          id="dream"
+          rows="5"
+          maxlength="4000"
+          spellcheck="false"
+          autocomplete="off"
+          autocapitalize="sentences"
+          placeholder="Start anywhere. Teeth, exes, the ocean, being late for something…"></textarea>
+
+        <fieldset class="when">
+          <legend>When was this?</legend>
+          <div class="seg">
+            <label><input type="radio" name="when" value="last" checked /> Last night</label>
+            <label><input type="radio" name="when" value="pick" /> Another night</label>
+          </div>
+          <label class="date-pick" hidden>
+            <span>The morning I woke up</span>
+            <input type="date" id="wake-date" />
+          </label>
+        </fieldset>
+
+        <fieldset class="signs">
+          <legend>Your sign <span class="opt">(if you’re into that)</span></legend>
+          <div class="sign-grid" role="group" aria-label="Choose your sun sign">
+            {
+              SIGNS.map((s, i) => (
+                <button type="button" class="sign" data-sign={i} aria-pressed="false" aria-label={`${s} (${SIGN_DATES[i]})`} title={SIGN_DATES[i]}>
+                  <span class="glyph" aria-hidden="true">{SIGN_GLYPHS[i]}</span>
+                  <span class="sign-name">{s}</span>
+                </button>
+              ))
+            }
+          </div>
+        </fieldset>
+
+        <button type="submit" class="primary">Read my dream</button>
+        <p class="privacy">{SITE.privacy}</p>
+      </form>
+    </section>
+
+    <section id="reading" class="screen" hidden aria-labelledby="reading-title" tabindex="-1">
+      <div id="crisis" class="card crisis" hidden role="alert"></div>
+
+      <h2 id="reading-title" class="visually-hidden">Your dream reading</h2>
+
+      <div class="card found">
+        <h3>What we found</h3>
+        <p class="hint">Not in your dream? Tap × and it’s gone.</p>
+        <ul id="chips" class="chips" aria-live="polite"></ul>
+        <div class="add-row">
+          <label for="add-motif" class="visually-hidden">Add an image</label>
+          <input id="add-motif" list="motif-list" placeholder="Add something we missed" autocomplete="off" />
+          <datalist id="motif-list"></datalist>
+          <button type="button" id="add-btn" class="ghost">Add</button>
+        </div>
+        <p id="nothing" class="hint" hidden>
+          Nothing matched. Your subconscious went abstract — add something above, or a detail below.
+        </p>
+      </div>
+
+      <div id="cards" aria-live="polite"></div>
+
+      <div class="card refine">
+        <h3>Not quite it?</h3>
+        <p class="hint">How did it feel? Add one detail and we’ll read it again.</p>
+        <div class="feel-grid" role="group" aria-label="How did the dream feel?">
+          {FEELINGS.map((f) => (
+            <button type="button" class="feel" data-feel={f.id} aria-pressed="false">{f.label}</button>
+          ))}
+        </div>
+        <label for="detail" class="visually-hidden">Add a detail</label>
+        <textarea id="detail" rows="2" maxlength="1000" spellcheck="false" autocomplete="off" placeholder="One more thing that was there…"></textarea>
+        <button type="button" id="again" class="primary">Read again</button>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="make-card" class="primary">Make a Story card</button>
+        <button type="button" id="start-over" class="ghost">New dream</button>
+      </div>
+
+      <p class="disclaimer">{SITE.disclaimer}</p>
+      <p class="disclaimer"><a href={url('sources/')}>Every source, checked</a> (in Chinese, for now)</p>
+    </section>
+
+    <section id="share" class="screen" hidden aria-labelledby="share-title" tabindex="-1">
+      <h2 id="share-title">For your Story</h2>
+      <p class="sub">Images and sky only. Your words stay with you.</p>
+      <img id="card-img" alt="Story card for your dream" />
+      <p class="hint" id="save-hint">Press and hold to save.</p>
+      <div class="actions">
+        <button type="button" id="share-btn" class="primary" hidden>Share</button>
+        <button type="button" id="back" class="ghost">Back to the reading</button>
+      </div>
+    </section>
+  </main>
+</App>
+
+<script>
+  import { start } from '../../scripts/dream-app.js';
+  start();
+</script>

@@ -1,62 +1,75 @@
 # 《庄子》梦段的释义与校勘备注。英文与白话都是本站自译（不是 Legge 或其他现成译文），
-# 对应 excerpt（页面默认显示的那一截）。2026-12-01 经另一位编者独立复核（checked）。
+# 对应 excerpt（页面默认显示的那一截）；highlight_en 是从英文译文里摘出的一句，用在英文页卡片和分享卡上。2026-12-01 经另一位编者独立复核（checked）。
 
 - id: zz-qiwulun-10
+  highlight_en: "While we dream, we don't know we are dreaming — only on waking do we know it was a dream."
   gloss_en: "How do I know the dead don't regret having clung to life? Someone who dreams of drinking wine may wake up weeping; someone who dreams of weeping may wake up and go hunting. While we dream, we don't know we are dreaming — we may even interpret a dream inside the dream — and only on waking do we know it was a dream. There may be a great awakening, after which we know all this was a great dream; yet fools think they are awake and are sure they understand. Rulers, herdsmen — how stubborn! Confucius and you are both dreaming, and I, who say you are dreaming, am dreaming too. Such talk may be called the supreme paradox."
   gloss_zh: 我怎么知道死去的人不会后悔当初贪生呢？梦里饮酒作乐的人，早上醒来可能哭泣；梦里哭泣的人，早上醒来可能去打猎。正在做梦时，不知道自己在做梦；梦中还会给梦占卜，醒来才知道那是梦。要有一次大觉醒，才知道这一切是一场大梦，愚人却自以为清醒，自以为什么都明白。什么君主、牧人，真是固执浅陋！孔丘和你都在做梦；我说你们在做梦，我也在做梦。这样的话，可以叫作“吊诡”。
   note: 长梧子对瞿鹊子说的话。“丘也与汝”，Kanripo 作“女”。
   review: checked
 - id: zz-qiwulun-12
+  highlight_en: "He did not know whether he was Zhou who had dreamed of being a butterfly, or a butterfly dreaming of being Zhou."
   gloss_en: "Once Zhuang Zhou dreamed he was a butterfly — fluttering about, a butterfly perfectly content, not knowing it was Zhou. Suddenly he woke, and there he was, unmistakably Zhou. He did not know whether he was Zhou who had dreamed of being a butterfly, or a butterfly dreaming of being Zhou. Between Zhou and the butterfly there must be some distinction. This is called the transformation of things."
   gloss_zh: 从前庄周梦见自己变成蝴蝶，翩翩飞舞，是一只自在快活的蝴蝶，不知道自己是庄周。忽然醒来，分明又是庄周。不知是庄周梦见自己变成了蝴蝶，还是蝴蝶梦见自己变成了庄周？庄周和蝴蝶必定有所分别，这就叫“物化”。
   review: checked
 - id: zz-renjianshi-04
+  highlight_en: "The oak by the shrine appeared to him in a dream: 'I have long tried to be useless — and that is my great use.'"
   gloss_en: "'It is worthless timber, good for nothing — that is why it has lived so long.' Carpenter Shi went home, and the oak by the shrine appeared to him in a dream: 'What are you comparing me with — useful, fine-grained trees? Hawthorn, pear, orange, pomelo and the like — fruit-bearers all — are stripped and abused the moment their fruit ripens; their big branches are broken, the small ones torn off. Their talents make their lives bitter, so they die halfway instead of living out their years, bringing the blows of the vulgar world down on themselves. All things are like this. I have long tried to be useless; I came close to being cut down, and only now have I managed it — that is my great use. If I were useful, could I have grown this big? You and I are both things — why should one thing judge another? What would a useless man close to death know about a useless tree?' The carpenter woke and pondered the dream. His apprentice asked: 'If it wants to be useless, why serve as a shrine tree?' 'Hush!'"
   gloss_zh: “这是不成材的树，没有什么用处，所以才能这样长寿。”木匠石回家后，社坛边的栎树托梦对他说：“你拿什么跟我比？拿那些有用的良木吗？山楂、梨、橘、柚这类果树，果子一熟就被摘剥、受糟蹋，大枝被折断，小枝被扯下，是它们的才能害苦了自己的一生，所以活不到天年就半路夭折，自己招来世俗的打击。万物无不如此。我追求无用已经很久，几乎被砍死，如今才做到，这正是我的大用。假如我有用，还能长这么大吗？况且你和我都是物，何必互相评判？你这个快死的无用之人，又哪里懂得无用之木！”木匠醒来后琢磨这个梦。弟子问：“它一心求无用，为什么还做社树呢？”木匠说：“别说了！”
   note: “汝将恶乎比予哉”，Kanripo 作“女”。
   review: checked
 - id: zz-dazongshi-02
+  highlight_en: "The true people of old slept without dreaming and woke without worry."
   gloss_en: "Such people could climb heights without trembling, enter water without getting wet, enter fire without feeling the heat — this is knowledge that has risen all the way to the Way. The true people of old slept without dreaming and woke without worry; they ate without relishing their food and breathed deep. The true person breathes from the heels; ordinary people breathe from the throat."
   gloss_zh: 这样的人，登高不发抖，入水不沾湿，入火不觉热，这是智慧上达于道的境界。古时的真人，睡觉不做梦，醒来无忧虑，吃东西不求美味，呼吸深沉。真人的呼吸直达脚跟，常人的呼吸只到喉咙。
   review: checked
 - id: zz-dazongshi-08
+  highlight_en: "You dream you are a bird and soar into the sky; you dream you are a fish and sink into the depths. Is the one speaking now awake, or dreaming?"
   gloss_en: "And when about not to change, how can one know one has not already changed? Perhaps you and I are dreaming and have not yet begun to wake. Mengsun's body is startled by death, but his heart is unharmed; he moves from one dwelling to another, but nothing truly dies. Mengsun alone is awake: when others weep, he weeps too, simply because that is how things go. We all say 'I' to one another — but how do we know what this 'I' is? You dream you are a bird and soar into the sky; you dream you are a fish and sink into the depths. I can't tell whether the one speaking now is awake or dreaming. Delight comes before you can laugh, laughter before you can arrange it; rest in how things are arranged, let change carry you away, and you enter the single oneness of the open sky."
   gloss_zh: 正当不变化的时候，又怎么知道自己不是已经变化了呢？恐怕我和你都还在梦中，没有醒来吧！孟孙氏形体受惊，心神却不受损；就像换了一处住所，并没有真正死去。只有孟孙氏是清醒的，别人哭他也哭，不过是顺其自然。人们彼此说“我”，又怎么知道所谓的“我”究竟是什么？你梦见自己变成鸟，直飞上天；梦见自己变成鱼，沉入深渊。不知道现在说话的人，是醒着，还是在做梦？忽然遇到快意的事，来不及笑出来；笑声发出来，又来不及安排。安于自然的安排、随变化而去，就进入了寥廓纯一的天道。
   note: 孔子回答颜回关于孟孙才居丧的问题。
   review: checked
 - id: zz-tianyun-19
+  highlight_en: "He would get no peaceful dreams — he would be weighed down by nightmares again and again."
   gloss_en: "Master Jin said: 'Before the straw dogs are offered, they are kept in fine boxes and wrapped in embroidered cloth, and the priests fast before handling them. Once they have been used, passers-by trample their heads and backs and grass-gatherers burn them for cooking. If someone took them up again, boxed and wrapped them, and lived and slept beneath them, he would get no peaceful dreams — he would surely be weighed down by nightmares again and again. Now your master has taken up the used straw dogs of the ancient kings and gathers his disciples to live and sleep beneath them. So he had a tree cut down over him in Song, his tracks wiped out in Wei, and was stranded in Shang and Zhou — were those not his bad dreams? Surrounded between Chen and Cai, seven days without cooked food, with death next door — was that not his nightmare?'"
   gloss_zh: 师金说：“刍狗在祭祀前，用竹箱盛着，用绣巾盖着，主祭的人斋戒后才去捧它。祭祀完了，行人践踏它的头和背，拾草的人拿去烧火做饭罢了。如果再把它装回竹箱、盖上绣巾，在它下面起居睡觉，那人做不成安稳的梦，必定屡屡被梦魇压住。如今你的老师也拿来先王用过的刍狗，聚集弟子在下面起居睡卧。所以他在宋国被人砍树、在卫国被铲除足迹、在商周困窘，这不就是他的噩梦吗？在陈蔡之间被围，七天不能生火做饭，与死亡相邻，这不就是他的梦魇吗？”
   note: 眯，旧注释为“魇”，指睡中被压、做噩梦。
   review: checked
 - id: zz-keyi-05
+  highlight_en: "He sleeps without dreaming and wakes without worry."
   gloss_en: "He shines but does not dazzle; he can be trusted without making promises. He sleeps without dreaming and wakes without worry. His spirit is pure, and his soul never wearies."
   gloss_zh: 光明却不炫耀，诚信却不预先许诺。睡觉不做梦，醒来无忧虑。精神纯粹，魂魄不疲。
   review: checked
 - id: zz-zhile-14
+  highlight_en: "At midnight the skull appeared to him in a dream: 'Would you like to hear about death?'"
   gloss_en: "When he had finished speaking, he pulled the skull over, used it as a pillow and lay down. At midnight the skull appeared to him in a dream and said: 'You talk like a sophist. Everything you mention is a burden of the living; in death there is none of that. Would you like to hear about death?'"
   gloss_zh: 说完，庄子拉过髑髅，枕着它睡下。半夜，髑髅托梦说：“你说话像个辩士。你说的那些，都是活人的牵累，死了就没有这些了。你想听听死后的情形吗？”
   note: “视子所言”，Kanripo 作“诸子所言”。
   review: checked
 - id: zz-tianzifang-43
+  highlight_en: "Last night I dreamed of a good man, dark-skinned and bearded, riding a dappled horse."
   gloss_en: "King Wen wanted to raise the old man up and hand him the government, but feared his ministers and elder kin would be uneasy; he thought of giving the idea up, but could not bear to leave the people without such a heaven over them. So at dawn he told his officials: 'Last night I dreamed of a good man, dark-skinned and bearded, riding a dappled horse with red hooves on one side. He called out: \"Entrust your government to the old man of Zang, and the people may yet be healed!\"'"
   gloss_zh: 文王想提拔那位老人，把国政交给他，又怕大臣和父兄辈不安；想就此作罢，又不忍让百姓失去庇护。于是一早嘱咐大夫们说：“昨夜我梦见一位贤人，脸色黝黑，留着胡须，骑着杂色马，马蹄一侧是红的，他喊道：‘把你的国政托付给臧地的老人，百姓或许就能得救了！’”
   note: 维基文库此版作“黑色而劔”，Kanripo 作“黑色而髯”，Legge 英译作 bearded，释义从“髯”。Kanripo 又作“屬之夫夫”，此处从维基文库作“大夫”。
   review: checked
 - id: zz-tianzifang-49
+  highlight_en: "Why did he need to borrow a dream?"
   gloss_en: "Yan Yuan asked Confucius: 'Was King Wen still not perfect? Why did he need to borrow a dream?'"
   gloss_zh: 颜渊问孔子：“文王还没有达到至境吗？为什么还要借托梦来行事呢？”
   review: checked
 - id: zz-waiwu-13
+  highlight_en: "At midnight Lord Yuan dreamed of a man with loose, unbound hair peering in at a side gate."
   gloss_en: "At midnight Lord Yuan of Song dreamed of a man with loose, unbound hair peering in at a side gate, who said: 'I come from the deep pool of Zailu. I was on my way as an envoy from the Clear River to the court of the River Lord, but a fisherman named Yu Ju has caught me.'"
   gloss_zh: 宋元君半夜梦见一个披散头发的人在侧门窥看，说：“我来自宰路的深渊，奉清江之命出使河伯那里，被渔夫余且捉住了。”
   note: 梦中人是一只神龟所化；后文宋元君找到这只白龟，杀龟占卜。
   review: checked
 - id: zz-waiwu-22
+  highlight_en: "The sacred turtle could appear in Lord Yuan's dream, yet could not escape the fisherman's net."
   gloss_en: "Confucius said: 'The sacred turtle could appear in Lord Yuan's dream, yet could not escape Yu Ju's net; its wisdom could make seventy-two divination cracks without a single miss, yet could not escape having its belly cut open. So even knowledge has its limits, and even the spirit-like cannot reach everything.'"
   gloss_zh: 孔子说：“神龟能托梦给宋元君，却躲不开余且的渔网；它的灵验能让七十二次钻灼占卜无一失误，却躲不过剖腹之祸。可见智慧也有困窘的时候，神灵也有达不到的地方。”
   review: checked
 - id: zz-lieyukou-12
+  highlight_en: "He appeared in his father's dream and said: 'Why not come and look at my grave?'"
   gloss_en: "Ten years later, Huan took his own life. He appeared in his father's dream and said: 'It was I who made your son a Mohist. Why not come and look at my grave? It has already grown into autumn cypresses heavy with seed.'"
   gloss_zh: 十年后，缓自杀了。他托梦给父亲说：“让你的儿子成为墨家的，是我啊！为什么不来看看我的坟？坟上已经长成结了果实的秋柏了。”
   note: 缓是儒者，弟弟翟跟他学成墨家，兄弟相争，父亲偏向翟，缓因此自杀。“其良”有异文：成玄英疏说“亦有作垠字者，垠，冢也”；陆德明《经典释文》作“良或作埌，音浪，冢也”。两种异文都指坟墓。本条涉及自杀，网站谨慎展示。

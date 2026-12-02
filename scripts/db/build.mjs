@@ -15,6 +15,7 @@ import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
+import { compileMotifs, findMotifs } from '../../src/lib/dream-match.js';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const quiet = process.argv.includes('--quiet');
@@ -218,6 +219,7 @@ for (const p of passages) {
     display,
     gloss_en: a?.gloss_en ?? null,
     gloss_zh: a?.gloss_zh ?? null,
+    highlight_en: a?.highlight_en ?? null,
     note: a?.note ?? null,
     review: a?.review ?? 'auto',
   });
@@ -263,6 +265,60 @@ const db = {
 await mkdir(`${root}src/generated`, { recursive: true });
 const json = JSON.stringify(db);
 await writeFile(`${root}src/generated/dream-db.json`, json);
+
+// ── 英文写梦页用的精简数据：只留页面要显示和匹配的字段，手机上加载更快 ──
+const ZZ_TITLES = {
+  'zz-qiwulun': 'Qiwulun (Seeing Things as Equal)',
+  'zz-renjianshi': 'Renjianshi (In the Human World)',
+  'zz-dazongshi': 'Dazongshi (The Great Teacher)',
+  'zz-tianyun': 'Tianyun (The Turning of Heaven)',
+  'zz-keyi': 'Keyi (Constrained in Mind)',
+  'zz-zhile': 'Zhile (Utmost Joy)',
+  'zz-tianzifang': 'Tian Zifang',
+  'zz-waiwu': 'Waiwu (Outside Things)',
+  'zz-lieyukou': 'Lie Yukou',
+};
+const appSource = (id) => {
+  if (id === 'zhougong-ws') return { group: 'folk', label: 'The Duke of Zhou’s Book of Dreams', note: 'a Chinese folk dream book, centuries old' };
+  if (id === 'freud-brill') return { group: 'freud', label: 'Sigmund Freud, The Interpretation of Dreams', note: 'A. A. Brill’s 1913 translation' };
+  if (id.startsWith('zz-')) return { group: 'zhuangzi', label: `Zhuangzi, “${ZZ_TITLES[id] ?? id}”`, note: 'Chinese philosophy, c. 300 BCE' };
+  return { group: 'other', label: id, note: '' };
+};
+const compiledAll = compileMotifs(motifs);
+const app = {
+  motifs: db.motifs.map(({ id, en, cat, en_terms, zh_terms, en_not, zh_not, symbol, reddit }) => ({
+    id, en, cat, en_terms, zh_terms, en_not, zh_not, symbol,
+    // 只用“话题名前两个词就能认出这个意象”的话题，避免拿“北极熊、篱笆、开始追”这种话题代表“被追赶”
+    reddit: (() => {
+      const t = reddit?.find((r) => findMotifs(r.words.slice(0, 2).join(' ; ').replace(/-/g, ' '), compiledAll).some((m) => m.id === id));
+      return t ? { words: t.words, reports: t.reports } : null;
+    })(),
+  })),
+  redditTotal: db.reddit?.total_reports ?? null,
+  sources: Object.fromEntries(
+    [...new Set(out.map((p) => p.source))].map((id) => {
+      const s = sources.find((x) => x.id === id);
+      return [id, { ...appSource(id), url: s?.url ?? null }];
+    }),
+  ),
+  passages: out
+    .filter((p) => p.display !== 'hidden' && p.gloss_en && p.motifs.length)
+    .map((p) => ({
+      id: p.id,
+      source: p.source,
+      kind: p.kind,
+      motifs: p.motifs,
+      tone: p.tone,
+      caution: p.display === 'caution',
+      gloss: p.gloss_en,
+      highlight: p.highlight_en ?? null,
+      heavy: p.flags.some((f) => ['death', 'death-omen', 'illness-omen'].includes(f)),
+      // 解梦书条目短，附上原文（繁体）做装饰；弗洛伊德附英文原文；《庄子》段落长，只用译文
+      original: p.kind === 'omen' ? p.text : p.lang === 'en' ? p.text : null,
+      voice: p.voice,
+    })),
+};
+await writeFile(`${root}src/generated/dream-app.json`, JSON.stringify(app));
 
 // ── 非商业资料包（单独输出，DREAMBANK=0 时不生成） ──────────
 const packFile = `${root}db/packs/dreambank/reports.jsonl`;

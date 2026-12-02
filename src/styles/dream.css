@@ -1,0 +1,416 @@
+/* 写梦页：夜色主题，手机优先（Instagram 内置浏览器），不加载任何网络字体 */
+:root {
+  --bg-1: #140f2e;
+  --bg-2: #2b2058;
+  --bg-3: #5b3a7a;
+  --ink: #f6eefc;
+  --ink-soft: #cfc3e6;
+  --ink-faint: #a99cc6;
+  --card: rgba(255, 255, 255, 0.07);
+  --card-line: rgba(255, 255, 255, 0.14);
+  --accent: #f4c6d7;
+  --accent-ink: #2a1740;
+  --gold: #fbeed6;
+  --focus: #ffe08a;
+  --danger: #ffb4b4;
+  --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body.night {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: linear-gradient(170deg, var(--bg-1) 0%, var(--bg-2) 55%, var(--bg-3) 100%) fixed;
+  color: var(--ink);
+  font: 17px/1.55 var(--sans);
+}
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 28% 72%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 46% 34%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 63% 12%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 78% 56%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 88% 24%, #fff 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 8% 88%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 54% 92%, #fff 50%, transparent 51%);
+  opacity: 0.55;
+}
+.app {
+  position: relative;
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(32px, env(safe-area-inset-bottom))
+    max(16px, env(safe-area-inset-left));
+}
+.app-head {
+  padding: 4px 0 18px;
+}
+.brand {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  color: var(--gold);
+}
+.brand-moon {
+  font-size: 1.2em;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 0.4em;
+}
+h1 {
+  font-size: clamp(2rem, 9vw, 2.6rem);
+}
+h2 {
+  font-size: 1.7rem;
+}
+h3 {
+  font-size: 1.25rem;
+  color: var(--gold);
+}
+p {
+  margin: 0 0 0.75em;
+}
+a {
+  color: var(--accent);
+}
+.sub {
+  color: var(--ink-soft);
+  font-family: var(--serif);
+  font-style: italic;
+  margin-bottom: 1.2em;
+}
+.hint,
+.source,
+.disclaimer,
+.privacy {
+  color: var(--ink-faint);
+  font-size: 0.86rem;
+}
+.privacy {
+  text-align: center;
+  margin: 0.9em 0 0;
+}
+.disclaimer {
+  text-align: center;
+  margin-top: 1.2em;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--card-line);
+  border-radius: 20px;
+  padding: 18px 18px 14px;
+  margin: 0 0 14px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.screen:focus {
+  outline: none;
+}
+
+/* 表单 */
+textarea,
+input[type='date'],
+.add-row input {
+  width: 100%;
+  font: inherit;
+  font-size: 17px; /* ≥16px，避免 iOS 聚焦时放大 */
+  color: var(--ink);
+  background: rgba(10, 6, 30, 0.45);
+  border: 1px solid var(--card-line);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+textarea {
+  resize: vertical;
+  font-family: var(--serif);
+  line-height: 1.5;
+}
+textarea::placeholder,
+input::placeholder {
+  color: var(--ink-faint);
+}
+[aria-invalid='true'] {
+  border-color: var(--danger) !important;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 16px 0 0;
+}
+legend {
+  font-family: var(--serif);
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.opt {
+  color: var(--ink-faint);
+  font-size: 0.85em;
+}
+.seg {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.seg label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid var(--card-line);
+  border-radius: 999px;
+  min-height: 44px;
+}
+.date-pick {
+  display: grid;
+  gap: 6px;
+  margin-top: 10px;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+.sign-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+.sign,
+.feel {
+  font: inherit;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--card-line);
+  border-radius: 14px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.sign {
+  display: grid;
+  justify-items: center;
+  padding: 6px 2px;
+}
+.sign .glyph {
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+.sign-name {
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+}
+.sign[aria-pressed='true'],
+.feel[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+.sign[aria-pressed='true'] .sign-name {
+  color: var(--accent-ink);
+}
+
+button.primary,
+button.ghost {
+  font: 600 1rem/1.2 var(--sans);
+  border-radius: 999px;
+  min-height: 48px;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+button.primary {
+  width: 100%;
+  margin-top: 18px;
+  background: linear-gradient(90deg, #f4c6d7, #fbeed6);
+  color: var(--accent-ink);
+  border: 0;
+  box-shadow: 0 6px 24px rgba(244, 198, 215, 0.25);
+}
+button.ghost {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--card-line);
+}
+button.small {
+  min-height: 40px;
+  padding: 8px 14px;
+  font-size: 0.86rem;
+  margin-top: 4px;
+}
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* 解读 */
+.chips {
+  list-style: none;
+  padding: 0;
+  margin: 4px 0 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: rgba(244, 198, 215, 0.16);
+  border: 1px solid rgba(244, 198, 215, 0.4);
+  border-radius: 999px;
+  padding: 2px 2px 2px 14px;
+}
+.chip button {
+  font: inherit;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.add-row {
+  display: flex;
+  gap: 8px;
+}
+.add-row button {
+  flex: none;
+}
+.sky-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.sky-row svg {
+  flex: none;
+}
+.moon-dark {
+  fill: rgba(255, 255, 255, 0.1);
+  stroke: rgba(255, 255, 255, 0.25);
+  stroke-width: 1;
+}
+.moon-lit {
+  fill: var(--gold);
+  filter: drop-shadow(0 0 6px rgba(251, 238, 214, 0.6));
+}
+.sky-name {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  margin: 0;
+}
+.quote {
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  line-height: 1.5;
+}
+.original {
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+.original.en {
+  letter-spacing: 0;
+  font-family: var(--serif);
+  font-size: 0.98rem;
+}
+.frame {
+  font-style: italic;
+  color: var(--ink-soft);
+  font-family: var(--serif);
+}
+details summary {
+  cursor: pointer;
+  color: var(--accent);
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+}
+.questions ul {
+  margin: 0;
+  padding-left: 1.2em;
+  font-family: var(--serif);
+  font-size: 1.08rem;
+}
+.questions li {
+  margin-bottom: 0.5em;
+}
+.feel-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.feel {
+  font-size: 0.86rem;
+}
+.crisis {
+  border-color: var(--danger);
+  background: rgba(255, 180, 180, 0.1);
+}
+.crisis h3 {
+  color: var(--danger);
+}
+.crisis a {
+  display: inline-block;
+  min-height: 40px;
+  padding: 8px 0;
+}
+.actions {
+  display: grid;
+  gap: 10px;
+  margin-top: 6px;
+}
+.actions button.primary {
+  margin-top: 0;
+}
+#card-img {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto 12px;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  -webkit-touch-callout: default;
+}
+#save-hint {
+  text-align: center;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+[hidden] {
+  display: none !important;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .screen:not([hidden]) {
+    animation: rise 0.35s ease-out;
+  }
+  /* 只做位移、不做淡入：动画万一被暂停（后台标签页等），内容也不会停在透明状态 */
+  @keyframes rise {
+    from {
+      transform: translateY(8px);
+    }
+  }
+}
