@@ -6,6 +6,8 @@
  *         以 e 结尾的词兼容 -s/-d 和去 e 加 -ing（chase → chased / chasing）。
  *         先删掉 en_not 里的短语再匹配（fall asleep 不算坠落）。
  *   中文：子串匹配；先删掉 zh_not 里的词再匹配（飞机 不算飞翔）。
+ *   en_more / zh_more：db/vocab/ 里的扩充词表（WordNet 下位词、常见拼错等），规则同上，
+ *         英文部分查表而不是逐条正则，几千个词也不会拖慢手机。
  */
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -20,16 +22,78 @@ function termPattern(term) {
   return `${body}(?:s|es|ed|ing)?`;
 }
 
-/** 把词表预编译成正则，页面加载时做一次 */
+// ── 扩充词表（en_more / zh_more）：几千个词，不能每个词一条正则，改成查表 ──
+// 英文按词切开（连字符当空格，kitty-cat 和 kitty cat 一样），短语最后一个词还原词尾后查表。
+const TOKEN = /[a-z]+(?:'[a-z]+)*/g;
+const PLAIN = /^[a-z]+(?:'[a-z]+)*(?:[\s-]+[a-z]+(?:'[a-z]+)*)*$/;
+const keyOf = (term) => term.toLowerCase().trim().split(/[\s-]+/).join(' ');
+
+/** 一个词可能的原形：cobras → cobra，strangled → strangle，choking → choke，stabbing → stab */
+function stems(w) {
+  const out = [w];
+  const cut = (n) => w.slice(0, -n);
+  if (w.endsWith("'s")) out.push(cut(2));
+  if (w.endsWith('s')) out.push(cut(1));
+  if (w.endsWith('es')) out.push(cut(2));
+  if (w.endsWith('ies') || w.endsWith('ied')) out.push(`${cut(3)}y`);
+  if (w.endsWith('d')) out.push(cut(1));
+  for (const suf of ['ed', 'ing']) {
+    if (!w.endsWith(suf)) continue;
+    const b = cut(suf.length);
+    out.push(b);
+    if (suf === 'ing' && !b.endsWith('e')) out.push(`${b}e`);
+    if (/([^aeiou])\1$/.test(b)) out.push(b.slice(0, -1));
+  }
+  return out;
+}
+
+/** 把词表预编译成正则和查找表，页面加载时做一次 */
 export function compileMotifs(motifs) {
-  return motifs.map((m) => {
+  const index = new Map(); // 'great white shark' → [意象序号, …]
+  let maxWords = 1;
+  const compiled = motifs.map((m, i) => {
     const en = (m.en_terms ?? []).map((t) => ({
       term: t,
       re: new RegExp(`(?<![a-z])${termPattern(t)}(?![a-z])`, 'i'),
     }));
+    for (const t of m.en_more ?? []) {
+      if (!PLAIN.test(t.toLowerCase().trim())) {
+        en.push({ term: t, re: new RegExp(`(?<![a-z])${termPattern(t)}(?![a-z])`, 'i') });
+        continue;
+      }
+      const k = keyOf(t);
+      const list = index.get(k) ?? [];
+      if (!list.includes(i)) list.push(i);
+      index.set(k, list);
+      maxWords = Math.max(maxWords, k.split(' ').length);
+    }
     const enNot = (m.en_not ?? []).map((t) => new RegExp(`(?<![a-z])${escapeRe(t.toLowerCase()).replace(/\s+/g, '\\s+')}(?![a-z])`, 'gi'));
-    return { id: m.id, en, enNot, zh: m.zh_terms ?? [], zhNot: m.zh_not ?? [] };
+    return { id: m.id, en, enNot, zh: [...(m.zh_terms ?? []), ...(m.zh_more ?? [])], zhNot: m.zh_not ?? [] };
   });
+  compiled.index = index;
+  compiled.maxWords = maxWords;
+  return compiled;
+}
+
+/** 在扩充词表里查：返回 [{motif: 序号, start, end}] */
+function lookup(lower, compiled) {
+  const { index, maxWords } = compiled;
+  if (!index?.size) return [];
+  const toks = [...lower.matchAll(TOKEN)].map((r) => ({ w: r[0], start: r.index, end: r.index + r[0].length }));
+  const out = [];
+  for (let i = 0; i < toks.length; i++) {
+    let prefix = '';
+    for (let n = 1; n <= maxWords && i + n <= toks.length; n++) {
+      const last = toks[i + n - 1];
+      // 短语中间只能隔空格或连字符，不能跨标点（“snake. Then”不算 snake then）
+      if (n > 1 && !/^[\s-]+$/.test(lower.slice(toks[i + n - 2].end, last.start))) break;
+      for (const s of new Set(stems(last.w))) {
+        for (const motif of index.get(prefix + s) ?? []) out.push({ motif, start: toks[i].start, end: last.end });
+      }
+      prefix += `${last.w} `;
+    }
+  }
+  return out;
 }
 
 /**
@@ -37,21 +101,34 @@ export function compileMotifs(motifs) {
  * @returns {{id: string, hits: string[]}[]} 每个意象命中的词（去重），按首次出现位置排序
  */
 export function findMotifs(text, compiled) {
+  const lower = ` ${String(text).toLowerCase().replace(/[\u2018\u2019]/g, "'")} `;
+  const extra = new Map();
+  for (const h of lookup(lower, compiled)) {
+    const list = extra.get(h.motif) ?? [];
+    list.push(h);
+    extra.set(h.motif, list);
+  }
   const out = [];
-  const lower = ` ${String(text).toLowerCase()} `;
-  for (const m of compiled) {
+  compiled.forEach((m, mi) => {
+    // 删掉 en_not 时用等长空格替换，这样查表得到的位置仍然对得上
     let en = lower;
-    for (const re of m.enNot) en = en.replace(re, ' ');
+    for (const re of m.enNot) en = en.replace(re, (s) => ' '.repeat(s.length));
     let zh = String(text);
     for (const w of m.zhNot) zh = zh.split(w).join('　');
     const hits = [];
     let first = Infinity;
-    for (const { term, re } of m.en) {
+    for (const { re } of m.en) {
       const r = re.exec(en);
       if (r) {
         hits.push(r[0].trim());
         first = Math.min(first, r.index);
       }
+    }
+    for (const h of extra.get(mi) ?? []) {
+      const word = lower.slice(h.start, h.end);
+      if (en.slice(h.start, h.end) !== word) continue; // 落在 en_not 短语里
+      hits.push(word);
+      first = Math.min(first, h.start);
     }
     for (const w of m.zh) {
       const i = zh.indexOf(w);
@@ -61,7 +138,7 @@ export function findMotifs(text, compiled) {
       }
     }
     if (hits.length) out.push({ id: m.id, hits: [...new Set(hits)], first });
-  }
+  });
   return out.sort((a, b) => a.first - b.first).map(({ id, hits }) => ({ id, hits }));
 }
 

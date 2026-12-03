@@ -132,6 +132,13 @@ export const OMEN_FRAMES = {
 };
 
 /** Local check only: if the dream mentions wanting to die, self-harm or abuse, show support first */
+// 过场动画里一句句换着出现的字（写完梦 → 解读、再读一次、生成分享卡）
+export const INTERLUDE = {
+  reading: ['Finding the moon that night…', 'Opening the old dream book…', 'Asking Freud…'],
+  again: ['Reading it again…'],
+  share: ['Drawing your card…'],
+};
+
 export const CRISIS = {
   pattern:
     /\b(kill(ing)? myself|suicid\w*|end(ing)? my life|wan(t|ted|na) to die|self[- ]?harm\w*|hurt(ing)? myself|cut(ting)? myself|rap(e|ed)\b|sexual(ly)? assault\w*|abus(e|ed|ing) me)|自杀|想死|轻生|自残|割腕|强奸|性侵/i,

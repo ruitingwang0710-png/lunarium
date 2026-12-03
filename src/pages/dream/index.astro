@@ -15,6 +15,11 @@ import { SIGNS, SIGN_GLYPHS, SIGN_DATES } from '../../lib/sky.js';
       <span class="brand"><span class="brand-moon" aria-hidden="true">☾</span> {SITE.name}</span>
     </header>
 
+    <div id="veil" class="veil" hidden>
+      <div id="veil-moon" class="veil-moon" aria-hidden="true"></div>
+      <p id="veil-line" class="veil-line" role="status" aria-live="polite"></p>
+    </div>
+
     <section id="write" class="screen" aria-labelledby="write-title">
       <h1 id="write-title">What did you dream?</h1>
       <p class="sub">{SITE.tagline}</p>

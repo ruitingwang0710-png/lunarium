@@ -3,6 +3,7 @@
  * 构建梦境数据库：校验 → 计算派生字段 → 输出给网站用的 JSON → 打印覆盖率。
  *
  *   输入  db/motifs.yaml              意象词表
+ *         db/vocab/*.json             扩充词表（WordNet 下位词、常见拼错等，见 load-motifs.mjs）
  *         db/passages/*.jsonl          原文条目（由 import 脚本生成，不手改）
  *         db/annotations/*.yaml        人工补充：释义、标签增删、展示限制、备注
  *         src/data/sources.yaml        出处登记表（与网站共用）
@@ -16,6 +17,7 @@ import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { compileMotifs, findMotifs } from '../../src/lib/dream-match.js';
+import { loadMotifs, coreOnly } from './load-motifs.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const quiet = process.argv.includes('--quiet');
@@ -23,7 +25,7 @@ const errors = [];
 const err = (m) => errors.push(m);
 
 // ── 读取 ────────────────────────────────────────────────
-const motifs = YAML.parse(await readFile(`${root}db/motifs.yaml`, 'utf8'));
+const { motifs, vocab } = await loadMotifs(root);
 const sources = YAML.parse(await readFile(`${root}src/data/sources.yaml`, 'utf8'));
 const sourceIds = new Set(sources.map((s) => s.id));
 
@@ -77,7 +79,7 @@ for (const m of motifs) {
   if (!m.en || !m.zh) err(`意象 ${m.id} 缺少 en 或 zh 显示名`);
   if (!CATS.includes(m.cat)) err(`意象 ${m.id} 的 cat 不在 ${CATS.join('/')} 之中`);
   if (!(m.en_terms?.length || m.zh_terms?.length)) err(`意象 ${m.id} 没有任何输入匹配词`);
-  for (const k of ['en_terms', 'zh_terms', 'en_not', 'zh_not', 'lzh', 'lzh_not']) {
+  for (const k of ['en_terms', 'zh_terms', 'en_more', 'zh_more', 'en_not', 'zh_not', 'lzh', 'lzh_not']) {
     if (m[k] && (!Array.isArray(m[k]) || m[k].some((t) => typeof t !== 'string' || !t.trim()))) err(`意象 ${m.id} 的 ${k} 里有空词或非字符串`);
   }
   if (m.symbol && !existsSync(`${symbolDir}/${m.symbol}.md`)) err(`意象 ${m.id} 的 symbol 指向不存在的页面：${m.symbol}`);
@@ -253,8 +255,8 @@ if (errors.length) {
 const usedSources = [...new Set([...out.map((p) => p.source), ...(tax ? ['das2025'] : [])])];
 const db = {
   version: 1,
-  motifs: motifs.map(({ id, en, zh, cat, en_terms, zh_terms, en_not, zh_not, symbol }) => ({
-    id, en, zh, cat, en_terms, zh_terms, en_not, zh_not, symbol, reddit: redditFor(id),
+  motifs: motifs.map(({ id, en, zh, cat, en_terms, zh_terms, en_more, zh_more, en_not, zh_not, symbol }) => ({
+    id, en, zh, cat, en_terms, zh_terms, en_more, zh_more, en_not, zh_not, symbol, reddit: redditFor(id),
   })),
   reddit: tax ? { source: 'das2025', total_reports: tax.total_reports, themes: tax.themes } : null,
   sources: sources
@@ -284,10 +286,11 @@ const appSource = (id) => {
   if (id.startsWith('zz-')) return { group: 'zhuangzi', label: `Zhuangzi, “${ZZ_TITLES[id] ?? id}”`, note: 'Chinese philosophy, c. 300 BCE' };
   return { group: 'other', label: id, note: '' };
 };
-const compiledAll = compileMotifs(motifs);
+// 挑 Reddit 话题只用核心词表：扩充词表太宽，会把不相干的话题算进来
+const compiledAll = compileMotifs(coreOnly(motifs));
 const app = {
-  motifs: db.motifs.map(({ id, en, cat, en_terms, zh_terms, en_not, zh_not, symbol, reddit }) => ({
-    id, en, cat, en_terms, zh_terms, en_not, zh_not, symbol,
+  motifs: db.motifs.map(({ id, en, cat, en_terms, zh_terms, en_more, zh_more, en_not, zh_not, symbol, reddit }) => ({
+    id, en, cat, en_terms, zh_terms, en_more, zh_more, en_not, zh_not, symbol,
     // 只用“话题名前两个词就能认出这个意象”的话题，避免拿“北极熊、篱笆、开始追”这种话题代表“被追赶”
     reddit: (() => {
       const t = reddit?.find((r) => findMotifs(r.words.slice(0, 2).join(' ; ').replace(/-/g, ' '), compiledAll).some((m) => m.id === id));
@@ -295,6 +298,11 @@ const app = {
     })(),
   })),
   redditTotal: db.reddit?.total_reports ?? null,
+  // 扩充词表的出处和许可声明（WordNet 许可要求声明随数据一起分发）
+  notices: [
+    ...vocab.map((v) => `db/vocab/${v.file}: ${v.source}`),
+    ...(vocab.some((v) => v.file === 'wordnet-en.json') ? [await readFile(`${root}db/vocab/LICENSE-wordnet.txt`, 'utf8')] : []),
+  ],
   sources: Object.fromEntries(
     [...new Set(out.map((p) => p.source))].map((id) => {
       const s = sources.find((x) => x.id === id);
@@ -360,6 +368,9 @@ for (const m of compiledLzh) for (const t of m.lzh) if (!out.some((p) => p.dream
 
 console.log(`✓ 数据库：${motifs.length} 个意象，${out.length} 条原文（${usedSources.length} 个出处），${annotations.size} 条人工补充 → src/generated/dream-db.json（${(json.length / 1024).toFixed(0)} KB）；DreamBank 资料包 ${packCount} 篇`);
 if (!quiet) {
+  const count = (k) => motifs.reduce((n, m) => n + (m[k]?.length ?? 0), 0);
+  console.log(`  匹配词：英文 ${count('en_terms')} 核心 + ${count('en_more')} 扩充，中文 ${count('zh_terms')} 核心 + ${count('zh_more')} 扩充`);
+  for (const v of vocab) console.log(`    db/vocab/${v.file}（${v.lang}）${v.terms} 个词`);
   console.log(`  有意象标签的条目：${tagged.length}/${out.length}（${((tagged.length / out.length) * 100).toFixed(1)}%）`);
   console.log(`  吉凶倾向（自动）：${Object.entries(toneCount).map(([k, v]) => `${k} ${v}`).join('，')}`);
   console.log(`  展示：${Object.entries(displayCount).map(([k, v]) => `${k} ${v}`).join('，')}`);

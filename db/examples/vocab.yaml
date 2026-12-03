@@ -1,0 +1,62 @@
+# 扩充词表（db/vocab/）的检索样例：长尾说法、拼错、口语，以及扩充后容易出现的误判。
+# 格式同 core.yaml。
+
+# ── 长尾说法：扩充前认不出 ──
+- text: 被chock
+  expect: [cant-breathe]
+- text: I was getting chocked and couldn't breathe
+  expect: [cant-breathe]
+- text: someone strangled me in my sleep
+  expect: [cant-breathe]
+- text: 有人掐我脖子
+  expect: [killing]
+- text: 梦见被掐脖子，喘不上气
+  expect: [killing]
+- text: a cobra bit my hand
+  expect: [snake]
+- text: a great white shark circled our boat
+  expect: [fish, boat]
+  reject: [sea-creature]
+- text: a hermit crab and some sea snails on the sand
+  expect: [sea-creature]
+- text: a black widow crawled up my arm
+  expect: [spider]
+- text: we were asphyxiating in the elevator
+  expect: [cant-breathe, stairs]
+- text: I was wearing a tuxedo at my own wedding
+  expect: [clothes, wedding]
+- text: a wyvern circled the castle
+  expect: [dragon, house]
+- text: 梦见喜鹊落在窗台上
+  expect: [bird]
+- text: 下暴雨，旋风把房子卷走了
+  expect: [storm, rain, house]
+- text: 被马蜂蛰了
+  expect: [insects]
+  reject: [horse]
+- text: 梦见银河里有很多星星
+  expect: [stars]
+  reject: [water, jewelry]
+- text: I was so tipsy at the party
+  expect: [drinking, music]
+
+# ── 误判：这些话里不该出现对应意象 ──
+- text: my friend Tom and I took a trip to Turkey
+  reject: [cat, bird]
+- text: she was slaying in a red dress
+  reject: [killing]
+- text: I cared about him so much
+  reject: [car]
+- text: my phone wouldn't work
+  reject: [work]
+- text: the sun rose over the hills
+  reject: [flower]
+- text: ill never forget that dream
+  reject: [illness]
+- text: I ate a plum in the kitchen
+  reject: [tree]
+# 英文意象叫 Drinking & alcohol，drank water 也算；中文意象叫“喝酒”，喝水不算
+- text: 我喝了一杯水
+  reject: [drinking]
+- text: 用信用卡付钱
+  reject: [writing]

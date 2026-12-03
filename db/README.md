@@ -13,6 +13,7 @@
 | `raw/` | 原始资料快照，例如维基文库固定修订版的 wikitext | 导入新资料时放进来，之后不改 |
 | `passages/*.jsonl` | 原文条目，一行一条，只有原文和位置 | 由 `scripts/db/import-*.mjs` 生成，**不要手改** |
 | `motifs.yaml` | 意象词表：显示名、中英文输入匹配词、给古籍打标签用的字 | 人工维护 |
+| `vocab/*.json` | 扩充词表：认出访客写的长尾说法（cobra、asphyxiate、喜鹊……），构建时并入 `en_more` / `zh_more`，格式见 `scripts/db/load-motifs.mjs` | `wordnet-en.json` 由 `scripts/db/import-wordnet.mjs` 按 `vocab/wordnet-anchors.yaml` 生成（许可声明见 `vocab/LICENSE-wordnet.txt`）；`curated-*.json`（同义词、口语、拼错）和 `zh-titles.json` 人工维护 |
 | `annotations/*.yaml` | 人工补充：释义、标签修正、吉凶修正、展示限制、校勘备注 | 人工维护 |
 | `examples/*.yaml` | 检索样例：同一情节的不同说法，以及应认出的意象 | 人工维护，单独统计 |
 | `taxonomy/das2025.json` | Reddit 梦境研究的 22 个主题、217 个话题，以及话题与意象的自动对应 | 由 `scripts/db/import-das2025.mjs` 生成 |

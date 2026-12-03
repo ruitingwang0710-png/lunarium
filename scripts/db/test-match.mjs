@@ -7,9 +7,10 @@ import { readdir, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { compileMotifs, findMotifs } from '../../src/lib/dream-match.js';
+import { loadMotifs } from './load-motifs.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
-const motifs = YAML.parse(await readFile(`${root}db/motifs.yaml`, 'utf8'));
+const { motifs } = await loadMotifs(root);
 const ids = new Set(motifs.map((m) => m.id));
 const compiled = compileMotifs(motifs);
 let total = 0;

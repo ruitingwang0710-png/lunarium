@@ -535,3 +535,27 @@
   open_access: true
   rights: 原文属公有领域（维基文库标为 Pd-old）。条目拆分、标签和释义为本站所作。
   verified: 2026-12-01
+
+# ───────────── 词表（只用来认出访客写的意象，不作为解读出处） ─────────────
+
+- id: oewn2025
+  perspective: other
+  type: dataset
+  short: Open English WordNet 2025
+  citation: "Open English WordNet, 2025 edition. The Open English WordNet Team. https://github.com/globalwordnet/english-wordnet （源自 Princeton WordNet 3.1，© 2011 Princeton University）"
+  url: https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition
+  open_access: true
+  method: 英文词汇数据库。本站从每个意象对应的词义往下取下位词（例如“蛇”下面的 cobra、python），过滤掉人名、地名和有别的常用意思的词，得到 8,000 多个英文匹配词，见 db/vocab/wordnet-en.json。
+  rights: CC BY 4.0，并须保留 Princeton WordNet 许可声明；声明全文见仓库 db/vocab/LICENSE-wordnet.txt。本站只用词形和上下位关系，不转载释义。
+  verified: 2026-12-04
+
+- id: zhougong-engine-titles
+  perspective: other
+  type: dataset
+  short: zhougong-dreams-engine 梦境标题索引
+  citation: "wang-er-1-2003. zhougong-dreams-engine（dream_modern_idx.json，9,467 个梦境标题）. GitHub. https://github.com/wang-er-1-2003/zhougong-dreams-engine"
+  url: https://github.com/wang-er-1-2003/zhougong-dreams-engine
+  open_access: true
+  method: 本站只取其中的标题词（如“喜鹊”“郁金香”“飓风”）作为中文匹配词的候选，由编者逐个归到意象，见 db/vocab/zh-titles.json。
+  rights: 仓库以 MIT 许可发布。正文解梦内容来自网络、来源不明，本站不使用；标题词本身只是普通词语。
+  verified: 2026-12-04

@@ -10,7 +10,7 @@ import { compileMotifs, findMotifs, findPassages } from '../lib/dream-match.js';
 import { nightSky, SIGNS, SIGN_GLYPHS } from '../lib/sky.js';
 import {
   SITE, PHASES, MOON_SIGNS, SUN_SIGNS, FEELINGS, MOTIF_QUESTIONS, CATEGORY_QUESTIONS,
-  GENERAL_QUESTIONS, OMEN_FRAMES, CRISIS,
+  GENERAL_QUESTIONS, OMEN_FRAMES, CRISIS, INTERLUDE,
 } from '../data/reading-en.js';
 
 const $ = (sel) => document.querySelector(sel);
@@ -45,12 +45,48 @@ function el(tag, props = {}, ...children) {
   for (const c of children.flat()) if (c) n.append(c);
   return n;
 }
+let enterTimer;
 const show = (id) => {
   for (const s of ['write', 'reading', 'share']) $(`#${s}`).hidden = s !== id;
   const target = $(`#${id}`);
+  // 进场：卡片一张接一张从模糊里浮出来（样式在 dream.css，系统关了动画就不放）。
+  // 过一会儿去掉 enter，之后删标签、加意象时重画的卡片就不再重放动画。
+  [...target.querySelectorAll('.card, #card-img')].forEach((c, i) => c.style.setProperty('--i', String(i)));
+  target.classList.add('enter');
+  clearTimeout(enterTimer);
+  enterTimer = setTimeout(() => target.classList.remove('enter'), 2400);
   window.scrollTo({ top: 0, behavior: 'instant' });
   if (id !== 'write') target.focus({ preventScroll: true });
 };
+
+/* ───────────── 过场 ───────────── */
+// 换页前盖一层夜空：那晚真实的月相，下面一句句换着字。只是动画，不影响结果；系统关了动画就直接跳过。
+const motionOK = () => !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+async function interlude(lines, phase, perLine = 700) {
+  if (!motionOK()) return;
+  const veil = $('#veil');
+  $('#veil-moon').replaceChildren(moonIcon(phase, 120));
+  veil.classList.remove('leaving');
+  veil.hidden = false;
+  const line = $('#veil-line');
+  for (const t of lines) {
+    line.textContent = t;
+    line.classList.remove('swap');
+    void line.offsetWidth; // 重新触发这一句的淡入
+    line.classList.add('swap');
+    await wait(perLine);
+  }
+}
+function liftVeil() {
+  const veil = $('#veil');
+  if (veil.hidden) return;
+  veil.classList.add('leaving');
+  setTimeout(() => {
+    veil.hidden = true;
+    veil.classList.remove('leaving');
+  }, 500);
+}
 const truncate = (s, n) => (s.length > n ? `${s.slice(0, n).replace(/\s+\S*$/, '')}…` : s);
 
 /* ───────────── 天象 ───────────── */
@@ -407,6 +443,16 @@ function drawCard() {
   return c;
 }
 async function openShare() {
+  const veil = interlude(INTERLUDE.share, lastReading.sky.phase, 900);
+  try {
+    await prepareShare();
+    await veil;
+    show('share');
+  } finally {
+    liftVeil();
+  }
+}
+async function prepareShare() {
   const canvas = drawCard();
   $('#card-img').src = canvas.toDataURL('image/png');
   const shareBtn = $('#share-btn');
@@ -419,7 +465,6 @@ async function openShare() {
       shareBtn.onclick = () => navigator.share({ files: [file] }).catch(() => {});
     }
   }
-  show('share');
 }
 
 /* ───────────── 启动 ───────────── */
@@ -456,8 +501,14 @@ export function start() {
     Object.assign(state, { detail: '', removed: new Set(), added: [], feelings: new Set(), cycle: {} });
     $('#detail').value = '';
     for (const f of document.querySelectorAll('.feel')) f.setAttribute('aria-pressed', 'false');
-    await render();
-    show('reading');
+    const veil = interlude(INTERLUDE.reading, nightSky(wakeDate()).phase);
+    try {
+      await render();
+      await veil;
+      show('reading');
+    } finally {
+      liftVeil();
+    }
   });
   for (const b of document.querySelectorAll('.feel')) {
     b.addEventListener('click', () => {
@@ -493,8 +544,14 @@ export function start() {
   $('#again').addEventListener('click', async () => {
     state.detail = $('#detail').value.trim();
     state.cycle = {};
-    await render();
-    show('reading');
+    const veil = interlude(INTERLUDE.again, nightSky(wakeDate()).phase, 900);
+    try {
+      await render();
+      await veil;
+      show('reading');
+    } finally {
+      liftVeil();
+    }
   });
   $('#make-card').addEventListener('click', openShare);
   $('#back').addEventListener('click', () => show('reading'));

@@ -1,0 +1,146 @@
+# WordNet 扩词的“锚点”：每个意象从哪些 WordNet 词义往下展开。
+#
+# 写法：词:词性#第几个义项，例如 snake:n#1 是 snake 的第一个名词义项（蛇），
+# 词性 n 名词 / v 动词。用 scripts/db/import-wordnet.mjs 展开锚点下面的所有下位词
+# （比如 snake 下面的 cobra、python、rattlesnake），过滤掉有歧义的词后写进 wordnet-en.json。
+#
+# exclude：从展开结果里整枝去掉（例如 clothes 不要鞋帽，鞋帽有自己的意象）。
+# drop：去掉个别词。
+#
+# 义项编号对应 Open English WordNet 2025；换版本时要重新核对。
+#
+# _drop：所有意象都不收的词。多是人名、地名、俚语或别的常用意思，
+# 收进来会误判（Tom 不是猫，Turkey 不是鸟，slay 在口语里是“超棒”）。
+
+_drop: [
+  # 人名
+  tom, gib, jay, robin, martin, phoebe, mavis, rhea, mina, ani, brent, liza, molly, mollie, finch, drake, merlin, hart,
+  holly, laurel, rowan, willow, coco, cassie, mei, inga, dita, daisy, poppy, dahlia, marguerite, ben, kirk, dory, dirk,
+  kris, kylie, kiley, tanner, saki, rickey, marc, perry, brandy, lynch, bobby, dick, aspen, sherry, bonduc,
+  # 地名、品牌、别的常用意思
+  turkey, fuji, islay, coney, guinea, berlin, oxford, derby, jersey, ulster, geneva, macon, mantua, java, mac, mack,
+  chick, gander, biddy, raptor, brit, rasher, chub, pacer, poler, milker, tup, booger, pike, tor, gulf, alp,
+  arbor, mimosa, kola, sloe, titi, dak, nagi, kaki, tung, marri, matai, cypre, coco, plum, almond, mango, nutmeg,
+  cashew, cacao, quince, papaya, guava, durian, loquat, medlar, lichee, litchi, longan, pomelo, mamey, sapote,
+  pest, heaves, scours, lichen, creeps, hickey, corona, ergot, papule,
+  babe, cherub, godson, matron, quad, quin, scion, sib, sis,
+  ganger, tec, tracer, baas,
+  bones, vibes, tabor, tabour, berlin, auto, pickup, gig, hoy, bogy, bomber, kris, bola, bolo, boa, stays, tails,
+  weeds, silks, cords, duds, stole, domino, trunks, boxers, briefs, scrubs, sweats, keyfob, middy, getup, togs, finery,
+  rigout, civies, flats, rayons, wedgie, pinner, kale, clams, lolly, specie, boodle, lacing, nipa, negus, gimlet,
+  cuppa, cupper, decaf, cola, coffee, tea, latte, cocoa, mocha, potion,
+  erase, burke, gank, slay, blub, elope, levant, argufy, englut, guttle, fress, duster, hound,
+  # 多词：常用词拼成，有别的意思
+  quack-quack, stake driver, black cock, rock hopper, large white, small white, purple emperor, cotton strain,
+  snake doctor, snake feeder, railroad worm, stable companion, red poll, brown swiss, silver bell, pink shower,
+  pink shower tree, love tree, single-leaf, lead tree, wing nut, wing-nut, king nut, king orange, temple orange,
+  temple orange tree, devil tree, fish fuddle, meeting house, double gold, golden glow, silver lace, silver-lace,
+  golden cup, sun plant, ram's-head, swan-neck, maltese cross, sweet rocket, virginian stock, white cockle,
+  cow cockle, northern spy, flame tokay, sweet cup, guide plate, wall rock, broken wind, love bite, cotton ball,
+  red water, yellow jack, white plague, bull nose, quarter crack, toe crack, better half, family man, honest man,
+  honest woman, queen consort, queen mother, antediluvian patriarch, love child, roundabout way, branch line,
+  rail line, trunk line, loop-line, spur track, funny wagon, tin can, single shell, birch bark, narrow-body,
+  wide-body, space probe, key fob, flat wash, life belt, safety belt, seat belt, old school tie, step-in, slip-on,
+  hand wear, wing tip, civil list, index fund, demand deposit, bank deposit, government note, bloody shame,
+  wish-wash, cold duck, proof spirit, dry milk, milk powder, tea essence, coffee substitute, blue jack, red drum,
+  fish doctor, sailor's-choice, high hat, organ stop, false face, plug hat, tin hat, crow-bait, true bug, true cat,
+  aflatoxin, anthrax bacillus, appropriation, auto-blocking belay device, bilestone, bladder stone, calculus,
+  battle-axe, benedick, benedict, concubine, courtesan, crown princess, bigamist, decimate, consume, commuter,
+  # 去掉词尾后会和常用词撞车（gates → gat，cured → cur，charred → charr，oranges → orang，tamed → tam）
+  charr, cur, gat, grippe, orang, pinche, tam, ugli, kine, lotte, parr, strangles, staggers, shingles, spirits,
+  fatigues, drawers, threads, stocking, dwelling, mending, moped,
+  # 梦里多指“一位老太太”，不是“老婆”
+  old lady,
+]
+
+# ───────── 动物 ─────────
+snake: [snake:n#1]
+dog: [dog:n#1]
+cat: [cat:n#1]
+big-cat: [cat:n#7]
+bird: [bird:n#1]
+# 鲨鱼在 fish 下面；鲸、海豚也归“鱼”（核心词表里 shark、whale 都在 fish）
+fish: [fish:n#1, cetacean:n#1]
+insects: [insect:n#1]
+spider: [spider:n#1]
+horse: [horse:n#1]
+cow: [cow:n#1, cattle:n#1]
+pig: [pig:n#1]
+sheep: [sheep:n#1]
+rabbit: [rabbit:n#1, hare:n#1]
+deer: [deer:n#1]
+monkey: [monkey:n#1, ape:n#1]
+bear: [bear:n#1]
+elephant: [elephant:n#1]
+bat: [bat:n#1]
+rat: [rat:n#1, mouse:n#1]
+wolf: [wolf:n#1]
+turtle: [turtle:n#2]
+# 这个意象是“螃蟹、虾与贝壳”：甲壳类、软体动物（含章鱼、贝类）、水母
+sea-creature: [crustacean:n#1, mollusk:n#1, jellyfish:n#2]
+# ───────── 神怪 ─────────
+dragon: [dragon:n#1]
+# imaginary being 太宽，会带进 hero、antihero 这类小说人物，只用神话怪物
+mythical: [mythical_monster:n#1]
+monster: [monster:n#1]
+ghost: [ghost:n#3]
+divine: [deity:n#1, angel:n#1]
+# ───────── 自然 ─────────
+tree: [tree:n#1]
+flower: [flower:n#1, flower:n#2]
+fruit: [edible_fruit:n#1]
+storm: [storm:n#1]
+mountain: [mountain:n#1]
+stone: [rock:n#1]
+water: [body_of_water:n#1]
+# ───────── 身体 ─────────
+teeth: [tooth:n#1]
+hair: [hair:n#1]
+illness:
+  anchors: [disease:n#1]
+  exclude: [plant_disease:n#1]
+# ───────── 人 ─────────
+parents: [mother:n#1, father:n#1]
+# relative:n#1 太宽（会带进 better half、queen mother），只列具体亲属
+family: [sibling:n#1, aunt:n#1, uncle:n#1, cousin:n#1, grandparent:n#1, grandchild:n#1, nephew:n#1, niece:n#1, in-law:n#1, stepparent:n#1]
+baby: [baby:n#1]
+partner: [lover:n#3, spouse:n#1]
+authority: [police_officer:n#1, boss:n#1, boss:n#3]
+# ───────── 地点 ─────────
+house: [dwelling:n#1]
+temple: [place_of_worship:n#1]
+prison: [prison:n#1]
+grave: [grave:n#2]
+road: [road:n#1]
+bridge: [bridge:n#1]
+# ───────── 物品 ─────────
+music: [musical_instrument:n#1]
+mirror: [mirror:n#1]
+phone: [telephone:n#1]
+car: [car:n#1, motor_vehicle:n#1]
+boat: [boat:n#1, ship:n#1]
+plane: [aircraft:n#1]
+train: [train:n#1]
+weapon: [weapon:n#1]
+clothes:
+  anchors: [clothing:n#1]
+  exclude: [footwear:n#1, footwear:n#2, headdress:n#1, jewelry:n#1]
+shoes: [footwear:n#1, footwear:n#2]
+hat: [headdress:n#1]
+jewelry: [jewelry:n#1]
+money: [money:n#1, currency:n#1]
+# 这个意象是“喝酒”，所以只用酒类，不用 beverage（否则果汁、牛奶、咖啡都算）
+drinking: [alcohol:n#1, drink:v#2, drink:v#5]
+# ───────── 动作 ─────────
+killing: [kill:v#1]
+chased: [chase:v#1, pursue:v#2]
+flying: [fly:v#1]
+climbing: [climb:v#1, climb:v#2]
+hiding: [hide:v#2]
+hug: [embrace:v#2]
+argument: [quarrel:v#1]
+eating: [eat:v#1, eat:v#2]
+crying: [cry:v#2]
+running: [run:v#1, run:v#2]
+death: [die:v#1]
+cant-breathe: [strangle:v#1, choke:v#1, suffocate:v#1]
