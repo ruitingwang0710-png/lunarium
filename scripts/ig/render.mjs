@@ -22,7 +22,7 @@ const TMP = join(ROOT, '.cache/ig');
 const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const SIPS = '/usr/bin/sips';
 
-const HANDLE = '@lunarium_dream_readings';
+const HANDLE = '@lunarium_dream_reading_';
 const C = {
   bg1: '#140f2e',
   bg2: '#2b2058',

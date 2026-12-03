@@ -1,4 +1,6 @@
-# Instagram 素材：@lunarium_dream_readings
+# Instagram 素材：@lunarium_dream_reading_
+
+账号名只写在 `scripts/ig/render.mjs` 的 `HANDLE` 一处，只印在轮播图底部。换号时改这一行，再重新运行 `npm run ig:render`。
 
 这里的图片都由 `npm run ig:render` 生成（脚本在 `scripts/ig/render.mjs`），文字取自网站的 `src/data/reading-en.js`。
 要改图片，先改脚本或网站文案，再重新运行，不要直接改图片文件。口吻依据见 [research/instagram.md](../../research/instagram.md)。
