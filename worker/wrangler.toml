@@ -1,0 +1,26 @@
+# Lunarium AI 解读中转。部署步骤见 worker/README.md。
+name = "lunarium-ai"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+# 不记日志：梦境文字不能出现在任何日志里
+[observability]
+enabled = false
+
+[vars]
+# 免费版 Gemini 的模型。换模型只改这里，再 npx wrangler deploy
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+# 尽量少“思考”，回答快。模型不认这个设置时会自动不带
+THINKING_LEVEL = "MINIMAL"
+# 只接受这些页面来的请求（逗号分隔）。本地测试时可以临时加 http://localhost:4321
+ALLOWED_ORIGINS = "https://ruitingwang0710-png.github.io"
+
+# 频率限制：同一个 IP 每分钟最多 6 次。
+# 如果部署时报错说没有这个功能（免费版可能用不了），把下面 5 行删掉再部署；
+# 没有它也能用，只是免费额度更容易被刷完（刷完了访客自动用关键词解读，不会花钱）。
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "7301"
+simple = { limit = 6, period = 60 }

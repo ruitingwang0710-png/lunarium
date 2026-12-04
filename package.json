@@ -19,7 +19,8 @@
     "db:test": "node scripts/db/test-match.mjs",
     "db:search": "node scripts/db/search.mjs",
     "test:sky": "node scripts/test-sky.mjs",
-    "ig:render": "node scripts/ig/render.mjs"
+    "ig:render": "node scripts/ig/render.mjs",
+    "test:worker": "node --test worker/test/"
   },
   "dependencies": {
     "astro": "7.4.13"

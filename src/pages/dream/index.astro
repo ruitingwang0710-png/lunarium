@@ -1,11 +1,13 @@
 ---
 /**
  * 英文写梦页（给 Instagram 链接打开用）：写下梦 → 解读卡片 → 补充细节再读 → 生成快拍分享卡。
- * 全部在浏览器里完成：梦境文字不保存、不发送；数据随页面脚本一起下载。
+ * 默认全部在浏览器里完成：梦境文字不保存、不发送；数据随页面脚本一起下载。
+ * 打开 AI 解读（src/data/ai.js 填了地址）后，只有访客勾选同意时，梦才会经我们的中转发给 Google Gemini。
  */
 import App from '../../layouts/App.astro';
 import { url } from '../../lib/labels';
-import { SITE, FEELINGS } from '../../data/reading-en.js';
+import { SITE, FEELINGS, AI } from '../../data/reading-en.js';
+import { AI_URL } from '../../data/ai.js';
 import { SIGNS, SIGN_GLYPHS, SIGN_DATES } from '../../lib/sky.js';
 ---
 
@@ -61,8 +63,20 @@ import { SIGNS, SIGN_GLYPHS, SIGN_DATES } from '../../lib/sky.js';
           </div>
         </fieldset>
 
+        {
+          AI_URL && (
+            <div id="ai-box" class="ai-box" hidden>
+              <label class="ai-ok">
+                <input type="checkbox" id="ai-ok" />
+                <span>{AI.consent}</span>
+              </label>
+              <p class="hint">{AI.note}</p>
+            </div>
+          )
+        }
+
         <button type="submit" class="primary">Read my dream</button>
-        <p class="privacy">{SITE.privacy}</p>
+        <p id="privacy" class="privacy">{SITE.privacy}</p>
       </form>
     </section>
 
@@ -75,6 +89,7 @@ import { SIGNS, SIGN_GLYPHS, SIGN_DATES } from '../../lib/sky.js';
         <h3>What we found</h3>
         <p class="hint">Not in your dream? Tap × and it’s gone.</p>
         <ul id="chips" class="chips" aria-live="polite"></ul>
+        <p id="ai-legend" class="hint" hidden>{AI.legend}</p>
         <div class="add-row">
           <label for="add-motif" class="visually-hidden">Add an image</label>
           <input id="add-motif" list="motif-list" placeholder="Add something we missed" autocomplete="off" />

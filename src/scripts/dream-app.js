@@ -1,6 +1,8 @@
 /**
  * 写梦页的全部交互。只在浏览器里运行：
- *   - 梦境文字只存在内存里，不写入任何存储，不发网络请求（生产环境 CSP 也禁止）；
+ *   - 梦境文字只存在内存里，不写入任何存储；
+ *   - 默认不发网络请求（生产环境 CSP 也禁止）。只有打开了 AI 解读（src/data/ai.js），而且访客勾选同意时，
+ *     才把梦发给我们的中转（worker/），由它转给 Google Gemini，只取回意象 id；
  *   - 数据随页面脚本下载；DreamBank 资料包在页面打开后、访客输入前就预先加载，
  *     这样写下梦之后不会再有任何请求。
  * 所有文字都用 textContent 写进页面，不拼接 HTML。
@@ -10,8 +12,9 @@ import { compileMotifs, findMotifs, findPassages } from '../lib/dream-match.js';
 import { nightSky, SIGNS, SIGN_GLYPHS } from '../lib/sky.js';
 import {
   SITE, PHASES, MOON_SIGNS, SUN_SIGNS, FEELINGS, MOTIF_QUESTIONS, CATEGORY_QUESTIONS,
-  GENERAL_QUESTIONS, OMEN_FRAMES, CRISIS, INTERLUDE,
+  GENERAL_QUESTIONS, OMEN_FRAMES, CRISIS, INTERLUDE, AI,
 } from '../data/reading-en.js';
+import { AI_URL } from '../data/ai.js';
 
 const $ = (sel) => document.querySelector(sel);
 const motifById = new Map(app.motifs.map((m) => [m.id, m]));
@@ -31,6 +34,7 @@ const state = {
   sign: null,
   wake: null,
   cycle: {}, // 每张卡片当前显示第几条
+  ai: null, // { key: 发出去的文字, ids: AI 挑出的意象 }
 };
 
 /* ───────────── 小工具 ───────────── */
@@ -125,11 +129,72 @@ function wakeDate() {
   return new Date();
 }
 
+/* ───────────── AI（可选） ───────────── */
+// 只有这个访客所在地区能用（worker 说了算）才显示勾选框
+let aiReady = false;
+const AI_PREF = 'lunarium-ai-ok'; // 只记“同意过”这一个勾，不记梦
+const aiChecked = () => aiReady && $('#ai-ok')?.checked === true;
+function timeoutSignal(ms) {
+  const c = new AbortController();
+  setTimeout(() => c.abort(), ms);
+  return c.signal;
+}
+const AI_FETCH = { credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer', mode: 'cors' };
+async function probeAI() {
+  try {
+    const r = await fetch(`${AI_URL}/`, { ...AI_FETCH, signal: timeoutSignal(5000) });
+    aiReady = (await r.json())?.ai === true;
+  } catch {
+    aiReady = false;
+  }
+  if (!aiReady) return;
+  $('#ai-box').hidden = false;
+  try {
+    $('#ai-ok').checked = localStorage.getItem(AI_PREF) === '1';
+  } catch {}
+  syncPrivacy();
+}
+function syncPrivacy() {
+  $('#privacy').textContent = aiChecked() ? AI.privacyOn : SITE.privacy;
+}
+// 发出去之前去掉邮箱、网址、电话号码和 @账号
+const redact = (s) =>
+  s
+    .replace(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g, '[email]')
+    .replace(/\b(?:https?:\/\/|www\.)\S+/gi, '[link]')
+    .replace(/\+?\d[\d\s().-]{6,}\d/g, '[number]')
+    .replace(/(^|[^\w])@[\w.]{2,30}/g, '$1[handle]');
+async function readWithAI() {
+  const text = `${state.text}\n${state.detail}`.trim();
+  // 没勾选、或者梦里有危机词：一律不发
+  if (!aiChecked() || CRISIS.pattern.test(text)) {
+    state.ai = null;
+    return;
+  }
+  if (state.ai?.key === text) return;
+  state.ai = { key: text, ids: [] };
+  try {
+    const r = await fetch(`${AI_URL}/read`, {
+      ...AI_FETCH,
+      method: 'POST',
+      headers: { 'content-type': 'text/plain;charset=UTF-8' },
+      body: JSON.stringify({ text: redact(text) }),
+      signal: timeoutSignal(6500),
+    });
+    const data = await r.json();
+    if (data?.ok && Array.isArray(data.motifs)) state.ai.ids = data.motifs.filter((id) => motifById.has(id));
+  } catch {
+    // 超时、断网、地区不能用、额度用完：安静地只用关键词解读
+  }
+}
+
 /* ───────────── 匹配 ───────────── */
 function currentMotifs() {
   const text = `${state.text}\n${state.detail}`;
   const found = findMotifs(text, compiled).map((m) => m.id);
-  const ids = [...found, ...state.added].filter((id, i, a) => a.indexOf(id) === i && !state.removed.has(id));
+  const ai = state.ai?.ids ?? [];
+  const ids = [...found, ...ai, ...state.added].filter((id, i, a) => a.indexOf(id) === i && !state.removed.has(id));
+  state.aiOnly = new Set(ai.filter((id) => !found.includes(id) && !state.added.includes(id)));
   for (const f of state.feelings) {
     const m = FEELINGS.find((x) => x.id === f)?.motif;
     if (m && !ids.includes(m) && !state.removed.has(m)) ids.push(m);
@@ -313,16 +378,18 @@ async function render() {
     );
   }
 
-  // 意象标签
+  // 意象标签（AI 找到、关键词没找到的，加 ✦）
+  const byAI = (id) => state.aiOnly?.has(id);
   $('#chips').replaceChildren(
     ...ids.map((id) =>
       el(
         'li',
-        { class: 'chip' },
+        { class: byAI(id) ? 'chip ai' : 'chip' },
+        byAI(id) ? el('span', { class: 'ai-mark', 'aria-hidden': 'true', text: '✦' }) : null,
         el('span', { text: motifById.get(id)?.en ?? id }),
         el('button', {
           type: 'button',
-          'aria-label': `Remove ${motifById.get(id)?.en ?? id}`,
+          'aria-label': `Remove ${motifById.get(id)?.en ?? id}${byAI(id) ? ` (${AI.chipLabel})` : ''}`,
           text: '×',
           onclick: () => {
             state.removed.add(id);
@@ -335,6 +402,7 @@ async function render() {
     ),
   );
   $('#nothing').hidden = ids.length > 0;
+  $('#ai-legend').hidden = !ids.some(byAI);
 
   // 卡片
   const cards = $('#cards');
@@ -475,6 +543,18 @@ export function start() {
   // 页面空闲时预取 DreamBank 资料包
   (window.requestIdleCallback ?? ((f) => setTimeout(f, 1200)))(() => loadPack());
 
+  // AI 解读：打开了才问 worker 这个访客能不能用（不带任何内容）
+  if (AI_URL) {
+    probeAI();
+    $('#ai-ok').addEventListener('change', () => {
+      try {
+        if ($('#ai-ok').checked) localStorage.setItem(AI_PREF, '1');
+        else localStorage.removeItem(AI_PREF);
+      } catch {}
+      syncPrivacy();
+    });
+  }
+
   for (const r of document.querySelectorAll('input[name="when"]')) {
     r.addEventListener('change', () => {
       const pickDate = document.querySelector('input[name="when"]:checked').value === 'pick';
@@ -498,11 +578,12 @@ export function start() {
       return;
     }
     $('#dream').removeAttribute('aria-invalid');
-    Object.assign(state, { detail: '', removed: new Set(), added: [], feelings: new Set(), cycle: {} });
+    Object.assign(state, { detail: '', removed: new Set(), added: [], feelings: new Set(), cycle: {}, ai: null });
     $('#detail').value = '';
     for (const f of document.querySelectorAll('.feel')) f.setAttribute('aria-pressed', 'false');
     const veil = interlude(INTERLUDE.reading, nightSky(wakeDate()).phase);
     try {
+      await readWithAI();
       await render();
       await veil;
       show('reading');
@@ -546,6 +627,7 @@ export function start() {
     state.cycle = {};
     const veil = interlude(INTERLUDE.again, nightSky(wakeDate()).phase, 900);
     try {
+      await readWithAI();
       await render();
       await veil;
       show('reading');
@@ -558,7 +640,7 @@ export function start() {
   $('#start-over').addEventListener('click', () => {
     $('#dream').value = '';
     $('#detail').value = '';
-    Object.assign(state, { text: '', detail: '', removed: new Set(), added: [], feelings: new Set(), cycle: {} });
+    Object.assign(state, { text: '', detail: '', removed: new Set(), added: [], feelings: new Set(), cycle: {}, ai: null });
     show('write');
     $('#dream').focus();
   });
@@ -567,6 +649,7 @@ export function start() {
     if (e.persisted) {
       $('#dream').value = '';
       $('#detail').value = '';
+      state.ai = null;
       show('write');
     }
   });

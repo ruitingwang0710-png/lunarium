@@ -328,6 +328,15 @@ const app = {
 };
 await writeFile(`${root}src/generated/dream-app.json`, JSON.stringify(app));
 
+// ── AI 解读中转（worker/）用的意象清单：id、英文名、中文名、几个例词 ──
+// AI 只能从这份清单里挑 id。意象有增删时要重新部署 worker（cd worker && npx wrangler deploy）。
+const workerList = db.motifs.map((m) => ({ id: m.id, en: m.en, zh: m.zh, eg: (m.en_terms ?? []).filter((t) => !/[^a-z' -]/i.test(t)).slice(0, 4) }));
+await mkdir(`${root}worker/src`, { recursive: true });
+await writeFile(
+  `${root}worker/src/motifs.js`,
+  `// 由 scripts/db/build.mjs 生成，不要手改。\nexport default ${JSON.stringify(workerList, null, 1)};\n`,
+);
+
 // ── 非商业资料包（单独输出，DREAMBANK=0 时不生成） ──────────
 const packFile = `${root}db/packs/dreambank/reports.jsonl`;
 const packOut = `${root}src/generated/dreambank-pack.json`;

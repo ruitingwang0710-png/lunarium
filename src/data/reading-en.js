@@ -11,6 +11,19 @@ export const SITE = {
   disclaimer: 'For fun and reflection. Not a forecast, not therapy.',
 };
 
+/**
+ * Optional AI step (Google Gemini, free tier). Shown only when src/data/ai.js has a worker URL
+ * and the worker says this visitor's region can use it. The AI only spots images; it writes nothing.
+ * Google's free-tier terms: data may be kept and read by human reviewers, so we say so plainly.
+ */
+export const AI = {
+  consent: 'Also let AI spot the images. I’m 18 or older, and OK with my dream going to Google’s Gemini AI.',
+  note: 'Google may keep what you send, and people at Google may read it, so leave out names and anything private. We don’t save it. The AI only picks out images; every word of your reading still comes from the sources.',
+  privacyOn: 'Sent to Google Gemini to spot the images. We don’t save it; Google may.',
+  legend: '✦ spotted by AI. It can be wrong; tap × to remove.',
+  chipLabel: 'spotted by AI',
+};
+
 /** 8 moon phases, in order from new moon */
 export const PHASES = [
   { name: 'New Moon', line: 'A dark, quiet sky. In moon lore, dreams under a new moon are seeds — small, private, easy to miss.' },

@@ -1,19 +1,21 @@
 ---
 /**
  * 英文“写梦”应用页的外壳：全屏、夜色主题、手机优先，没有中文站的导航。
- * 生产环境同样加 CSP：connect-src 'none' 保证梦境文字没有途径被发出。
+ * 生产环境同样加 CSP：AI 解读关闭时 connect-src 'none'，梦境文字没有途径被发出；
+ * 打开时（src/data/ai.js 填了地址）只允许连我们自己的中转 worker。
  */
 import '../styles/dream.css';
 import { url } from '../lib/labels';
 import { SITE } from '../data/reading-en.js';
+import { AI_URL } from '../data/ai.js';
 
 interface Props {
   title?: string;
   description?: string;
 }
 const { title = SITE.name, description = SITE.tagline } = Astro.props;
-const csp =
-  "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'self'; object-src 'none'";
+const connect = AI_URL ? new URL(AI_URL).origin : "'none'";
+const csp = `default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src ${connect}; form-action 'none'; base-uri 'self'; object-src 'none'`;
 ---
 
 <!doctype html>

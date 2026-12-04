@@ -129,14 +129,14 @@ DreamBank 报告在导入时就排除了露骨性内容、性侵、自杀自伤�
    - 一两个追问。
 3. 访客补充细节后，重新匹配。
 
-**模式二：AI 解读（访客自己打开）**
+**模式二：AI 帮忙认意象（访客自己勾选；代码在 `worker/`，开关在 `src/data/ai.js`）**
 
-- **打开前先显示安全提示，访客勾选同意后才启用。** 草稿如下，上线前要核对求助热线：
+用 Google Gemini 免费版，经我们自己的 Cloudflare Worker 中转。部署步骤见 [worker/README.md](../worker/README.md)。
 
-  > Before you turn on AI readings: your dream will be sent to our server and to an AI model running on Cloudflare to write this reading. We don't store it, and Cloudflare says it doesn't use what you send to train models. AI can get things wrong. Readings are for reflection and fun, not medical, psychological or life advice. If your dream is about wanting to hurt yourself, or someone hurting you, please talk to someone you trust or a crisis line (US: call or text 988 · UK & Ireland: Samaritans 116 123).
-
-- **危机词先在本地检查。** 命中就不发给 AI，直接显示求助信息。
-- **AI 只能引用数据库里检索到的条目。** 它返回条目 id，页面按 id 显示原文和出处；不存在的 id 直接丢掉，所以 AI 编不出假引文。
-- **免费方案：** Cloudflare Workers AI 每天 10,000 Neurons 的免费额度，跑开源模型。需要网站作者自己注册 Cloudflare 账号。
-  - 后端限速、限制输入长度、不记录正文。
-  - 额度用完自动回到模式一。
+- **AI 只认意象，不写解读。** 它只能从意象清单里挑 id，worker 再丢掉清单外的 id。页面上的文字仍然全部来自有出处的资料，所以 AI 编不出引文，也不会对访客下判断。AI 找到、关键词没找到的意象标 ✦，访客可以删掉。
+- **地区：** 免费版条款不允许给欧洲经济区、英国、瑞士的用户用。这些地区的访客看不到 AI 选项，worker 也拒绝转发。
+- **同意：** 访客勾选“我已满 18 岁，同意把梦发给 Google Gemini”才发送。页面写明 Google 可能保存、其人员可能阅读，请访客不要写名字和隐私。
+- **危机词先在本地检查。** 命中就不发，直接显示求助信息。
+- **发送前**去掉邮箱、网址、电话号码。
+- **我们不保存、不记录：** worker 没有日志输出，`wrangler.toml` 关掉 observability。
+- **兜底：** 每 IP 每分钟 6 次、长度上限 5,200 字符、6.5 秒超时；出错或额度用完时安静地回到模式一。

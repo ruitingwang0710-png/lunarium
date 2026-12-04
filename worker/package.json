@@ -1,0 +1,13 @@
+{
+  "name": "lunarium-ai",
+  "private": true,
+  "type": "module",
+  "description": "Lunarium AI 解读中转：把梦转给 Gemini 免费版，只取回意象 id",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "wrangler": "4.160.0"
+  }
+}
