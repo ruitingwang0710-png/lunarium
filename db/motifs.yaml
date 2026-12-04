@@ -31,7 +31,7 @@
   cat: nature
   en_terms: [sun, sunrise, sunset, sunlight, sunshine]
   zh_terms: [太阳, 日出, 日落, 阳光]
-  en_not: [sun sign, dawned on, dawns on, dawning on, solar panel, solar panels]
+  en_not: [sun sign, dawned on, dawns on, dawning on, solar panel, solar panels, lunar eclipse, dawned upon, dawned that]
   lzh: [日]
   lzh_not: [歷日]
 - id: moon
@@ -56,7 +56,7 @@
   cat: nature
   en_terms: [cloud, cloudy, fog, foggy, mist, misty]
   zh_terms: [云, 雾]
-  en_not: [cloud nine, cloud 9, brain fog, foggy memory, memory is foggy, memories are foggy, details are foggy]
+  en_not: [cloud nine, cloud 9, brain fog, foggy memory, memory is foggy, memories are foggy, details are foggy, is foggy, it's foggy, its foggy, is a bit foggy, it's a bit foggy, is kinda foggy, it's kinda foggy, is a little foggy, it's a little foggy]
   zh_not: [云南, 云盘, 云端, 云计算]
   lzh: [雲, 霧, 霞]
 - id: rain
@@ -170,7 +170,7 @@
   en_terms: [water, ocean, sea, lake, river, swim, swimming, swam, flood, wave, tsunami, drown, drowning, drowned, pool, underwater]
   zh_terms: [水, 海, 河, 湖, 游泳, 洪水, 淹, 溺水, 海啸, 浪]
   en_not: [waved, waving, wave at, wave to, wave goodbye, wave hello, wave of, waves of, heat wave, brain wave, new wave, pool of blood, pool table, car pool, gene pool, sea of people, sea of faces, flood of, water broke, waters broke, dive bar, the coast is clear, fountain pen, coasting, coasted, coast along]
-  zh_not: [水果, 薪水, 口水, 水平, 银河, 上海, 海报, 海关, 海底捞, 海绵, 河南, 河北, 湖南, 湖北, 浪漫, 浪费, 流浪, 泪水, 汗水, 香水, 胶水, 水泥, 风水, 墨水, 水星, 羊水, 洗发水, 刘海]
+  zh_not: [水果, 薪水, 口水, 水平, 银河, 上海, 海报, 海关, 海底捞, 海绵, 河南, 河北, 湖南, 湖北, 浪漫, 浪费, 流浪, 泪水, 汗水, 香水, 胶水, 水泥, 风水, 墨水, 水星, 羊水, 洗发水, 刘海, 星河]
   lzh: [水, 江, 河, 海, 渡, 漲]
   lzh_not: [水牛, 水蛭]
   symbol: water
@@ -189,7 +189,7 @@
   cat: object
   en_terms: [lamp, candle, lantern, glowing, light]
   zh_terms: [灯, 蜡烛, 灯笼]
-  en_not: [light blue, light pink, light green, light brown, light purple, light grey, light gray, light yellow, light skin, light skinned, light-skinned, light sleeper, light rain, light snow, light breeze, glow up, glowed up, glowing up, glow-up, lighting struck, lighting strike, lighting strikes, struck by lighting, thunder and lighting, lighting bolt]
+  en_not: [light blue, light pink, light green, light brown, light purple, light grey, light gray, light yellow, light skin, light skinned, light-skinned, light sleeper, light rain, light snow, light breeze, glow up, glowed up, glowing up, glow-up, lighting struck, lighting strike, lighting strikes, struck by lighting, thunder and lighting, lighting bolt, glimmer of hope]
   lzh: [燈, 燭]
 
 # ───────── 身体 ─────────
@@ -254,7 +254,6 @@
   cat: place
   en_terms: [toilet, bathroom, restroom, poop, pee, peeing, urine, feces]
   zh_terms: [厕所, 马桶, 屎, 尿, 大便, 小便]
-  en_not: [pissed off, pissed at, so pissed, was pissed, were pissed, got pissed, pissing me off, pissing off, piss off, piss me off]
   zh_not: [小便宜, 大便宜, 尿布, 尿不湿]
   lzh: [廁, 屎, 尿, 糞, 大便, 小便]
 - id: pregnancy
@@ -263,7 +262,7 @@
   cat: body
   en_terms: [pregnant, pregnancy, giving birth, gave birth, labor, baby bump]
   zh_terms: [怀孕, 生孩子, 分娩, 生产]
-  en_not: [labor day, labour day, manual labor, manual labour, child labor, child labour, hard labor, hard labour, labour party, birth control, birth chart, birth certificate, date of birth, birth date, birth time, place of birth, birth name]
+  en_not: [labor day, labour day, manual labor, manual labour, child labor, child labour, hard labor, hard labour, labour party]
   zh_not: [避孕, 生产线]
   lzh: [孕, 產]
 
@@ -274,7 +273,7 @@
   cat: people
   en_terms: [boyfriend, girlfriend, husband, wife, partner, fiance, fiancee, spouse]
   zh_terms: [老公, 老婆, 男朋友, 女朋友, 丈夫, 妻子, 伴侣, 对象]
-  en_not: [ex-boyfriend, ex-girlfriend, ex-husband, ex-wife, ex boyfriend, ex girlfriend, ex husband, ex wife, ex-boyfriends, ex-girlfriends, ex boyfriends, ex girlfriends, ex bf, ex gf, ex-bf, ex-gf, ex-partner, ex partner, ex-fiance, ex fiance, old boyfriend, old girlfriend, former boyfriend, former girlfriend, partner in crime, business partner, lab partner, dance partner, dog lover, cat lover, animal lover, music lover, dating back]
+  en_not: [ex-boyfriend, ex-girlfriend, ex-husband, ex-wife, ex boyfriend, ex girlfriend, ex husband, ex wife, ex-boyfriends, ex-girlfriends, ex boyfriends, ex girlfriends, ex bf, ex gf, ex-bf, ex-gf, ex-partner, ex partner, ex-fiance, ex fiance, old boyfriend, old girlfriend, former boyfriend, former girlfriend, partner in crime, business partner, lab partner, dance partner, dog lover, cat lover, animal lover, music lover, dating back, lover of, dating from]
   zh_not: [前男友, 前女友, 前男朋友, 前女朋友, 前夫, 前妻, 前对象]
   lzh: [夫妻, 妻, 夫, 妾, 婦人]
   lzh_not: [夫人]
@@ -377,14 +376,14 @@
   cat: place
   en_terms: [office, job, boss, coworker, colleague, fired, my manager]
   zh_terms: [上班, 公司, 同事, 老板, 开会, 被炒, 工作]
-  en_not: [final boss, boss fight, boss battle, like a boss, good job, great job, nice job, blow job, hand job, shots fired, fired a gun, fired a shot, fired shots, fired the gun, fired at me, fired at us, fired at him, fired at her, fired at them, fired back, fired up, working at all, worked at all, working at first, worked at first]
+  en_not: [final boss, boss fight, boss battle, like a boss, good job, great job, nice job, blow job, hand job, shots fired, fired a gun, fired a shot, fired shots, fired the gun, fired at me, fired at us, fired at him, fired at her, fired at them, fired back, fired up, working at all, worked at all, working at first, worked at first, principal's office, principals office, doctor's office, doctors office, dentist's office, dentists office, dentist office, post office]
 - id: school
   en: School
   zh: 学校
   cat: place
   en_terms: [school, classroom, teacher, high school, college, university, class, homework]
   zh_terms: [学校, 教室, 老师, 上课, 大学, 作业]
-  en_not: [first class, business class, economy class, world class, middle class, working class, upper class, old school, class act, learned my lesson, learnt my lesson, learn my lesson, taught me a lesson, teach me a lesson, teach him a lesson, teach her a lesson, lectured me, lecturing me, school of fish]
+  en_not: [first class, business class, economy class, world class, middle class, working class, upper class, class act, learned my lesson, learnt my lesson, learn my lesson, taught me a lesson, teach me a lesson, teach him a lesson, teach her a lesson, lectured me, lecturing me, school of fish]
 - id: exam
   en: Exams & tests
   zh: 考试
@@ -473,7 +472,7 @@
   en_terms: [gift, present, gave me, gave him, gave her, handed me, received]
   zh_terms: [礼物, 送我, 送给, 收到]
   en_not: [gave me a look, gave me a weird look, gave me a dirty look, gave me the creeps, gave me chills, gave me goosebumps, gave me a ride, gave me a lift, gave me a hug, gave him a hug, gave her a hug, gave me a kiss, gave him a kiss, gave her a kiss, gave me a heart attack, gave me a hard time, gave me anxiety, the present moment, in the present, at present, be present, being present, was present, were present, present day, present-day, present tense, presented, presenting, received a call, received a phone call, received a text]
-  zh_not: [送我回, 送我去, 送我到, 送回家, 收到消息, 收到短信, 收到通知, 收到信息, 收到微信]
+  zh_not: [送我回, 送我去, 送我到, 送回家, 收到消息, 收到短信, 收到通知, 收到信息, 收到微信, 收到一条, 收到他的微信, 收到她的微信, 收到他的消息, 收到她的消息, 收到邮件]
   lzh: [贈, 賜, 送, 人與, 與人, 與之]
 - id: found
   en: Finding something
@@ -491,7 +490,7 @@
   en_terms: [eat, eating, ate, food, meal, dinner, feast, restaurant, hungry, banquet]
   zh_terms: [吃, 饭, 食物, 宴会, 餐厅, 饿]
   en_not: [piece of cake]
-  zh_not: [吃惊, 吃醋, 吃亏, 吃力, 吃苦, 口吃, 吃香, 吃瓜]
+  zh_not: [吃惊, 吃醋, 吃亏, 吃力, 吃苦, 口吃, 吃香, 吃瓜, 吃药]
   lzh: [食, 吃, 筵, 宴, 饅頭, 餅, 飯, 肉]
 - id: drinking
   en: Drinking & alcohol
@@ -591,7 +590,7 @@
   cat: place
   en_terms: [door, gate, locked, key, keys, doorway]
   zh_terms: [门, 钥匙, 锁, 大门]
-  en_not: [low key, low-key, the key to, key point, key is to, piano keys, locked eyes, locking eyes, lock eyes, lock screen, locked my phone, unlock my phone, unlocked my phone, unlocking my phone, entrance exam]
+  en_not: [low key, low-key, the key to, key point, key is to, piano keys, locked eyes, locking eyes, lock eyes, lock screen, locked my phone, unlock my phone, unlocked my phone, unlocking my phone, entrance exam, entranced, entrancing]
   zh_not: [部门, 专门, 热门, 冷门, 门票, 澳门, 厦门, 门诊, 窍门, 门户, 球门, 油门, 门牙, 入门, 锁骨, 连锁]
   lzh: [門, 戶]
 - id: stairs
@@ -650,7 +649,7 @@
   en_terms: [road, street, path, highway, journey, trip, travel, traveling, travelling]
   zh_terms: [路, 街, 旅行, 出远门, 走路]
   en_not: [career path, memory lane, trip over, trip up, guilt trip, power trip, ego trip, time travel, dead end job, dead-end job, light at the end of the tunnel, tunnel vision, bowling alley, bowling lane]
-  zh_not: [思路, 套路, 电路, 网路, 路由, 短路]
+  zh_not: [思路, 套路, 电路, 网路, 路由, 短路, 路人]
   lzh: [路, 道中, 道路, 遠行, 行路]
 - id: bridge
   en: Bridges
@@ -696,7 +695,7 @@
   cat: object
   en_terms: [clothes, dress, outfit, shirt, coat, gown, wearing]
   zh_terms: [衣服, 裙子, 穿着, 外套]
-  en_not: [salad dressing, coated, coating, drawers, wrapper, wrappers]
+  en_not: [salad dressing, coated, coating, drawers, wrapper, wrappers, scarfed, scarfing]
   lzh: [衣, 服, 袍, 錦, 衫, 蓑, 帕, 布, 帛, 絹, 針線, 腰帶, 官帶, 冠帶]
 - id: shoes
   en: Shoes
@@ -730,7 +729,7 @@
   cat: object
   en_terms: [money, cash, wallet, coin, coins, rich, lottery, debt, paying]
   zh_terms: [钱, 钱包, 中奖, 彩票, 硬币, 欠债]
-  en_not: [paying attention, pay attention, paid attention, pays attention, paid a visit, pay a visit, pay respects, paid respects, pay my respects, fortune teller, fortune-teller, fortune cookie, the bank of, river bank, banks of the, lettuce, owe you one, afford to lose]
+  en_not: [paying attention, pay attention, paid attention, pays attention, paid a visit, pay a visit, pay respects, paid respects, pay my respects, fortune teller, fortune-teller, fortune cookie, the bank of, river bank, banks of the, lettuce, owe you one, afford to lose, pursed]
   lzh: [錢, 財]
 - id: weapon
   en: Knives & weapons
@@ -738,7 +737,7 @@
   cat: object
   en_terms: [knife, knives, sword, gun, weapon, axe, scissors, arrow, armor, armour]
   zh_terms: [刀, 剑, 枪, 武器, 斧, 剪刀, 弓箭]
-  en_not: [blade of grass, blades of grass, bullet point, bullet points, bullet journal]
+  en_not: [blade of grass, blades of grass, bullet point, bullet points, bullet journal, heart was hammering, heart hammering, hammering in my chest, rifling through, rifled through, shielded my eyes, shielding my eyes]
   zh_not: [剑桥]
   lzh: [刀, 劍, 斧, 鎗, 槊, 弓, 弩, 矢, 戈, 鉞, 甲]
 - id: writing
@@ -780,14 +779,14 @@
   cat: object
   en_terms: [plane, airplane, aeroplane, airport, flight, plane crash]
   zh_terms: [飞机, 机场, 航班, 坠机]
-  en_not: [astral plane, plane of existence, another plane, spiritual plane, higher plane, flight of stairs, flights of stairs, fight or flight, fight-or-flight, airplane mode, aeroplane mode, flight mode, jet black, jet-black, jet lag, jet lagged, jet ski, jet skis, jet skiing]
+  en_not: [astral plane, plane of existence, another plane, spiritual plane, higher plane, flight of stairs, flights of stairs, fight or flight, fight-or-flight, airplane mode, aeroplane mode, flight mode, jet black, jet-black, jet lag, jet lagged, jet ski, jet skis, jet skiing, pilot light]
 - id: train
   en: Trains & stations
   zh: 火车与车站
   cat: object
   en_terms: [train, subway, metro, station, railway]
   zh_terms: [火车, 地铁, 车站, 高铁]
-  en_not: [training, trained, train of thought, gas station, police station, fire station, space station, radio station, tv station, petrol station, service station, charging station, bus station, station wagon, work station, stationed, subway sandwich]
+  en_not: [training, trained, train of thought, gas station, police station, fire station, space station, radio station, tv station, petrol station, service station, charging station, bus station, station wagon, work station, stationed, subway sandwich, gas stations]
   zh_not: [汽车站, 公交车站]
 
 # ───────── 动物 ─────────
@@ -797,7 +796,7 @@
   cat: animal
   en_terms: [snake, serpent, viper, cobra, python, rattlesnake]
   zh_terms: [蛇, 蟒]
-  en_not: [snake plant, feather boa, year of the snake]
+  en_not: [snake plant, feather boa, year of the snake, snake plants]
   zh_not: [属蛇, 蛇年, 画蛇添足]
   lzh: [蛇, 蟒]
 - id: dragon
@@ -833,8 +832,8 @@
   cat: animal
   en_terms: [dog, puppy, puppies]
   zh_terms: [狗, 小狗]
-  en_not: [hot dog, corn dog, dog days, dog tired, dog-tired, top dog, sick as a dog, puppy love, puppy dog eyes, puppy eyes, doggy style, doggy bag, husky voice, hounded, hounding, barking up the wrong tree, year of the dog]
-  zh_not: [单身狗, 舔狗, 狗血, 热狗, 撒狗粮, 吃狗粮, 狗仔, 狗屁, 累成狗, 属狗, 狗年, 狗腿, 泰迪熊]
+  en_not: [hot dog, corn dog, dog days, dog tired, dog-tired, top dog, sick as a dog, puppy love, puppy dog eyes, puppy eyes, doggy style, doggy bag, husky voice, hounded, hounding, barking up the wrong tree, year of the dog, hot dogs, corn dogs]
+  zh_not: [单身狗, 舔狗, 狗血, 热狗, 撒狗粮, 吃狗粮, 狗仔, 狗屁, 累成狗, 属狗, 狗年, 狗腿, 泰迪熊, 泪汪汪, 水汪汪]
   lzh: [犬, 狗]
 - id: cat
   en: Cats
@@ -860,7 +859,7 @@
   cat: animal
   en_terms: [horse, pony, donkey, mule, camel]
   zh_terms: [马, 驴, 骆驼]
-  en_not: [horsing around, horse around, horsed around, charley horse, charlie horse, sea horse, high horse, hold your horses, horse fly, horse flies, year of the horse]
+  en_not: [horsing around, horse around, horsed around, charley horse, charlie horse, sea horse, high horse, hold your horses, horse fly, horse flies, year of the horse, charger, chargers, two year old, three year old, two-year-old, three-year-old, two year olds, three year olds, two-year-olds, three-year-olds]
   zh_not: [马上, 马桶, 马路, 马蜂, 马虎, 马克, 马甲, 马拉松, 马赛克, 罗马, 马来, 马铃薯, 马尔代夫, 斑马线, 马卡龙, 马尾, 马达, 河马, 海马, 蛛丝马迹, 心猿意马, 兵荒马乱, 车水马龙, 神马, 马丁靴, 马斯克, 马云, 司马, 属马, 马年, 驴友, 马屁, 马里奥, 马大哈, 天马行空]
   lzh: [馬, 驢, 騾, 駱駝]
 - id: cow
@@ -896,8 +895,8 @@
   cat: animal
   en_terms: [bird, crow, raven, owl, eagle, swan, peacock, parrot, pigeon, chicken, duck, goose, hen, rooster, crane]
   zh_terms: [鸟, 乌鸦, 鸡, 鸭, 鹅, 孔雀, 鹦鹉, 鸽子, 凤凰, 鹤, 燕子, 猫头鹰, 老鹰]
-  en_not: [fried chicken, chicken nugget, chicken nuggets, chicken wings, chicken soup, chicken sandwich, chicken breast, chicken out, chickened out, chickening out, ducked, ducking, duck down, crane my neck, craned, craning, hen party, hen do, goose bumps, silly goose, goose chase, night owl, bird's eye view, birds eye view, bird's-eye view, early bird, hawking, canary yellow, year of the rooster]
-  zh_not: [菜鸟, 鸡蛋, 鸡肉, 炸鸡, 鸡汤, 吃鸡, 鸡尾酒, 鸡排, 鸡腿, 鸡翅, 鸡血, 鸡毛蒜皮, 鸡皮疙瘩, 属鸡, 鸡年, 烤鸭, 鸭舌帽, 鸭脖, 鹅卵石, 鹅黄, 放鸽子, 鹰嘴豆]
+  en_not: [fried chicken, chicken nugget, chicken nuggets, chicken wings, chicken soup, chicken sandwich, chicken breast, chicken out, chickened out, chickening out, ducked, ducking, duck down, crane my neck, craned, craning, hen party, hen do, goose bumps, silly goose, goose chase, night owl, bird's eye view, birds eye view, bird's-eye view, early bird, hawking, canary yellow, year of the rooster, i dove, we dove, he dove, she dove, they dove, you dove, then dove, and dove, dove into, dove headfirst, dove underwater, dove under, dove off, dove onto, dove behind, dove for cover, long legs, daddy longlegs, daddy long legs, ryan gosling, old coot, lovebirds, goonies]
+  zh_not: [菜鸟, 鸡蛋, 鸡肉, 炸鸡, 鸡汤, 吃鸡, 鸡尾酒, 鸡排, 鸡腿, 鸡翅, 鸡血, 鸡毛蒜皮, 鸡皮疙瘩, 属鸡, 鸡年, 烤鸭, 鸭舌帽, 鸭脖, 鹅卵石, 鹅黄, 放鸽子, 鹰嘴豆, 鸳鸯锅]
   lzh: [鳥, 雀, 燕, 鶴, 鴉, 鳳, 凰, 雞, 鵝, 鴨, 鸚鵡, 鳩, 鴛鴦, 鳧, 鷂]
 - id: fish
   en: Fish
@@ -905,8 +904,8 @@
   cat: animal
   en_terms: [fish, fishing, koi, goldfish, shark, whale]
   zh_terms: [鱼, 钓鱼, 鲨鱼, 鲸]
-  en_not: [fishing for compliments, fish out of water, loan shark, card shark, jelly fish]
-  zh_not: [章鱼, 鱿鱼, 墨鱼, 人鱼, 鳄鱼, 甲鱼, 双鱼座, 鱼尾纹, 摸鱼, 咸鱼, 娃娃鱼, 鱼雷]
+  en_not: [fishing for compliments, fish out of water, loan shark, card shark, jelly fish, blue cat, horse head, horse-head, brill, sea snail, sea snails]
+  zh_not: [章鱼, 鱿鱼, 墨鱼, 人鱼, 鳄鱼, 甲鱼, 双鱼座, 鱼尾纹, 摸鱼, 咸鱼, 娃娃鱼, 鱼雷, 海马体]
   lzh: [魚, 鯉]
 - id: sea-creature
   en: Crabs, shrimp & shells
@@ -914,8 +913,8 @@
   cat: animal
   en_terms: [crab, shrimp, lobster, clam, oyster, octopus, seashell, jellyfish]
   zh_terms: [螃蟹, 虾, 章鱼, 贝壳, 水母]
-  en_not: [squid game, clam up, snail mail, snail's pace]
-  zh_not: [巨蟹座]
+  en_not: [squid game, clam up, snail mail, snail's pace, king triton]
+  zh_not: [巨蟹座, 炒鱿鱼]
   lzh: [螃蟹, 蝦, 蛤, 螺]
 - id: turtle
   en: Turtles
@@ -924,7 +923,7 @@
   en_terms: [turtle, tortoise]
   zh_terms: [乌龟, 龟]
   en_not: [turtle neck, turtle-neck]
-  zh_not: [龟毛]
+  zh_not: [龟毛, 王八蛋]
   lzh: [龜, 鱉]
 - id: insects
   en: Insects & bugs
@@ -932,8 +931,8 @@
   cat: animal
   en_terms: [bug, insect, bee, wasp, ant, worm, cockroach, moth, mosquito, maggot, beetle, centipede, cricket, dragonfly]
   zh_terms: [虫, 蜜蜂, 蚂蚁, 蟑螂, 蚊子, 蛆, 蜈蚣, 蜻蜓, 蛾]
-  en_not: [spelling bee, stomach bug, bugs me, bug me, can of worms, flea market, playing cricket, cricket match, cricket bat, cricket game, cricket team, leeching off, leeched off, size of an ant, size of ants]
-  zh_not: [蜂蜜, 蜂拥, 天蝎座, 蚕豆, 蝉联]
+  en_not: [spelling bee, stomach bug, bugs me, bug me, can of worms, flea market, playing cricket, cricket match, cricket bat, cricket game, cricket team, leeching off, leeched off, size of an ant, size of ants, queen bee of]
+  zh_not: [蜂蜜, 蜂拥, 天蝎座, 蚕豆, 蝉联, 蜂窝煤, 跳蚤市场]
   lzh: [蟲, 蜂, 蛾, 蚤, 蜻蜓, 蜈蚣, 蚯蚓, 蚊, 蠅, 蟻, 促織, 螻蟈, 蜣蜋, 蛭, 蜓蚰]
 - id: butterfly
   en: Butterflies
@@ -951,7 +950,7 @@
   cat: animal
   en_terms: [spider, cobweb, spiderweb]
   zh_terms: [蜘蛛, 蜘蛛网]
-  en_not: [spider-man, spider man, spider-verse, spider veins, spider plant, spider monkey, spider crab]
+  en_not: [spider-man, spider man, spider-verse, spider veins, spider plant, spider monkey, spider crab, spider plants]
   zh_not: [蛛丝马迹, 蜘蛛侠]
 - id: rabbit
   en: Rabbits
@@ -959,7 +958,7 @@
   cat: animal
   en_terms: [rabbit, bunny, bunnies, hare]
   zh_terms: [兔子, 兔]
-  en_not: [rabbit hole, bad bunny, hare krishna, dust bunny, dust bunnies, year of the rabbit]
+  en_not: [rabbit hole, bad bunny, hare krishna, dust bunny, dust bunnies, year of the rabbit, rabbit holes]
   zh_not: [属兔, 兔年]
   lzh: [兔]
 - id: deer
@@ -1023,17 +1022,17 @@
   cat: spirit
   en_terms: [ghost, spirit, demon, haunted, possessed, poltergeist, evil presence]
   zh_terms: [鬼, 恶魔, 闹鬼, 附身, 幽灵]
-  en_not: [ghosted, ghosting, school spirit, team spirit, good spirits, high spirits, low spirits, spirit week, spirit animal, holy spirit, holy ghost, free spirit, christmas spirit, holiday spirit, spirit halloween, spirit guide, devil's advocate, speak of the devil]
-  zh_not: [胆小鬼, 小气鬼, 酒鬼, 讨厌鬼, 鬼知道, 搞鬼, 捣鬼, 鬼混, 烟鬼, 调皮鬼, 鬼使神差, 鬼才, 神不知鬼不觉, 吸血鬼, 机灵鬼, 鬼鬼祟祟, 魔鬼身材]
+  en_not: [ghosted, ghosting, school spirit, team spirit, good spirits, high spirits, low spirits, spirit week, spirit animal, holy spirit, holy ghost, free spirit, christmas spirit, holiday spirit, spirit halloween, spirit guide, devil's advocate, speak of the devil, deviled eggs, devilled eggs]
+  zh_not: [胆小鬼, 小气鬼, 酒鬼, 讨厌鬼, 鬼知道, 搞鬼, 捣鬼, 鬼混, 烟鬼, 调皮鬼, 鬼使神差, 鬼才, 神不知鬼不觉, 吸血鬼, 机灵鬼, 鬼鬼祟祟, 魔鬼身材, 阴魂不散]
   lzh: [鬼]
 - id: divine
   en: Gods, angels & holy figures
   zh: 神佛与天使
   cat: spirit
   en_terms: [god, angel, jesus, buddha, goddess, divine, saint, priest, nun, monk, religious, bible, catholic, heaven's gate]
-  en_not: [oh my god, oh god, thank god, my god, god knows, omg, for god's sake, for gods sake, swear to god, god forbid, god damn, god dammit, good god, not religious, not even religious, not very religious, saint laurent]
+  en_not: [oh my god, oh god, thank god, my god, god knows, omg, for god's sake, for gods sake, swear to god, god forbid, god damn, god dammit, good god, not religious, not even religious, not very religious, saint laurent, swore to god, swearing to god]
   zh_terms: [神, 佛, 菩萨, 天使, 上帝, 神仙, 和尚, 尼姑, 道士]
-  zh_not: [精神, 神经, 仿佛, 佛系, 眼神, 神奇, 神秘, 神情, 出神, 神色, 走神, 回过神, 回神, 失神, 神态, 神志, 男神, 提神, 心神, 全神贯注, 鬼使神差, 神不知鬼不觉, 神兽, 神马, 神游, 留神, 神了, 神器, 神操作, 上帝视角, 神曲, 仙人掌, 仙人跳]
+  zh_not: [精神, 神经, 仿佛, 佛系, 眼神, 神奇, 神秘, 神情, 出神, 神色, 走神, 回过神, 回神, 失神, 神态, 神志, 男神, 提神, 心神, 全神贯注, 鬼使神差, 神不知鬼不觉, 神兽, 神马, 神游, 留神, 神了, 神器, 神操作, 上帝视角, 神曲, 仙人掌, 仙人跳, 梦游仙境, 圣母婊, 圣母心, 八仙桌]
   lzh: [神, 佛, 仙, 菩薩, 老君, 聖, 僧, 尼, 道士, 法師, 和尚, 女冠]
 - id: praying
   en: Praying & rituals
@@ -1049,7 +1048,7 @@
   cat: spirit
   en_terms: [monster, zombie, creature, alien, ufo]
   zh_terms: [怪物, 丧尸, 外星人, 飞碟]
-  en_not: [monster energy, monster truck, monster trucks, vampire bat, vampire bats, vampire facial, beast mode, goblin mode, mythical creature, mythical creatures, magical creature, magical creatures, creature of habit, sea creature, sea creatures, like a zombie]
+  en_not: [monster energy, monster truck, monster trucks, vampire bat, vampire bats, vampire facial, beast mode, goblin mode, mythical creature, mythical creatures, magical creature, magical creatures, creature of habit, sea creature, sea creatures, like a zombie, bugbear, bugbears, bugaboo]
   zh_not: [狼人杀]
 
 # ───────── 死亡与大事件 ─────────
@@ -1079,7 +1078,7 @@
   en_terms: [war, army, soldier, battle, military, bomb, nuclear, missile]
   zh_terms: [战争, 军队, 士兵, 打仗, 炸弹, 核]
   en_not: [star wars, bath bomb, bath bombs, f-bomb, f bomb, bombed the exam, bombed my exam, bombed the test, bombed my test, bombed the interview, bombed my interview, nuclear family, rap battle, uphill battle, battle royale, tug of war, tug-of-war, bts army, home invasion, invasion of privacy, invaded my privacy, invaded my space]
-  zh_not: [核对, 考核, 核心, 核酸, 审核, 核桃, 结核, 核实, 果核, 核算, 核查]
+  zh_not: [核对, 考核, 核心, 核酸, 审核, 核桃, 结核, 核实, 果核, 核算, 核查, 消息轰炸, 信息轰炸, 电话轰炸, 短信轰炸, 疲劳轰炸]
   lzh: [軍, 兵, 陣, 征人, 甲胄]
 - id: apocalypse
   en: End of the world
@@ -1098,7 +1097,7 @@
   en_terms: [scared, terrified, afraid, frightened, frightening, scary, panic, panicked, panicking, anxious, anxiety, horrified, creepy]
   zh_terms: [害怕, 恐惧, 吓, 惊慌, 恐慌, 慌, 焦虑, 毛骨悚然]
   en_not: [not scared, wasn't scared, wasnt scared, was not scared, not afraid, wasn't afraid, wasnt afraid, was not afraid, no fear, felt no fear, without fear, not even scared, didn't feel scared, not frightened, wasn't frightened, not worried, wasn't worried, not nervous, wasn't nervous, dreads]
-  zh_not: [不害怕, 没有害怕, 没害怕, 不紧张, 不可怕, 时间紧张]
+  zh_not: [不害怕, 没有害怕, 没害怕, 不紧张, 不可怕, 时间紧张, 怕冷, 怕热, 冷得发抖, 冻得发抖]
 - id: peace
   en: Joy & peace
   zh: 快乐与平静
@@ -1106,7 +1105,7 @@
   en_terms: [happy, happiest, peaceful, calm, relieved, relief, joy, joyful, bliss, blissful, felt safe, at peace]
   zh_terms: [开心, 快乐, 平静, 幸福, 安心, 放松, 安宁]
   en_not: [happy birthday, happy hour, not happy, wasn't happy, wasnt happy, was not happy, not calm, wasn't calm, calm down, calm me down, calm myself down, calm her down, calm him down, not peaceful, couldn't relax, couldnt relax, can't relax, not relaxed, rest in peace, peace out, peace sign, no peace]
-  zh_not: [不开心, 不快乐, 不高兴, 不舒服, 不安心, 不平静, 无法平静, 不踏实, 不轻松, 没有安全感, 没安全感, 生日快乐, 新年快乐, 不愉快, 不自在]
+  zh_not: [不开心, 不快乐, 不高兴, 不舒服, 不安心, 不平静, 无法平静, 不踏实, 不轻松, 没有安全感, 没安全感, 生日快乐, 新年快乐, 不愉快, 不自在, 轻松地, 轻轻松松]
 - id: cant-breathe
   en: Can't breathe
   zh: 喘不过气
@@ -1121,13 +1120,14 @@
   cat: action
   en_terms: [voice, voices, whisper, whispering, whispers, heard someone, footsteps, screaming in my head]
   zh_terms: [声音, 有人说话, 耳语, 脚步声, 听到]
-  en_not: [voice message, voice note, voice memo, voice call, voice mail, white noise, noise cancelling, noise canceling]
+  en_not: [voice message, voice note, voice memo, voice call, voice mail, white noise, noise cancelling, noise canceling, voice messages, voice notes]
+  zh_not: [敲门砖]
 - id: running
   en: Running
   zh: 奔跑
   cat: action
   en_terms: [run, running, sprinting, sprinted, ran fast]
-  en_not: [ran into, run into, running into, ran out of, run out of, running out of, running late, running water, run errands, running errands, ran errands, run a bath, running a bath, ran a bath, running nose, in the long run, runs in the family, running for president, ran for president, run for president, home run, dry run, running through my head, ran through my head, running through my mind, ran through my mind, ran my fingers, ran his fingers, ran her fingers, running his fingers, running her fingers, ran a red light, run a red light, up and running, run over by, ran over by, running a business, run a business, ran a business, running a company, ran the show, run the show, ran late]
+  en_not: [ran into, run into, running into, ran out of, run out of, running out of, running late, running water, run errands, running errands, ran errands, run a bath, running a bath, ran a bath, running nose, in the long run, runs in the family, running for president, ran for president, run for president, home run, dry run, running through my head, ran through my head, running through my mind, ran through my mind, ran my fingers, ran his fingers, ran her fingers, running his fingers, running her fingers, ran a red light, run a red light, up and running, run over by, ran over by, running a business, run a business, ran a business, running a company, ran the show, run the show, ran late, elude me, eluded me, eludes me, eluding me]
   zh_terms: [跑, 奔跑, 狂奔]
   zh_not: [跑不掉, 跑不动, 跑车, 跑腿, 跑题, 跑偏, 跑龙套, 跑调]
 - id: size

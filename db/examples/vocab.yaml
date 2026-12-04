@@ -60,3 +60,59 @@
   reject: [drinking]
 - text: 用信用卡付钱
   reject: [writing]
+
+# ── 三位助手复核后报告的问题（f172807 之后修的） ──
+- text: I was back at my old school
+  expect: [school]
+- text: the principal reason was money
+  reject: [school]
+- text: I was in the principal's office
+  expect: [school]
+- text: it was tiny relative to the house
+  reject: [family]
+- text: a relative of mine was at the funeral
+  expect: [family, grave]
+- text: I've had this mark since birth
+  reject: [pregnancy]
+- text: the box was broken up into pieces
+  reject: [ex]
+- text: evil spirits were in the house
+  expect: [ghost]
+  reject: [drinking]
+- text: we went to a vintage store
+  reject: [drinking]
+- text: there was a candy wrapper on the floor
+  reject: [clothes]
+- text: I dove into the pool
+  expect: [water]
+  reject: [bird]
+- text: a white dove landed on my hand
+  expect: [bird]
+- text: my phone charger was missing
+  reject: [horse]
+- text: I was holding my three year old son
+  reject: [horse]
+- text: Ryan Gosling was in my dream
+  reject: [bird]
+- text: the answer eluded me
+  reject: [running]
+- text: 收到他的微信
+  expect: [phone]
+  reject: [gift]
+- text: 星河很美
+  expect: [stars]
+  reject: [water]
+- text: 她是个狐狸精，抢了我男朋友
+  expect: [partner]
+  reject: [ghost]
+- text: 吓死我了
+  expect: [fear]
+  reject: [death]
+- text: 吃药以后睡着了
+  reject: [eating]
+- text: 路人都在看我
+  reject: [road]
+- text: 有人掐我脖子，喘不了气
+  expect: [cant-breathe]
+- text: my heart was racing when he looked at me
+  reject: [fear]

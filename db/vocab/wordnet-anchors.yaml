@@ -51,6 +51,10 @@ _drop: [
   fatigues, drawers, threads, stocking, dwelling, mending, moped,
   # 梦里多指“一位老太太”，不是“老婆”
   old lady,
+  # 助手核对真实梦境和书面文本时发现的误判：I dove（跳水）、phone charger、my three year old son、
+  # Ryan Gosling、vintage store、candy wrapper、lettuce（俚语“钱”）、the answer eluded me、bugbear（心病）
+  dove, charger, two year old, three year old, long-legs, gosling, blue cat, horse-head, sea snail, bugbear, bugaboo,
+  elude, vintage, wrapper, lettuce,
 ]
 
 # ───────── 动物 ─────────
