@@ -179,7 +179,7 @@ async function readWithAI() {
       method: 'POST',
       headers: { 'content-type': 'text/plain;charset=UTF-8' },
       body: JSON.stringify({ text: redact(text) }),
-      signal: timeoutSignal(6500),
+      signal: timeoutSignal(10000),
     });
     const data = await r.json();
     if (data?.ok && Array.isArray(data.motifs)) state.ai.ids = data.motifs.filter((id) => motifById.has(id));
@@ -581,7 +581,7 @@ export function start() {
     Object.assign(state, { detail: '', removed: new Set(), added: [], feelings: new Set(), cycle: {}, ai: null });
     $('#detail').value = '';
     for (const f of document.querySelectorAll('.feel')) f.setAttribute('aria-pressed', 'false');
-    const veil = interlude(INTERLUDE.reading, nightSky(wakeDate()).phase);
+    const veil = interlude(aiChecked() ? INTERLUDE.readingAI : INTERLUDE.reading, nightSky(wakeDate()).phase);
     try {
       await readWithAI();
       await render();

@@ -133,22 +133,22 @@ export const STORIES = [
         h1: 'Not just you.',
         body: 'Real counts from {total} dreams shared on Reddit (Das et al., 2025). For fun and reflection. Not a forecast, not therapy.',
       },
-      { type: 'end', h1: 'Read yours.', body: 'Free, and it stays on your phone.' },
+      { type: 'end', h1: 'Read yours.', body: 'Free, and private by default.' },
     ],
   },
   {
     icon: 'private',
     title: 'Private',
     frames: [
-      { type: 'title', h1: 'Your dream stays on your phone.', sub: 'We don’t save it, send it or read it.' },
+      { type: 'title', h1: 'Your dream stays on your phone.', sub: 'Unless you tick the AI box. We never save it.' },
       {
         type: 'text',
         label: 'How',
-        h1: 'It can’t leave.',
+        h1: 'Private by default.',
         body: [
-          'Once the page loads, it has no way to send anything.',
-          'No account. Nothing stored.',
-          'Your share card shows the symbols and the sky, never your words.',
+          'Without the AI box, the page has no way to send anything.',
+          'Tick it, and your dream goes to Google’s Gemini to spot the images. Google may keep it.',
+          'No account. Nothing saved. Your share card shows symbols and sky, never your words.',
         ],
       },
     ],

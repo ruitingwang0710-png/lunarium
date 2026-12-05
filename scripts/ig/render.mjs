@@ -164,7 +164,7 @@ function endSlide(total) {
   <h1>Which sign was the moon in when you dreamed?</h1>
   <p class="body">Lunarium works it out from the real sky, then reads your dream three ways: an old Chinese dream book, Freud, and the moon.</p>
   <p class="pill">Link in bio</p>
-  <p class="small">Free. Your dream stays on your phone.<br>Astrology as tradition — for fun and reflection, not a forecast.</p>
+  <p class="small">Free, and private by default.<br>Astrology as tradition — for fun and reflection, not a forecast.</p>
   ${footer}
 </div>`,
     `h1{font-weight:500;font-size:96px;line-height:1.08;margin:110px 0 48px}

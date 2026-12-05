@@ -11,6 +11,6 @@
  *   - 发出去之前去掉邮箱、网址、电话号码；
  *   - AI 只回意象 id，页面上的文字仍然全部来自有出处的资料；出任何错都安静地回到关键词解读。
  */
-const DEPLOYED = '';
+const DEPLOYED = 'https://lunarium-ai.rtwang0710.workers.dev';
 
 export const AI_URL = (import.meta.env?.PUBLIC_LUNARIUM_AI_URL || DEPLOYED).replace(/\/$/, '');

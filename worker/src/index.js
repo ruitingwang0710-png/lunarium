@@ -33,8 +33,7 @@ export const BLOCKED = new Set([
   'XX', 'T1',
 ]);
 
-const IDS = MOTIFS.map((m) => m.id);
-const ID_SET = new Set(IDS);
+const ID_SET = new Set(MOTIFS.map((m) => m.id));
 
 const SYSTEM = `You help a dream-journal app. The user message is a dream someone wrote down, in any language. List which of the app's dream images appear in it.
 
@@ -48,15 +47,17 @@ Rules:
 Images (id: name; Chinese name; example words):
 ${MOTIFS.map((m) => `${m.id}: ${m.en}; ${m.zh}${m.eg?.length ? `; e.g. ${m.eg.join(', ')}` : ''}`).join('\n')}`;
 
+// 不在 schema 里列出全部 id：Gemini 会因为 enum 太长拒绝（“too much branching”）。
+// id 清单写在系统提示里，清单外的 id 由 parseIds 丢掉。
 const SCHEMA = {
   type: 'object',
   properties: {
-    motifs: { type: 'array', items: { type: 'string', enum: IDS }, maxItems: MAX_IDS },
+    motifs: { type: 'array', items: { type: 'string', description: 'An image id from the list' }, maxItems: MAX_IDS },
   },
   required: ['motifs'],
 };
 
-// 有的模型不认 thinkingConfig（会回 400）。遇到一次之后，这个实例就不再带它。
+// 有的模型不认 thinkingConfig（会回 400，说明里提到 thinking）。遇到一次之后，这个实例就不再带它。
 let skipThinking = false;
 
 const origins = (env) => String(env.ALLOWED_ORIGINS ?? '').split(',').map((s) => s.trim()).filter(Boolean);
@@ -126,17 +127,29 @@ async function askGemini(text, env) {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
       body: JSON.stringify(body(thinking)),
-      signal: AbortSignal.timeout(Number(env.TIMEOUT_MS ?? 5500)),
+      signal: AbortSignal.timeout(Number(env.TIMEOUT_MS ?? 9000)),
     });
 
+  // 出错时把 Gemini 的错误码和说明带回去，方便排查（只是 Gemini 对请求格式、模型、key 的说明，不含梦的内容；不记日志）
+  const why = async (res, extra = {}) => {
+    let e = null;
+    try {
+      e = (await res.json())?.error;
+    } catch {}
+    return { status: res.status, code: typeof e?.status === 'string' ? e.status : null, msg: typeof e?.message === 'string' ? e.message.slice(0, 240) : null, ...extra };
+  };
   const thinking = Boolean(env.THINKING_LEVEL) && !skipThinking;
   let r = await call(thinking);
+  let first = null;
   if (r.status === 400 && thinking) {
-    skipThinking = true;
-    r = await call(false);
+    first = await why(r);
+    if (/think/i.test(first.msg ?? '')) {
+      skipThinking = true;
+      r = await call(false);
+    } else return { ok: false, reason: 'error', ...first };
   }
   if (r.status === 429) return { ok: false, reason: 'quota' };
-  if (!r.ok) return { ok: false, reason: 'error' };
+  if (!r.ok) return { ok: false, reason: 'error', ...(await why(r, first ? { first } : {})) };
   const data = await r.json();
   if (data?.promptFeedback?.blockReason) return { ok: false, reason: 'blocked' };
   const ids = parseIds(data);
@@ -179,9 +192,9 @@ export default {
 
     try {
       return reply(await askGemini(text.trim(), env), 200, allowed);
-    } catch {
-      // 超时、网络错误、回答不是 JSON……都不记录，直接让页面用关键词解读
-      return reply({ ok: false, reason: 'error' }, 200, allowed);
+    } catch (e) {
+      // 超时、网络错误、回答不是 JSON……都不记录，直接让页面用关键词解读。只带回错误类型（如 TimeoutError），不带内容
+      return reply({ ok: false, reason: 'error', msg: typeof e?.name === 'string' ? e.name : 'Error' }, 200, allowed);
     }
   },
 };

@@ -51,8 +51,8 @@ test('发给 Gemini 的请求：key 在请求头里、不在网址里，带 JSON
   assert.equal(init.headers['x-goog-api-key'], 'test-key');
   assert.equal(body.contents[0].parts[0].text, 'My teeth fell out on the beach.');
   assert.equal(body.generationConfig.responseMimeType, 'application/json');
-  const items = body.generationConfig.responseJsonSchema.properties.motifs.items;
-  assert.ok(items.enum.includes('teeth') && items.enum.length > 100);
+  // id 清单不放进 schema（Gemini 嫌 enum 太长），放在系统提示里
+  assert.equal(body.generationConfig.responseJsonSchema.properties.motifs.items.enum, undefined);
   assert.deepEqual(body.generationConfig.thinkingConfig, { thinkingLevel: 'MINIMAL' });
   assert.match(body.systemInstruction.parts[0].text, /teeth: Teeth/);
 });
@@ -93,8 +93,10 @@ test('太长、空的、不是 JSON：拒绝，不发给 Gemini', async () => {
 test('Gemini 额度用完、出错、拦截、超时：返回 ok:false', async () => {
   answer = () => new Response('{}', { status: 429 });
   assert.deepEqual((await run(req('/read'))).data, { ok: false, reason: 'quota' });
+  answer = () => Response.json({ error: { code: 404, status: 'NOT_FOUND', message: 'models/gemini-test is not found' } }, { status: 404 });
+  assert.deepEqual((await run(req('/read'))).data, { ok: false, reason: 'error', status: 404, code: 'NOT_FOUND', msg: 'models/gemini-test is not found' });
   answer = () => new Response('{}', { status: 500 });
-  assert.deepEqual((await run(req('/read'))).data, { ok: false, reason: 'error' });
+  assert.deepEqual((await run(req('/read'))).data, { ok: false, reason: 'error', status: 500, code: null, msg: null });
   answer = () => Response.json({ promptFeedback: { blockReason: 'SAFETY' } });
   assert.deepEqual((await run(req('/read'))).data, { ok: false, reason: 'blocked' });
   answer = () => Response.json({ candidates: [{ finishReason: 'SAFETY' }] });
@@ -102,7 +104,7 @@ test('Gemini 额度用完、出错、拦截、超时：返回 ok:false', async (
   answer = () => {
     throw new DOMException('timeout', 'TimeoutError');
   };
-  assert.deepEqual((await run(req('/read'))).data, { ok: false, reason: 'error' });
+  assert.deepEqual((await run(req('/read'))).data, { ok: false, reason: 'error', msg: 'TimeoutError' });
 });
 
 test('频率限制', async () => {
@@ -121,6 +123,11 @@ test('没配 API key：ok:false，GET 也说不能用', async () => {
 
 // 这条要放最后：模型不认 thinkingConfig 之后，这个实例就不再带它
 test('模型不认 thinkingConfig（400）：自动去掉重试一次', async () => {
+  // 别的 400（比如 schema 不对）不该触发去掉 thinkingConfig 的重试
+  answer = () => Response.json({ error: { status: 'INVALID_ARGUMENT', message: 'bad schema' } }, { status: 400 });
+  assert.deepEqual((await run(req('/read'))).data, { ok: false, reason: 'error', status: 400, code: 'INVALID_ARGUMENT', msg: 'bad schema' });
+  assert.equal(calls.length, 1);
+  calls = [];
   answer = (body) =>
     body.generationConfig.thinkingConfig
       ? new Response('{"error":{"message":"thinking not supported"}}', { status: 400 })

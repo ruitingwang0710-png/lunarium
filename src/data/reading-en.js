@@ -148,6 +148,8 @@ export const OMEN_FRAMES = {
 // 过场动画里一句句换着出现的字（写完梦 → 解读、再读一次、生成分享卡）
 export const INTERLUDE = {
   reading: ['Finding the moon that night…', 'Opening the old dream book…', 'Asking Freud…'],
+  // AI 打开时多一句，等 Gemini 回答（通常几秒）
+  readingAI: ['Finding the moon that night…', 'Spotting the images…', 'Opening the old dream book…', 'Asking Freud…'],
   again: ['Reading it again…'],
   share: ['Drawing your card…'],
 };
