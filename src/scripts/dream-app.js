@@ -9,7 +9,7 @@
  */
 import app from '../generated/dream-app.json';
 import { compileMotifs, findMotifs, findPassages } from '../lib/dream-match.js';
-import { nightSky, SIGNS, SIGN_GLYPHS } from '../lib/sky.js';
+import { nightSky } from '../lib/sky.js';
 import {
   SITE, PHASES, MOON_SIGNS, SUN_SIGNS, FEELINGS, MOTIF_QUESTIONS, CATEGORY_QUESTIONS,
   GENERAL_QUESTIONS, OMEN_FRAMES, CRISIS, INTERLUDE, AI,
@@ -53,9 +53,9 @@ let enterTimer;
 const show = (id) => {
   for (const s of ['write', 'reading', 'share']) $(`#${s}`).hidden = s !== id;
   const target = $(`#${id}`);
-  // 进场：卡片一张接一张从模糊里浮出来（样式在 dream.css，系统关了动画就不放）。
+  // 进场：卡片依次升起一点（样式在 dream.css，系统关了动画就不放）。前 6 张错开，后面的同时出现。
   // 过一会儿去掉 enter，之后删标签、加意象时重画的卡片就不再重放动画。
-  [...target.querySelectorAll('.card, #card-img')].forEach((c, i) => c.style.setProperty('--i', String(i)));
+  [...target.querySelectorAll('.card, #card-img')].forEach((c, i) => c.style.setProperty('--i', String(Math.min(i, 6))));
   target.classList.add('enter');
   clearTimeout(enterTimer);
   enterTimer = setTimeout(() => target.classList.remove('enter'), 2400);
@@ -234,7 +234,7 @@ function card(cls, title, ...body) {
 }
 function sourceLine(p) {
   const s = app.sources[p.source];
-  const label = [s.label, s.note].filter(Boolean).join(' · ');
+  const label = [s.label, s.note].filter(Boolean).join(', ');
   return el('p', { class: 'source' }, s.url ? el('a', { href: s.url, rel: 'noopener noreferrer', target: '_blank', text: label }) : label);
 }
 function cycler(key, list, render) {
@@ -263,15 +263,14 @@ function cycler(key, list, render) {
 function skyCard() {
   const sky = nightSky(state.wake);
   const phase = PHASES[sky.phase.index];
-  const moonLine = sky.moon.cusp
-    ? `The Moon was moving between ${sky.moon.name} and ${sky.moon.cusp} that night.`
-    : `The Moon was in ${sky.moon.name} ${sky.moon.glyph}.`;
+  const lit = `${Math.round(sky.phase.illumination * 100)}% lit`;
+  const hint = sky.moon.cusp ? `${lit}, near the line between ${sky.moon.name} and ${sky.moon.cusp}` : lit;
   const body = [
-    el('div', { class: 'sky-row' }, moonIcon(sky.phase), el('div', {}, el('p', { class: 'sky-name', text: `${phase.name} in ${sky.moon.name}` }), el('p', { class: 'hint', text: `${Math.round(sky.phase.illumination * 100)}% lit · ${moonLine}` }))),
+    el('div', { class: 'sky-row' }, moonIcon(sky.phase, 80), el('div', {}, el('p', { class: 'sky-name', text: `${phase.name} in ${sky.moon.name}` }), el('p', { class: 'hint', text: hint }))),
     el('p', { text: phase.line }),
     el('p', { text: `In astrology, a Moon in ${sky.moon.name} is linked with dreams that are ${MOON_SIGNS[sky.moon.index]}.` }),
   ];
-  if (state.sign !== null) body.push(el('p', { text: `${SIGN_GLYPHS[state.sign]} ${SUN_SIGNS[state.sign]}` }));
+  if (state.sign !== null) body.push(el('p', { text: SUN_SIGNS[state.sign] }));
   body.push(el('p', { class: 'source', text: 'The Moon’s position is real — calculated on your phone for 3 a.m. that night. The meaning is tradition.' }));
   return { el: card('sky', 'That night’s sky', ...body), sky };
 }
@@ -342,7 +341,7 @@ async function notAloneCard(ids) {
   if (reports.length) {
     parts.push(
       cycler('bank', reports.slice(0, 12), (r) =>
-        el('div', {}, el('p', { class: 'quote', text: `“${truncate(r.text, 360)}”` }), el('p', { class: 'source', text: `A real dream report · ${r.loc} · DreamBank (dreambank.net), CC BY-NC-SA 4.0` })),
+        el('div', {}, el('p', { class: 'quote', text: `“${truncate(r.text, 360)}”` }), el('p', { class: 'source', text: `A real dream report, ${r.loc.replaceAll(' · ', ', ')}. DreamBank (dreambank.net), CC BY-NC-SA 4.0` })),
       ),
     );
   }
@@ -378,14 +377,13 @@ async function render() {
     );
   }
 
-  // 意象标签（AI 找到、关键词没找到的，加 ✦）
+  // 意象标签（AI 找到、关键词没找到的，用虚线边）
   const byAI = (id) => state.aiOnly?.has(id);
   $('#chips').replaceChildren(
     ...ids.map((id) =>
       el(
         'li',
         { class: byAI(id) ? 'chip ai' : 'chip' },
-        byAI(id) ? el('span', { class: 'ai-mark', 'aria-hidden': 'true', text: '✦' }) : null,
         el('span', { text: motifById.get(id)?.en ?? id }),
         el('button', {
           type: 'button',
@@ -537,6 +535,9 @@ async function prepareShare() {
 
 /* ───────────── 启动 ───────────── */
 export function start() {
+  // 品牌标记换成今晚真实的月相
+  $('.brand-moon')?.replaceChildren(moonIcon(nightSky(new Date()).phase, 20));
+
   // datalist：可以手动添加的意象
   $('#motif-list').replaceChildren(...app.motifs.map((m) => el('option', { value: m.en })));
 

@@ -20,7 +20,7 @@ export const AI = {
   consent: 'Also let AI spot the images. I’m 18 or older, and OK with my dream going to Google’s Gemini AI.',
   note: 'Google may keep what you send, and people at Google may read it, so leave out names and anything private. We don’t save it. The AI only picks out images; every word of your reading still comes from the sources.',
   privacyOn: 'Sent to Google Gemini to spot the images. We don’t save it; Google may.',
-  legend: '✦ spotted by AI. It can be wrong; tap × to remove.',
+  legend: 'Dashed ones were spotted by the AI. It can be wrong; tap × to remove.',
   chipLabel: 'spotted by AI',
 };
 

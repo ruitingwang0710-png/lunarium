@@ -55,7 +55,7 @@ import { SIGNS, SIGN_GLYPHS, SIGN_DATES } from '../../lib/sky.js';
             {
               SIGNS.map((s, i) => (
                 <button type="button" class="sign" data-sign={i} aria-pressed="false" aria-label={`${s} (${SIGN_DATES[i]})`} title={SIGN_DATES[i]}>
-                  <span class="glyph" aria-hidden="true">{SIGN_GLYPHS[i]}</span>
+                  <span class="glyph" aria-hidden="true">{`${SIGN_GLYPHS[i]}\uFE0E`}</span>
                   <span class="sign-name">{s}</span>
                 </button>
               ))
@@ -92,7 +92,7 @@ import { SIGNS, SIGN_GLYPHS, SIGN_DATES } from '../../lib/sky.js';
         <p id="ai-legend" class="hint" hidden>{AI.legend}</p>
         <div class="add-row">
           <label for="add-motif" class="visually-hidden">Add an image</label>
-          <input id="add-motif" list="motif-list" placeholder="Add something we missed" autocomplete="off" />
+          <input id="add-motif" list="motif-list" placeholder="Missed something?" autocomplete="off" />
           <datalist id="motif-list"></datalist>
           <button type="button" id="add-btn" class="ghost">Add</button>
         </div>
@@ -113,7 +113,7 @@ import { SIGNS, SIGN_GLYPHS, SIGN_DATES } from '../../lib/sky.js';
         </div>
         <label for="detail" class="visually-hidden">Add a detail</label>
         <textarea id="detail" rows="2" maxlength="1000" spellcheck="false" autocomplete="off" placeholder="One more thing that was there…"></textarea>
-        <button type="button" id="again" class="primary">Read again</button>
+        <button type="button" id="again" class="ghost">Read again</button>
       </div>
 
       <div class="actions">
