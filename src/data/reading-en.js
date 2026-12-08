@@ -24,6 +24,35 @@ export const AI = {
   chipLabel: 'spotted by AI',
 };
 
+/**
+ * Dream log: kept only in this browser on this phone (localStorage, see src/lib/dream-log.js).
+ * Stores the wake-up date and the image ids of a reading. Never the dream text, the added detail, feelings or sign.
+ * What it shows is plain counting, never a verdict about the reader.
+ */
+export const LOG = {
+  open: (n) => `My dream log (${n})`,
+  save: 'Save to my dream log',
+  saved: 'Saved. See my log',
+  note: 'Keeps only the images and the date, in this browser on this phone. Never your words, and nothing is sent anywhere.',
+  savedNote: 'Saved on this phone. If you change the images above, your log changes too.',
+  nothing: 'No images to save yet. Add one above first.',
+  failed: 'This browser won’t let the page keep anything, so nothing was saved.',
+  sub: 'On this phone only: the images and the moon of each night. Never your words.',
+  emptyTitle: 'Nothing saved yet',
+  empty: 'After a reading, tap “Save to my dream log” and the night will show up here.',
+  repeatsTitle: 'What keeps coming back',
+  counted: (n, since) => `Across ${n} saved ${n === 1 ? 'dream' : 'dreams'} since ${since}.`,
+  repeat: (count) => `${count} dreams`,
+  moon: (brighter, count) => `The moon was more than half lit on ${brighter === 0 ? 'none' : brighter} of those ${count} nights.`,
+  notYet: 'Nothing has come back twice yet. Repeats will show up here as you save more dreams.',
+  honest: 'Just counting, not a verdict. The moon is more than half lit for about half of every month, so a handful of dreams can’t show a moon pattern.',
+  listTitle: 'Saved nights',
+  remove: (date) => `Delete the dream from ${date}`,
+  clear: 'Delete my whole log',
+  confirmClear: 'Delete every saved dream from this phone? This can’t be undone.',
+  keep: 'Clearing your browser data, or opening Lunarium in another app or browser, starts a new log.',
+};
+
 /** 8 moon phases, in order from new moon */
 export const PHASES = [
   { name: 'New Moon', line: 'A dark, quiet sky. In moon lore, dreams under a new moon are seeds — small, private, easy to miss.' },

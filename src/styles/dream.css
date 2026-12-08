@@ -65,7 +65,26 @@ body.night {
     max(16px, env(safe-area-inset-left));
 }
 .app-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   padding: 8px 0 24px;
+}
+/* 页头右边的“My dream log (n)”：文字按钮 */
+.link-btn {
+  font: inherit;
+  font-size: 0.9375rem;
+  color: var(--ink-2);
+  background: none;
+  border: 0;
+  min-height: 44px;
+  padding: 0 4px;
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 4px;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
 }
 /* 品牌标记：当晚真实的月相（脚本画上去；没脚本时是 ☾） */
 .brand {
@@ -505,6 +524,90 @@ details[open] summary::before {
 .actions button.primary {
   margin-top: 0;
 }
+/* 梦境记录 */
+.log-hint {
+  text-align: center;
+  margin: 12px 0 0;
+}
+.repeats,
+.log-list {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+}
+.repeats li {
+  padding: 12px 0;
+}
+.repeats > li + li,
+.log-list > li + li {
+  border-top: 1px solid var(--line);
+}
+.repeats p {
+  margin: 0;
+}
+.repeat-name {
+  font-family: var(--serif);
+  font-size: 1.125rem;
+}
+.log-list > li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+}
+.log-list p {
+  margin: 0;
+}
+.log-date {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  font-size: 0.875rem;
+  color: var(--ink-2);
+}
+.log-phase {
+  color: var(--ink-3);
+}
+.log-tags {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.log-tags li {
+  padding: 2px 8px;
+  font-size: 0.875rem;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.icon-btn {
+  font: inherit;
+  font-size: 1.125rem;
+  color: var(--ink-2);
+  background: none;
+  border: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.text-danger {
+  font: inherit;
+  font-size: 0.875rem;
+  color: var(--danger);
+  background: none;
+  border: 0;
+  min-height: 44px;
+  padding: 0 4px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
 #card-img {
   display: block;
   width: 100%;
@@ -541,8 +644,12 @@ details[open] summary::before {
   .seg label:hover {
     background: var(--raised-hover);
   }
-  .chip button:hover {
+  .chip button:hover,
+  .icon-btn:hover {
     background: rgba(241, 236, 250, 0.08);
+    color: var(--ink);
+  }
+  .link-btn:hover {
     color: var(--ink);
   }
   details summary:hover {

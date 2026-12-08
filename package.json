@@ -7,7 +7,7 @@
   "license": "MIT",
   "scripts": {
     "dev": "npm run db:build -- --quiet && astro dev",
-    "build": "npm run db:build -- --quiet && npm run db:test && astro build",
+    "build": "npm run db:build -- --quiet && npm run db:test && npm run test:log && astro build",
     "preview": "astro preview",
     "check:links": "node scripts/check-links.mjs",
     "db:import:zhougong": "node scripts/db/import-zhougong.mjs",
@@ -20,7 +20,8 @@
     "db:search": "node scripts/db/search.mjs",
     "test:sky": "node scripts/test-sky.mjs",
     "ig:render": "node scripts/ig/render.mjs",
-    "test:worker": "node --test worker/test/"
+    "test:worker": "node --test worker/test/",
+    "test:log": "node --test scripts/test-log.mjs"
   },
   "dependencies": {
     "astro": "7.4.13"

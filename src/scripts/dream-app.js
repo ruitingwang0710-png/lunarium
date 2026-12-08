@@ -1,6 +1,8 @@
 /**
  * 写梦页的全部交互。只在浏览器里运行：
  *   - 梦境文字只存在内存里，不写入任何存储；
+ *   - 访客点“Save to my dream log”时，只把醒来的日期和意象 id 存进这个浏览器的 localStorage（src/lib/dream-log.js），
+ *     不存梦的原文、细节、心情和星座，也不上传；
  *   - 默认不发网络请求（生产环境 CSP 也禁止）。只有打开了 AI 解读（src/data/ai.js），而且访客勾选同意时，
  *     才把梦发给我们的中转（worker/），由它转给 Google Gemini，只取回意象 id；
  *   - 数据随页面脚本下载；DreamBank 资料包在页面打开后、访客输入前就预先加载，
@@ -11,8 +13,11 @@ import app from '../generated/dream-app.json';
 import { compileMotifs, findMotifs, findPassages } from '../lib/dream-match.js';
 import { nightSky } from '../lib/sky.js';
 import {
+  dayKey, fromDayKey, newEntryId, loadLog, saveLog, upsertEntry, removeEntry, storageWorks, summarize,
+} from '../lib/dream-log.js';
+import {
   SITE, PHASES, MOON_SIGNS, SUN_SIGNS, FEELINGS, MOTIF_QUESTIONS, CATEGORY_QUESTIONS,
-  GENERAL_QUESTIONS, OMEN_FRAMES, CRISIS, INTERLUDE, AI,
+  GENERAL_QUESTIONS, OMEN_FRAMES, CRISIS, INTERLUDE, AI, LOG,
 } from '../data/reading-en.js';
 import { AI_URL } from '../data/ai.js';
 
@@ -35,6 +40,7 @@ const state = {
   wake: null,
   cycle: {}, // 每张卡片当前显示第几条
   ai: null, // { key: 发出去的文字, ids: AI 挑出的意象 }
+  logId: null, // 这次解读存进梦境记录后的编号；之后改了意象，记录跟着改
 };
 
 /* ───────────── 小工具 ───────────── */
@@ -50,8 +56,11 @@ function el(tag, props = {}, ...children) {
   return n;
 }
 let enterTimer;
+let current = 'write';
 const show = (id) => {
-  for (const s of ['write', 'reading', 'share']) $(`#${s}`).hidden = s !== id;
+  current = id;
+  for (const s of ['write', 'reading', 'share', 'log']) $(`#${s}`).hidden = s !== id;
+  syncLogButton();
   const target = $(`#${id}`);
   // 进场：卡片依次升起一点（样式在 dream.css，系统关了动画就不放）。前 6 张错开，后面的同时出现。
   // 过一会儿去掉 enter，之后删标签、加意象时重画的卡片就不再重放动画。
@@ -420,6 +429,125 @@ async function render() {
   cards.append(questionsCard(ids));
 
   lastReading = { ids, sky: sky.sky, folk: folk[state.cycle.folk % (folk.length || 1)], zz: zz[0], fr: fr[0] };
+  syncSavedEntry();
+}
+
+/* ───────────── 梦境记录（只在这台手机的浏览器里，只有日期和意象） ───────────── */
+let store = null;
+let logOK = false;
+let logFrom = 'write';
+// 显示时只用还认识的意象；词表以后变了，存着的旧 id 不显示但也不删
+const visibleLog = () =>
+  (logOK ? loadLog(store) : []).map((e) => ({ ...e, m: e.m.filter((id) => motifById.has(id)) })).filter((e) => e.m.length);
+
+function syncLogButton() {
+  const n = visibleLog().length;
+  const b = $('#open-log');
+  b.hidden = n === 0 || current === 'log';
+  b.textContent = LOG.open(n);
+}
+function syncSave(message) {
+  const b = $('#save-log');
+  const hint = $('#log-hint');
+  b.hidden = hint.hidden = !logOK;
+  if (!logOK) return;
+  b.textContent = state.logId ? LOG.saved : LOG.save;
+  hint.textContent = message ?? (state.logId ? LOG.savedNote : LOG.note);
+}
+function saveReading() {
+  const ids = lastReading?.ids ?? [];
+  if (!ids.length) return syncSave(LOG.nothing);
+  const id = state.logId ?? newEntryId();
+  if (!saveLog(store, upsertEntry(loadLog(store), { id, d: dayKey(state.wake), m: ids }))) return syncSave(LOG.failed);
+  state.logId = id;
+  syncSave();
+  syncLogButton();
+}
+// 已经存过的这次解读：删标签、加意象、再读一次之后，记录跟着更新；意象删光了就把这条删掉
+function syncSavedEntry() {
+  if (logOK && state.logId) {
+    const ids = lastReading?.ids ?? [];
+    const list = loadLog(store);
+    saveLog(store, ids.length ? upsertEntry(list, { id: state.logId, d: dayKey(state.wake), m: ids }) : removeEntry(list, state.logId));
+    if (!ids.length) state.logId = null;
+  }
+  syncSave();
+  syncLogButton();
+}
+function dayLabel(key, weekday = true) {
+  const d = fromDayKey(key);
+  const opts = { month: 'short', day: 'numeric' };
+  if (weekday) opts.weekday = 'short';
+  if (d.getFullYear() !== new Date().getFullYear()) opts.year = 'numeric';
+  return d.toLocaleDateString('en-US', opts);
+}
+const name = (id) => motifById.get(id)?.en ?? id;
+function renderLog() {
+  const entries = visibleLog();
+  $('#log-clear').hidden = entries.length === 0;
+  if (!entries.length) {
+    $('#log-body').replaceChildren(card('log-empty', LOG.emptyTitle, el('p', { class: 'hint', text: LOG.empty })));
+    return;
+  }
+  const sum = summarize(entries, (d) => nightSky(fromDayKey(d)).phase.illumination);
+  const counted = el('p', { class: 'hint', text: LOG.counted(sum.total, dayLabel(sum.since, false)) });
+  const repeats = sum.repeats.length
+    ? card(
+        'log-repeats',
+        LOG.repeatsTitle,
+        counted,
+        el(
+          'ul',
+          { class: 'repeats' },
+          sum.repeats.map((r) =>
+            el('li', {}, el('p', { class: 'repeat-name', text: name(r.id) }), el('p', { class: 'hint', text: `${LOG.repeat(r.count)}. ${LOG.moon(r.brighter, r.count)}` })),
+          ),
+        ),
+        el('p', { class: 'source', text: LOG.honest }),
+      )
+    : card('log-repeats', LOG.repeatsTitle, counted, el('p', { class: 'hint', text: LOG.notYet }));
+  const list = card(
+    'log-list-card',
+    LOG.listTitle,
+    el(
+      'ul',
+      { class: 'log-list' },
+      [...entries].reverse().map((e) => {
+        const sky = nightSky(fromDayKey(e.d));
+        return el(
+          'li',
+          {},
+          moonIcon(sky.phase, 32),
+          el(
+            'div',
+            { class: 'log-text' },
+            el('p', { class: 'log-date' }, el('span', { text: dayLabel(e.d) }), el('span', { class: 'log-phase', text: PHASES[sky.phase.index].name })),
+            el('ul', { class: 'log-tags', 'aria-label': 'Images' }, e.m.map((id) => el('li', { text: name(id) }))),
+          ),
+          el('button', {
+            type: 'button',
+            class: 'icon-btn',
+            'aria-label': LOG.remove(dayLabel(e.d)),
+            text: '×',
+            onclick: () => {
+              if (!saveLog(store, removeEntry(loadLog(store), e.id))) return;
+              if (state.logId === e.id) state.logId = null;
+              syncSave();
+              renderLog();
+              syncLogButton();
+              $('#log').focus({ preventScroll: true });
+            },
+          }),
+        );
+      }),
+    ),
+  );
+  $('#log-body').replaceChildren(repeats, list);
+}
+function openLog() {
+  if (current !== 'log') logFrom = current;
+  renderLog();
+  show('log');
 }
 
 /* ───────────── 分享卡（快拍尺寸 1080×1920，只含意象与天象，不含梦境原文） ───────────── */
@@ -535,6 +663,25 @@ async function prepareShare() {
 
 /* ───────────── 启动 ───────────── */
 export function start() {
+  // 梦境记录：这个浏览器让存才显示“Save to my dream log”
+  try {
+    store = window.localStorage;
+  } catch {}
+  logOK = storageWorks(store);
+  syncLogButton();
+  syncSave();
+  $('#save-log').addEventListener('click', () => (state.logId ? openLog() : saveReading()));
+  $('#open-log').addEventListener('click', openLog);
+  $('#log-back').addEventListener('click', () => show(logFrom));
+  $('#log-clear').addEventListener('click', () => {
+    if (!window.confirm(LOG.confirmClear)) return;
+    saveLog(store, []);
+    state.logId = null;
+    syncSave();
+    renderLog();
+    syncLogButton();
+  });
+
   // 品牌标记换成今晚真实的月相
   $('.brand-moon')?.replaceChildren(moonIcon(nightSky(new Date()).phase, 20));
 
@@ -579,7 +726,7 @@ export function start() {
       return;
     }
     $('#dream').removeAttribute('aria-invalid');
-    Object.assign(state, { detail: '', removed: new Set(), added: [], feelings: new Set(), cycle: {}, ai: null });
+    Object.assign(state, { detail: '', removed: new Set(), added: [], feelings: new Set(), cycle: {}, ai: null, logId: null });
     $('#detail').value = '';
     for (const f of document.querySelectorAll('.feel')) f.setAttribute('aria-pressed', 'false');
     const veil = interlude(aiChecked() ? INTERLUDE.readingAI : INTERLUDE.reading, nightSky(wakeDate()).phase);
@@ -641,7 +788,7 @@ export function start() {
   $('#start-over').addEventListener('click', () => {
     $('#dream').value = '';
     $('#detail').value = '';
-    Object.assign(state, { text: '', detail: '', removed: new Set(), added: [], feelings: new Set(), cycle: {}, ai: null });
+    Object.assign(state, { text: '', detail: '', removed: new Set(), added: [], feelings: new Set(), cycle: {}, ai: null, logId: null });
     show('write');
     $('#dream').focus();
   });
@@ -651,6 +798,7 @@ export function start() {
       $('#dream').value = '';
       $('#detail').value = '';
       state.ai = null;
+      state.logId = null;
       show('write');
     }
   });

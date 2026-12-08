@@ -23,7 +23,9 @@
   - 写下梦后，页面先认出意象，再给出几张卡片：做梦那晚的月相与月亮星座（可选太阳星座）、老解梦书的说法、《庄子》、弗洛伊德、Reddit 梦境研究的统计和一篇真实梦境报告，最后是几个追问。
   - 可以删减或补充意象，选择当时的感受、补一句细节后重新解读，还能生成一张快拍尺寸的分享卡。分享卡只显示意象和天象，不含访客写的文字。
   - 一切都在手机上计算。天象算法见 `src/lib/sky.js`，用 `npm run test:sky` 对照 astronomy-engine 检查精度。
-  - 页面打开时一次性下载全部数据，写下梦之后不再发起任何网络请求；梦境文字不保存。
+  - 页面打开时一次性下载全部数据。梦境文字不保存；默认不发起任何网络请求，只有访客勾选 AI 选项时，才经 `worker/` 发给 Google Gemini 认意象（见 [db/README.md](db/README.md) 的模式二）。
+  - 梦境记录（访客自己点 “Save to my dream log” 才存）：只把醒来的日期和意象 id 存在访客手机浏览器的 localStorage 里，不存梦的原文、补充的细节、心情和星座，也不上传。记录页只做计数（哪些意象出现不止一次、那几晚月亮是否过半亮），不下结论。逻辑在 `src/lib/dream-log.js`，用 `npm run test:log` 测试。
+  - 和其他解梦 App 的对比见 [research/competitors.md](research/competitors.md)。
   - 梦里提到自伤或被伤害时，不出解读，先显示求助热线。
   - Instagram 账号的简介、快拍精选草稿和口吻调研见 [research/instagram.md](research/instagram.md)。
   - 头像、快拍精选封面、精选里的快拍和帖子图片用 `npm run ig:render` 生成（需要本机装有 Google Chrome，并先运行过 `npm run db:build`），输出到 `marketing/instagram/`，配文和发布说明见该目录的 README。
